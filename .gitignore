@@ -1,0 +1,25 @@
+# ---- Raw participant files: kept local ----
+# (anonymised participant data goes in data/shared/, which IS pushed)
+data/raw/psytoolkit_original/
+data/raw/blocks/
+data/processed/
+*all merged*
+
+# ---- METU norms: not pushed until the METU authors agree ----
+data/**/METU*/
+data/**/metu*/
+data/**/*METU*
+data/**/*metu*
+
+# ---- Secrets ----
+.env
+*.key
+*api_key*
+
+# ---- R / system clutter ----
+.Rhistory
+.RData
+.Rproj.user/
+~$*
+.DS_Store
+Thumbs.db
