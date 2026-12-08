@@ -1,6 +1,6 @@
 # Bridging Minds and Models in an Understudied Language
 
-Code and LLM outputs for Çalışkan et al.: human and LLM iconicity ratings for Turkish words.
+Code and LLM outputs for human and LLM iconicity ratings for Turkish words.
 
 **Status:** work in progress. The pipeline is being added step by step.
 
