@@ -1,0 +1,1852 @@
+SYSTEM: You are a helpful assistant.
+
+USER: Complete the following task as a native speaker of Turkish. Some words are learned very early in life, often during childhood, while others are typically learned later, perhaps during school years or adulthood. The purpose of this experiment is to rate how early or late you believe a Turkish word is typically acquired (i.e., learned and understood) by native speakers.
+Think about when you first encountered each word or when you believe a typical Turkish-speaking child would first learn it. Words learned in early childhood (like “nose”) should be rated as early acquired, while more complex or academic words learned later (like “philologist”) should be rated as late acquired.
+You will rate each word on a 1 to 19 scale:
+1 means "very early learned" (as early as possible in life),
+19 means "very late learned" (typically in adulthood or higher education),
+Values between 1 to 19 reflect gradual stages from early to late acquisition.
+Because words may remind you of other concepts or personal memories, please base your rating only on how early you think the word itself is typically learned in Turkish. Rate every word in the list. The output format must be a JSON object. For example: {"Word": "{Word}", "AoA": // Age of acquisition of the word expressed as a number from 1 to 19. 
+beğendin
+koruyucu
+sos
+bezelye
+sevk
+baba
+kıtır
+eko
+resmî
+kalın
+aptalca
+yarı
+nöbet
+güm
+bölme
+klan
+zihin
+suç
+enayi
+kül
+zımbırtı
+çorba
+merhametli
+medya
+berbat
+deney
+diken
+şikayet
+umursamaz
+esna
+çoban
+sünger
+kesik
+köprüye
+kütle
+sema
+haşır
+suni
+akışkan
+ağa
+deve
+kask
+öksürük
+boru
+olumlu
+biçilmiş
+gök
+çıkış
+kumru
+bor
+çizgi
+santral
+öpücük
+pisi
+umut
+şimşek
+diploma
+tahsisat
+bakla
+şaman
+kaktüs
+bar
+soğuk
+kafesi
+göbek
+şişko
+yıldız
+kurmak
+kafa
+uzak
+kilo
+muamele
+ilk
+hin
+koca
+kel
+küçük
+yaramaz
+taş
+kes
+hayal
+modül
+altın
+ısrar
+zencefil
+derin
+bant
+hemen
+argo
+gündüz
+kare
+üst
+bulut
+amir
+havza
+dikkatli
+bayrak
+kalabalık
+alay
+devrim
+karpuz
+vur
+telaffuz
+koştum
+kalp
+vızır
+örgü
+kasa
+ayak
+cila
+zeki
+pek
+çatlamış
+saygın
+kahkaha
+kova
+kıtlık
+muck
+göz
+sol
+paramparça
+istifa
+zurnacı
+yendi
+buhar
+baloncuk
+duymak
+yakarım
+onay
+sinsice
+homurdanıyor
+azamet
+ada
+cazip
+ebat
+yönetmelik
+müzik
+başarılı
+çıngırak
+kıvrık
+ideal
+guru
+şeytan
+iki
+şipşak
+ışık
+içten
+inanılmazlı
+repo
+cilt
+
+ASSISTANT: {
+  "beğendin": 3,
+  "koruyucu": 10,
+  "sos": 5,
+  "bezelye": 4,
+  "sevk": 11,
+  "baba": 1,
+  "kıtır": 6,
+  "eko": 13,
+  "resmî": 12,
+  "kalın": 5,
+  "aptalca": 7,
+  "yarı": 2,
+  "nöbet": 10,
+  "güm": 14,
+  "bölme": 6,
+  "klan": 13,
+  "zihin": 8,
+  "suç": 9,
+  "enayi": 7,
+  "kül": 4,
+  "zımbırtı": 10,
+  "çorba": 3,
+  "merhametli": 9,
+  "medya": 11,
+  "berbat": 5,
+  "deney": 12,
+  "diken": 4,
+  "şikayet": 8,
+  "umursamaz": 10,
+  "esna": 11,
+  "çoban": 6,
+  "sünger": 5,
+  "kesik": 6,
+  "köprüye": 7,
+  "kütle": 12,
+  "sema": 14,
+  "haşır": 10,
+  "suni": 13,
+  "akışkan": 12,
+  "ağa": 9,
+  "deve": 4,
+  "kask": 10,
+  "öksürük": 4,
+  "boru": 5,
+  "olumlu": 10,
+  "biçilmiş": 11,
+  "gök": 3,
+  "çıkış": 7,
+  "kumru": 12,
+  "bor": 6,
+  "çizgi": 6,
+  "santral": 13,
+  "öpücük": 4,
+  "pisi": 5,
+  "umut": 5,
+  "şimşek": 4,
+  "diploma": 15,
+  "tahsisat": 16,
+  "bakla": 4,
+  "şaman": 14,
+  "kaktüs": 12,
+  "bar": 10,
+  "soğuk": 4,
+  "kafesi": 7,
+  "göbek": 5,
+  "şişko": 6,
+  "yıldız": 3,
+  "kurmak": 6,
+  "kafa": 2,
+  "uzak": 6,
+  "kilo": 5,
+  "muamele": 10,
+  "ilk": 2,
+  "hin": 15,
+  "koca": 5,
+  "kel": 8,
+  "küçük": 2,
+  "yaramaz": 6,
+  "taş": 3,
+  "kes": 5,
+  "hayal": 7,
+  "modül": 14,
+  "altın": 4,
+  "ısrar": 8,
+  "zencefil": 9,
+  "derin": 6,
+  "bant": 5,
+  "hemen": 3,
+  "argo": 11,
+  "gündüz": 5,
+  "kare": 6,
+  "üst": 3,
+  "bulut": 4,
+  "amir": 10,
+  "havza": 12,
+  "dikkatli": 9,
+  "bayrak": 5,
+  "kalabalık": 8,
+  "alay": 9,
+  "devrim": 13,
+  "karpuz": 4,
+  "vur": 4,
+  "telaffuz": 14,
+  "koştum": 5,
+  "kalp": 3,
+  "vızır": 7,
+  "örgü": 6,
+  "kasa": 5,
+  "ayak": 2,
+  "cila": 9,
+  "zeki": 8,
+  "pek": 3,
+  "çatlamış": 10,
+  "saygın": 12,
+  "kahkaha": 4,
+  "kova": 4,
+  "kıtlık": 11,
+  "muck": 17,
+  "göz": 1,
+  "sol": 5,
+  "paramparça": 10,
+  "istifa": 14,
+  "zurnacı": 13,
+  "yendi": 5,
+  "buhar": 5,
+  "baloncuk": 5,
+  "duymak": 3,
+  "yakarım": 6,
+  "onay": 7,
+  "sinsice": 11,
+  "homurdanıyor": 10,
+  "azamet": 14,
+  "ada": 5,
+  "cazip": 10,
+  "ebat": 12,
+  "yönetmelik": 15,
+  "müzik": 7,
+  "başarılı": 11,
+  "çıngırak": 8,
+  "kıvrık": 8,
+  "ideal": 12,
+  "guru": 13,
+  "şeytan": 4,
+  "iki": 2,
+  "şipşak": 7,
+  "ışık": 3,
+  "içten": 9,
+  "inanılmazlı": 15,
+  "repo": 16,
+  "cilt": 8
+}
+
+USER: amblem
+blöf
+taburcu
+tüyo
+site
+piliç
+düt
+fırlattı
+boş
+düzgün
+savmacılık
+kâbus
+istiklal
+yepyeni
+oluk
+koptu
+kasıtlı
+masa
+tartım
+vida
+ağaç
+fısıltı
+tavan
+defol
+domuz
+takviye
+yuvarlak
+yastık
+tuğ
+judo
+pürüzsüz
+hıçkırık
+bayılıyorum
+zam
+çorap
+sabır
+erkek
+düpedüz
+rahibe
+üstat
+taç
+zıpzıp
+eylem
+kelebek
+bariz
+yazık
+çırpı
+içme
+tekme
+broş
+aşağı
+mal
+zevkli
+temas
+ateş
+ak
+halat
+gasp
+kale
+zoka
+ak
+tanıştık
+esir
+incelemek
+tıkırtı
+sır
+atak
+şebeke
+cadı
+paye
+lastik
+kuzen
+vıcık
+sıkıntılı
+giyecek
+teki
+kabuğu
+dansçı
+üzgün
+saat
+ıslak
+inkar
+tanecik
+eşek
+ileri
+şanslı
+seçim
+tekbir
+dostluk
+muştu
+akrep
+filolog
+ödül
+kalamata
+hücre
+hoşçakal
+badminton
+iğrenç
+dâhi
+mızrak
+lokum
+vasi
+bomba
+mâni
+solo
+minik
+kulak
+tez
+topluluk
+uzun
+kurtçuk
+model
+turşu
+buz
+karınca
+cıva
+sergi
+açık
+birazcık
+kımılda
+şövalye
+sürpriz
+sarımsak
+şak
+para
+aft
+şut
+göç
+dörtgen
+konsorsiyum
+tekne
+geyik
+fıçı
+acı
+kreş
+beka
+feda
+namuslu
+sert
+kıvırcık
+saklanma
+berrak
+düz
+koku
+indirmek
+yuva
+çağır
+net
+aziz
+kısa
+
+ASSISTANT: {
+  "amblem": 9,
+  "blöf": 13,
+  "taburcu": 12,
+  "tüyo": 14,
+  "site": 12,
+  "piliç": 4,
+  "düt": 11,
+  "fırlattı": 7,
+  "boş": 5,
+  "düzgün": 6,
+  "savmacılık": 14,
+  "kâbus": 8,
+  "istiklal": 13,
+  "yepyeni": 8,
+  "oluk": 9,
+  "koptu": 6,
+  "kasıtlı": 11,
+  "masa": 4,
+  "tartım": 10,
+  "vida": 8,
+  "ağaç": 4,
+  "fısıltı": 7,
+  "tavan": 5,
+  "defol": 10,
+  "domuz": 4,
+  "takviye": 13,
+  "yuvarlak": 5,
+  "yastık": 5,
+  "tuğ": 14,
+  "judo": 12,
+  "pürüzsüz": 10,
+  "hıçkırık": 6,
+  "bayılıyorum": 8,
+  "zam": 11,
+  "çorap": 5,
+  "sabır": 9,
+  "erkek": 5,
+  "düpedüz": 8,
+  "rahibe": 13,
+  "üstat": 11,
+  "taç": 6,
+  "zıpzıp": 10,
+  "eylem": 10,
+  "kelebek": 4,
+  "bariz": 9,
+  "yazık": 7,
+  "çırpı": 8,
+  "içme": 6,
+  "tekme": 5,
+  "broş": 12,
+  "aşağı": 5,
+  "mal": 7,
+  "zevkli": 8,
+  "temas": 9,
+  "ateş": 3,
+  "ak": 6,
+  "halat": 7,
+  "gasp": 12,
+  "kale": 6,
+  "zoka": 14,
+  "ak": 6,
+  "tanıştık": 6,
+  "esir": 10,
+  "incelemek": 12,
+  "tıkırtı": 7,
+  "sır": 6,
+  "atak": 7,
+  "şebeke": 11,
+  "cadı": 8,
+  "paye": 13,
+  "lastik": 5,
+  "kuzen": 9,
+  "vıcık": 10,
+  "sıkıntılı": 10,
+  "giyecek": 7,
+  "teki": 10,
+  "kabuğu": 7,
+  "dansçı": 11,
+  "üzgün": 7,
+  "saat": 4,
+  "ıslak": 5,
+  "inkar": 12,
+  "tanecik": 13,
+  "eşek": 4,
+  "ileri": 6,
+  "şanslı": 8,
+  "seçim": 11,
+  "tekbir": 10,
+  "dostluk": 7,
+  "muştu": 12,
+  "akrep": 6,
+  "filolog": 17,
+  "ödül": 6,
+  "kalamata": 9,
+  "hücre": 14,
+  "hoşçakal": 8,
+  "badminton": 13,
+  "iğrenç": 10,
+  "dâhi": 14,
+  "mızrak": 12,
+  "lokum": 5,
+  "vasi": 13,
+  "bomba": 10,
+  "mâni": 15,
+  "solo": 13,
+  "minik": 4,
+  "kulak": 3,
+  "tez": 7,
+  "topluluk": 9,
+  "uzun": 6,
+  "kurtçuk": 6,
+  "model": 11,
+  "turşu": 5,
+  "buz": 4,
+  "karınca": 5,
+  "cıva": 15,
+  "sergi": 12,
+  "açık": 5,
+  "birazcık": 6,
+  "kımılda": 7,
+  "şövalye": 13,
+  "sürpriz": 9,
+  "sarımsak": 5,
+  "şak": 8,
+  "para": 4,
+  "aft": 12,
+  "şut": 8,
+  "göç": 11,
+  "dörtgen": 8,
+  "konsorsiyum": 18,
+  "tekne": 10,
+  "geyik": 7,
+  "fıçı": 11,
+  "acı": 5,
+  "kreş": 5,
+  "beka": 14,
+  "feda": 12,
+  "namuslu": 12,
+  "sert": 8,
+  "kıvırcık": 8,
+  "saklanma": 10,
+  "berrak": 9,
+  "düz": 5,
+  "koku": 4,
+  "indirmek": 8,
+  "yuva": 5,
+  "çağır": 6,
+  "net": 10,
+  "aziz": 13,
+  "kısa": 4
+}
+
+USER: acıyor
+ağır
+tombul
+alt
+ara
+aşırı
+at
+bayağı
+bıçak
+birinci
+boşa
+canavar
+cılız
+cimri
+çabuk
+çarptık
+çat
+çatlak
+çattı
+çırp
+delilik
+dik
+değer
+doğal
+düdük
+eksik
+epey
+fırladı
+fısır
+geç
+gel
+gelecek
+gezi
+güneş
+gir
+görüntü
+güç
+gümbür
+güney
+gümüş
+gürültü
+hâlâ
+horluyor
+hoşt
+ihtiyar
+inanılmaz
+incelik
+kapat
+karanlık
+katil
+kavga
+keskin
+kırt
+kıvrak
+kıvrım
+kıymık
+kirpi
+kokarca
+korkunç
+koy
+kutsal
+kuzey
+melek
+meme
+merhamet
+metal
+mini
+miyav
+salak
+pat
+patlayıcı
+pekala
+pırlanta
+pırt
+pirinç
+pörçük
+pürüz
+rüya
+sağlam
+sahi
+sakin
+sıcaklık
+sıkı
+sıkışık
+sıradan
+sihirli
+sivri
+sivrisinek
+siyah
+sonsuz
+suçlu
+sus
+sürtük
+şarkı
+şaşırtıcı
+şeker
+tam
+tık
+tıkandı
+tırtıklı
+titriyor
+tuz
+hop
+uçtu
+uçurmak
+uzay
+vızıltı
+yağmur
+yapışkan
+yumurta
+yumuşakça
+yüksek
+zayıf
+zarar
+zıp
+zırh
+zikzak
+zonkluyor
+patlayacak
+hızlı
+oval
+rahat
+afet
+jön
+aktarım
+alabora
+alım
+mas
+amirlik
+arka
+arsa
+ayıp
+bas
+bebek
+beden
+bira
+büro
+cesaretsizlik
+ceza
+çatal
+çaydanlık
+çörek
+doktora
+emlakçı
+falaka
+fani
+farz
+folklor
+gaf
+gereksinim
+
+ASSISTANT: {
+  "acıyor": 5,
+  "ağır": 6,
+  "tombul": 6,
+  "alt": 5,
+  "ara": 5,
+  "aşırı": 8,
+  "at": 4,
+  "bayağı": 7,
+  "bıçak": 5,
+  "birinci": 8,
+  "boşa": 7,
+  "canavar": 10,
+  "cılız": 8,
+  "cimri": 9,
+  "çabuk": 5,
+  "çarptık": 7,
+  "çat": 6,
+  "çatlak": 8,
+  "çattı": 6,
+  "çırp": 7,
+  "delilik": 11,
+  "dik": 6,
+  "değer": 9,
+  "doğal": 7,
+  "düdük": 6,
+  "eksik": 7,
+  "epey": 7,
+  "fırladı": 6,
+  "fısır": 9,
+  "geç": 6,
+  "gel": 4,
+  "gelecek": 8,
+  "gezi": 7,
+  "güneş": 3,
+  "gir": 5,
+  "görüntü": 9,
+  "güç": 6,
+  "gümbür": 9,
+  "güney": 7,
+  "gümüş": 8,
+  "gürültü": 6,
+  "hâlâ": 6,
+  "horluyor": 8,
+  "hoşt": 10,
+  "ihtiyar": 10,
+  "inanılmaz": 9,
+  "incelik": 11,
+  "kapat": 7,
+  "karanlık": 5,
+  "katil": 11,
+  "kavga": 8,
+  "keskin": 6,
+  "kırt": 10,
+  "kıvrak": 7,
+  "kıvrım": 9,
+  "kıymık": 10,
+  "kirpi": 6,
+  "kokarca": 10,
+  "korkunç": 8,
+  "koy": 6,
+  "kutsal": 10,
+  "kuzey": 7,
+  "melek": 8,
+  "meme": 4,
+  "merhamet": 7,
+  "metal": 9,
+  "mini": 7,
+  "miyav": 5,
+  "salak": 6,
+  "pat": 6,
+  "patlayıcı": 12,
+  "pekala": 7,
+  "pırlanta": 12,
+  "pırt": 11,
+  "pirinç": 5,
+  "pörçük": 11,
+  "pürüz": 10,
+  "rüya": 8,
+  "sağlam": 7,
+  "sahi": 6,
+  "sakin": 7,
+  "sıcaklık": 6,
+  "sıkı": 7,
+  "sıkışık": 8,
+  "sıradan": 8,
+  "sihirli": 10,
+  "sivri": 6,
+  "sivrisinek": 6,
+  "siyah": 5,
+  "sonsuz": 11,
+  "suçlu": 9,
+  "sus": 7,
+  "sürtük": 10,
+  "şarkı": 7,
+  "şaşırtıcı": 10,
+  "şeker": 5,
+  "tam": 6,
+  "tık": 6,
+  "tıkandı": 9,
+  "tırtıklı": 10,
+  "titriyor": 8,
+  "tuz": 5,
+  "hop": 6,
+  "uçtu": 6,
+  "uçurmak": 8,
+  "uzay": 11,
+  "vızıltı": 8,
+  "yağmur": 5,
+  "yapışkan": 9,
+  "yumurta": 4,
+  "yumuşakça": 7,
+  "yüksek": 6,
+  "zayıf": 6,
+  "zarar": 7,
+  "zıp": 9,
+  "zırh": 11,
+  "zikzak": 10,
+  "zonkluyor": 10,
+  "patlayacak": 12,
+  "hızlı": 6,
+  "oval": 8,
+  "rahat": 7,
+  "afet": 11,
+  "jön": 15,
+  "aktarım": 13,
+  "alabora": 14,
+  "alım": 9,
+  "mas": 14,
+  "amirlik": 13,
+  "arka": 5,
+  "arsa": 12,
+  "ayıp": 10,
+  "bas": 6,
+  "bebek": 2,
+  "beden": 7,
+  "bira": 7,
+  "büro": 12,
+  "cesaretsizlik": 13,
+  "ceza": 9,
+  "çatal": 5,
+  "çaydanlık": 9,
+  "çörek": 5,
+  "doktora": 14,
+  "emlakçı": 13,
+  "falaka": 14,
+  "fani": 12,
+  "farz": 12,
+  "folklor": 13,
+  "gaf": 11,
+  "gereksinim": 12
+}
+
+USER: hektar
+herkes
+hit
+idam
+karton
+kaşan
+kil
+kokpit
+koltuk
+kriminoloji
+kuka
+kuraklık
+lanet
+mezalim
+lime
+mama
+marul
+mink
+meclis
+merdane
+mevzuat
+mil
+motosiklet
+müktesebat
+naif
+nitelik
+ofis
+ormancılık
+parite
+plaket
+rom
+saki
+sevinç
+sığa
+silsile
+sivil
+nan
+sunu
+süit
+şeftali
+taka
+tercüman
+toksikolog
+niş
+törpü
+uğraş
+üzüm
+vekil
+yansıtıcı
+hap
+yazar
+yönetici
+yüksük
+zamk
+zürafa
+tekerleme
+tahmin
+boya
+sera
+kaya
+dilek
+akaç
+talk
+ala
+ast
+bakalit
+eşey
+eten
+şamandıra
+haya
+ihya
+suma
+iktiza
+yuna
+ait
+amiral
+antrenman
+arazi
+bataklık
+tokat
+logo
+beyefendi
+boyut
+cevap
+çalışkan
+çete
+dalga
+lider
+doğaüstü
+tünel
+dönen
+düğün
+ek
+elbiseli
+esrarengiz
+ev
+felsefe
+fidye
+fikir
+gurur
+havuz
+hoş
+ipek
+işçi
+kahve
+kaplan
+kırıcı
+kiraz
+korsan
+limon
+medyum
+mis
+muhafaza
+narin
+neşeli
+nişanlı
+okul
+olağan
+olumsuz
+pratik
+soluk
+rehber
+rehin
+savaş
+saygılı
+seri
+sessiz
+hatun
+yarış
+sürekli
+şahıs
+şerefe
+şükran
+takip
+kuşku
+tedirgin
+telefon
+tesadüfen
+karate
+velet
+yaban
+yanlış
+yapay
+yaralı
+yaşlı
+yolculuklar
+yön
+zengin
+zor
+doğum
+
+
+ASSISTANT: {
+  "hektar": 14,
+  "herkes": 6,
+  "hit": 13,
+  "idam": 12,
+  "karton": 6,
+  "kaşan": 14,
+  "kil": 7,
+  "kokpit": 13,
+  "koltuk": 6,
+  "kriminoloji": 17,
+  "kuka": 8,
+  "kuraklık": 10,
+  "lanet": 9,
+  "mezalim": 13,
+  "lime": 12,
+  "mama": 4,
+  "marul": 5,
+  "mink": 14,
+  "meclis": 12,
+  "merdane": 13,
+  "mevzuat": 14,
+  "mil": 10,
+  "motosiklet": 11,
+  "müktesebat": 15,
+  "naif": 12,
+  "nitelik": 12,
+  "ofis": 11,
+  "ormancılık": 14,
+  "parite": 13,
+  "plaket": 9,
+  "rom": 12,
+  "saki": 11,
+  "sevinç": 7,
+  "sığa": 11,
+  "silsile": 11,
+  "sivil": 10,
+  "nan": 15,
+  "sunu": 14,
+  "süit": 13,
+  "şeftali": 5,
+  "taka": 10,
+  "tercüman": 12,
+  "toksikolog": 17,
+  "niş": 11,
+  "törpü": 8,
+  "uğraş": 10,
+  "üzüm": 5,
+  "vekil": 12,
+  "yansıtıcı": 11,
+  "hap": 6,
+  "yazar": 11,
+  "yönetici": 11,
+  "yüksük": 14,
+  "zamk": 13,
+  "zürafa": 7,
+  "tekerleme": 8,
+  "tahmin": 10,
+  "boya": 5,
+  "sera": 10,
+  "kaya": 6,
+  "dilek": 8,
+  "akaç": 13,
+  "talk": 14,
+  "ala": 7,
+  "ast": 12,
+  "bakalit": 14,
+  "eşey": 11,
+  "eten": 10,
+  "şamandıra": 10,
+  "haya": 13,
+  "ihya": 14,
+  "suma": 15,
+  "iktiza": 15,
+  "yuna": 14,
+  "ait": 9,
+  "amiral": 12,
+  "antrenman": 11,
+  "arazi": 10,
+  "bataklık": 10,
+  "tokat": 9,
+  "logo": 12,
+  "beyefendi": 11,
+  "boyut": 9,
+  "cevap": 6,
+  "çalışkan": 9,
+  "çete": 11,
+  "dalga": 7,
+  "lider": 9,
+  "doğaüstü": 13,
+  "tünel": 10,
+  "dönen": 8,
+  "düğün": 8,
+  "ek": 6,
+  "elbiseli": 10,
+  "esrarengiz": 12,
+  "ev": 3,
+  "felsefe": 15,
+  "fidye": 13,
+  "fikir": 8,
+  "gurur": 9,
+  "havuz": 7,
+  "hoş": 7,
+  "ipek": 10,
+  "işçi": 7,
+  "kahve": 5,
+  "kaplan": 6,
+  "kırıcı": 11,
+  "kiraz": 5,
+  "korsan": 11,
+  "limon": 5,
+  "medyum": 13,
+  "mis": 12,
+  "muhafaza": 12,
+  "narin": 10,
+  "neşeli": 7,
+  "nişanlı": 10,
+  "okul": 5,
+  "olağan": 9,
+  "olumsuz": 10,
+  "pratik": 9,
+  "soluk": 8,
+  "rehber": 9,
+  "rehin": 14,
+  "savaş": 8,
+  "saygılı": 9,
+  "seri": 11,
+  "sessiz": 8,
+  "hatun": 12,
+  "yarış": 9,
+  "sürekli": 9,
+  "şahıs": 8,
+  "şerefe": 13,
+  "şükran": 9,
+  "takip": 10,
+  "kuşku": 10,
+  "tedirgin": 10,
+  "telefon": 9,
+  "tesadüfen": 10,
+  "karate": 12,
+  "velet": 11,
+  "yaban": 10,
+  "yanlış": 7,
+  "yapay": 11,
+  "yaralı": 10,
+  "yaşlı": 8,
+  "yolculuklar": 11,
+  "yön": 8,
+  "zengin": 9,
+  "zor": 8,
+  "doğum": 6
+}
+
+USER: cik
+çığlık
+çiçek
+kelime
+kırık
+patlak
+patlama
+pır
+tıklım
+yavaş
+zıpkın
+aç
+annemin
+arada
+bağırma
+balon
+bangır
+biri
+biricik
+bir
+boncuk
+boyunca
+buçuk
+cam
+cıvıl
+cici
+cüce
+çağlar
+çağlayan
+çarpışmaya
+çatışma
+çınlıyor
+çın
+çırpıda
+çırpınan
+çirkin
+dua
+dede
+dışı
+geçen
+eyvah
+geçmiş
+geriye
+gezmek
+gıcır
+göl
+güçlü
+gümbürtü
+güzelsin
+hal
+hart
+hav
+ilginç
+ince
+kabarcık
+kapalı
+karşıya
+kılıç
+kıvrılıp
+komik
+korku
+kurt
+renk
+makas
+muhteşem
+nefes
+ön
+parça
+parıltısı
+parlak
+patladı
+patlatmak
+pembe
+pırıl
+pırıltı
+pis
+pofuduk
+sahte
+ses
+sessizlik
+sıcak
+sıfır
+sık
+şişman
+tehlikeli
+temiz
+tıkılıp
+tıkır
+tıkmak
+tırnak
+tomurcuk
+topu
+toz
+allah
+tükürük
+uçak
+tuzak
+uçurumdan
+uçuşu
+vahim
+vahşet
+vahşice
+vız
+yanak
+yukarı
+yumuşak
+yüce
+zıkkım
+zıpla
+zil
+zirve
+müthiş
+adaptasyon
+usul
+ajan
+amaç
+anahtar
+uzam
+ayı
+ayna
+bacak
+baharat
+bariyer
+basımcılık
+blok
+boşaltım
+burç
+burun
+çeşme
+çilek
+dadı
+dalgınlık
+darı
+dem
+dikkatsizlik
+dolaşım
+dondurucu
+dram
+eğitmenlik
+enkaz
+evrak
+fener
+fiş
+gaddarlık
+gen
+gevşeklik
+görkem
+gözlük
+hain
+hendek
+
+ASSISTANT: {
+  "cik": 6,
+  "çığlık": 7,
+  "çiçek": 5,
+  "kelime": 8,
+  "kırık": 7,
+  "patlak": 8,
+  "patlama": 9,
+  "pır": 8,
+  "tıklım": 9,
+  "yavaş": 6,
+  "zıpkın": 10,
+  "aç": 5,
+  "annemin": 6,
+  "arada": 7,
+  "bağırma": 8,
+  "balon": 5,
+  "bangır": 10,
+  "biri": 5,
+  "biricik": 8,
+  "bir": 2,
+  "boncuk": 5,
+  "boyunca": 7,
+  "buçuk": 7,
+  "cam": 5,
+  "cıvıl": 9,
+  "cici": 6,
+  "cüce": 7,
+  "çağlar": 9,
+  "çağlayan": 8,
+  "çarpışmaya": 10,
+  "çatışma": 10,
+  "çınlıyor": 8,
+  "çın": 8,
+  "çırpıda": 9,
+  "çırpınan": 9,
+  "çirkin": 7,
+  "dua": 8,
+  "dede": 6,
+  "dışı": 7,
+  "geçen": 6,
+  "eyvah": 7,
+  "geçmiş": 8,
+  "geriye": 7,
+  "gezmek": 7,
+  "gıcır": 8,
+  "göl": 5,
+  "güçlü": 7,
+  "gümbürtü": 8,
+  "güzelsin": 7,
+  "hal": 6,
+  "hart": 11,
+  "hav": 6,
+  "ilginç": 8,
+  "ince": 6,
+  "kabarcık": 7,
+  "kapalı": 7,
+  "karşıya": 7,
+  "kılıç": 8,
+  "kıvrılıp": 9,
+  "komik": 7,
+  "korku": 7,
+  "kurt": 6,
+  "renk": 5,
+  "makas": 6,
+  "muhteşem": 10,
+  "nefes": 6,
+  "ön": 5,
+  "parça": 6,
+  "parıltısı": 8,
+  "parlak": 6,
+  "patladı": 7,
+  "patlatmak": 8,
+  "pembe": 6,
+  "pırıl": 8,
+  "pırıltı": 8,
+  "pis": 7,
+  "pofuduk": 10,
+  "sahte": 8,
+  "ses": 5,
+  "sessizlik": 7,
+  "sıcak": 5,
+  "sıfır": 6,
+  "sık": 7,
+  "şişman": 7,
+  "tehlikeli": 9,
+  "temiz": 7,
+  "tıkılıp": 10,
+  "tıkır": 8,
+  "tıkmak": 9,
+  "tırnak": 6,
+  "tomurcuk": 7,
+  "topu": 5,
+  "toz": 6,
+  "allah": 8,
+  "tükürük": 7,
+  "uçak": 8,
+  "tuzak": 9,
+  "uçurumdan": 10,
+  "uçuşu": 9,
+  "vahim": 10,
+  "vahşet": 10,
+  "vahşice": 11,
+  "vız": 8,
+  "yanak": 6,
+  "yukarı": 6,
+  "yumuşak": 6,
+  "yüce": 9,
+  "zıkkım": 10,
+  "zıpla": 8,
+  "zil": 7,
+  "zirve": 11,
+  "müthiş": 9,
+  "adaptasyon": 16,
+  "usul": 12,
+  "ajan": 14,
+  "amaç": 8,
+  "anahtar": 7,
+  "uzam": 13,
+  "ayı": 5,
+  "ayna": 5,
+  "bacak": 5,
+  "baharat": 8,
+  "bariyer": 12,
+  "basımcılık": 15,
+  "blok": 10,
+  "boşaltım": 12,
+  "burç": 13,
+  "burun": 4,
+  "çeşme": 7,
+  "çilek": 5,
+  "dadı": 6,
+  "dalgınlık": 10,
+  "darı": 6,
+  "dem": 8,
+  "dikkatsizlik": 10,
+  "dolaşım": 12,
+  "dondurucu": 11,
+  "dram": 12,
+  "eğitmenlik": 14,
+  "enkaz": 11,
+  "evrak": 12,
+  "fener": 7,
+  "fiş": 9,
+  "gaddarlık": 12,
+  "gen": 11,
+  "gevşeklik": 10,
+  "görkem": 13,
+  "gözlük": 8,
+  "hain": 12,
+  "hendek": 11
+}
+
+USER: homojenlik
+ısı
+ıstakoz
+ülkü
+iris
+kabile
+kapitalizm
+vaşak
+karşılık
+kazak
+kıskaç
+kıyak
+kilit
+koşum
+köşk
+kuğu
+madenci
+mandıra
+mantar
+masumiyet
+merdiven
+meşrubat
+motor
+muhtaç
+nota
+olanak
+vazo
+otobüs
+önerge
+parmak
+pencere
+post
+sarkaçlı
+vücut
+sefa
+sel
+sıhhat
+sıpa
+sirk
+sözcük
+sucu
+şaheser
+şaka
+şapka
+şike
+şive
+tabu
+takoz
+tane
+tanı
+tatlı
+zebra
+tavuk
+tere
+tıkaç
+topaç
+tur
+yalı
+tuzluk
+tüfek
+yelek
+uçuk
+uyuz
+deli
+depo
+bulgur
+heykel
+sağlıklı
+abaküs
+yakın
+açlık
+adres
+ağız
+altı
+mantıksız
+armağan
+aşık
+başa
+belki
+beslenme
+bisküvi
+cumhuriyet
+büyükelçi
+insanım
+dağ
+davul
+denizci
+devlet
+dinlen
+dizi
+eğil
+gazete
+giysi
+görevin
+hamilelik
+hassas
+hayran
+siper
+??laç
+iletişim
+isim
+izin
+keşif
+dedikodu
+hasır
+alçak
+konuşan
+sahtekar
+küresel
+kütüphane
+maden
+hatalı
+mayın
+mikrofon
+mutsuz
+mum
+olmak
+kıl
+ölümcül
+reklam
+tipik
+rutin
+palyaço
+sığır
+silah
+sohbet
+sözlü
+şair
+takas
+sulamak
+tilki
+tiyatro
+tütün
+çapraz
+gençlik
+yakıt
+yaklaş
+yolcu
+çöl
+yüzyıl
+zararsız
+zevk
+güvence
+imparator
+ruhsal
+sosyal
+filo
+un
+şehir
+çiftlik
+
+ASSISTANT: {
+  "homojenlik": 17,
+  "ısı": 6,
+  "ıstakoz": 10,
+  "ülkü": 12,
+  "iris": 9,
+  "kabile": 11,
+  "kapitalizm": 15,
+  "vaşak": 13,
+  "karşılık": 8,
+  "kazak": 6,
+  "kıskaç": 9,
+  "kıyak": 12,
+  "kilit": 7,
+  "koşum": 10,
+  "köşk": 11,
+  "kuğu": 7,
+  "madenci": 12,
+  "mandıra": 13,
+  "mantar": 6,
+  "masumiyet": 10,
+  "merdiven": 7,
+  "meşrubat": 7,
+  "motor": 10,
+  "muhtaç": 11,
+  "nota": 10,
+  "olanak": 10,
+  "vazo": 8,
+  "otobüs": 8,
+  "önerge": 12,
+  "parmak": 5,
+  "pencere": 6,
+  "post": 9,
+  "sarkaçlı": 12,
+  "vücut": 6,
+  "sefa": 11,
+  "sel": 8,
+  "sıhhat": 10,
+  "sıpa": 13,
+  "sirk": 12,
+  "sözcük": 7,
+  "sucu": 11,
+  "şaheser": 14,
+  "şaka": 6,
+  "şapka": 5,
+  "şike": 12,
+  "şive": 13,
+  "tabu": 12,
+  "takoz": 10,
+  "tane": 5,
+  "tanı": 8,
+  "tatlı": 5,
+  "zebra": 8,
+  "tavuk": 4,
+  "tere": 11,
+  "tıkaç": 10,
+  "topaç": 8,
+  "tur": 9,
+  "yalı": 12,
+  "tuzluk": 8,
+  "tüfek": 10,
+  "yelek": 7,
+  "uçuk": 11,
+  "uyuz": 13,
+  "deli": 9,
+  "depo": 10,
+  "bulgur": 6,
+  "heykel": 10,
+  "sağlıklı": 8,
+  "abaküs": 14,
+  "yakın": 6,
+  "açlık": 7,
+  "adres": 11,
+  "ağız": 4,
+  "altı": 5,
+  "mantıksız": 10,
+  "armağan": 8,
+  "aşık": 9,
+  "başa": 7,
+  "belki": 7,
+  "beslenme": 9,
+  "bisküvi": 6,
+  "cumhuriyet": 13,
+  "büyükelçi": 15,
+  "insanım": 8,
+  "dağ": 5,
+  "davul": 8,
+  "denizci": 12,
+  "devlet": 9,
+  "dinlen": 8,
+  "dizi": 9,
+  "eğil": 10,
+  "gazete": 9,
+  "giysi": 6,
+  "görevin": 10,
+  "hamilelik": 12,
+  "hassas": 11,
+  "hayran": 8,
+  "siper": 11,
+  "??laç": 11,
+  "iletişim": 12,
+  "isim": 5,
+  "izin": 7,
+  "keşif": 11,
+  "dedikodu": 10,
+  "hasır": 10,
+  "alçak": 10,
+  "konuşan": 10,
+  "sahtekar": 11,
+  "küresel": 14,
+  "kütüphane": 13,
+  "maden": 10,
+  "hatalı": 10,
+  "mayın": 12,
+  "mikrofon": 12,
+  "mutsuz": 11,
+  "mum": 5,
+  "olmak": 6,
+  "kıl": 6,
+  "ölümcül": 12,
+  "reklam": 11,
+  "tipik": 11,
+  "rutin": 11,
+  "palyaço": 12,
+  "sığır": 5,
+  "silah": 7,
+  "sohbet": 8,
+  "sözlü": 10,
+  "şair": 13,
+  "takas": 11,
+  "sulamak": 9,
+  "tilki": 7,
+  "tiyatro": 13,
+  "tütün": 11,
+  "çapraz": 11,
+  "gençlik": 10,
+  "yakıt": 10,
+  "yaklaş": 9,
+  "yolcu": 8,
+  "çöl": 9,
+  "yüzyıl": 14,
+  "zararsız": 10,
+  "zevk": 7,
+  "güvence": 11,
+  "imparator": 14,
+  "ruhsal": 13,
+  "sosyal": 11,
+  "filo": 12,
+  "un": 5,
+  "şehir": 7,
+  "çiftlik": 10
+}
+
+USER: ilaç
+
+ASSISTANT: {
+  "ilaç": 8
+}
+
+USER: yanlış
+
+ASSISTANT: {
+  "yanlış": 7
+}
+
+Conversation settings
+title: Turkish Word Acquisition Ages
+model-name: Qwen 3 30B A3B Instruct 2507
+model: qwen3-30b-a3b-instruct-2507
+temperature: 0
+top_p: 1

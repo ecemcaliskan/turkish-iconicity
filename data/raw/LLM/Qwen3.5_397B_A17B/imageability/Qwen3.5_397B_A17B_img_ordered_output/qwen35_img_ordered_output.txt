@@ -1,0 +1,2664 @@
+SYSTEM: You are a helpful assistant.
+
+USER: Complete the following task as a native speaker of Turkish. Words differ in their capacity to arouse mental images of things or events. Some words arouse a sensory experience, such as a mental picture or sound, very quickly and easily whereas other words may do so only with difficulty (i.e., after a long delay) or not at all. The purpose of this experiment is to rate a list of Turkish words as to the ease or difficulty with which they arouse mental images. Any word that arouses a mental image very quickly and easily should be given a high imagery rating (7). Any word that arouses a mental image with difficulty or not at all should be given a low rating (1). For example, think of the word “ EAGLE .” “ EAGLE ” would probably arouse
+an image (e.g., of the Morehead State University mascot) relatively easily and would be rated as high. “ RELEVANT ” would probably do so with difficulty and be rated as low imagery. Ratings between 2 and 6 indicate intermediate values. The output format must be a JSON object. For example: {"Word": "{Word}", "Imageability": // Imageability of the word expressed as a number from 1 to 7.""" beğendin
+koruyucu
+sos
+bezelye
+sevk
+baba
+kıtır
+eko
+resmî
+kalın
+aptalca
+yarı
+nöbet
+güm
+bölme
+klan
+zihin
+suç
+enayi
+kül
+zımbırtı
+çorba
+merhametli
+medya
+berbat
+deney
+diken
+şikayet
+umursamaz
+esna
+çoban
+sünger
+kesik
+köprüye
+kütle
+sema
+haşır
+suni
+akışkan
+ağa
+deve
+kask
+öksürük
+boru
+olumlu
+biçilmiş
+gök
+çıkış
+kumru
+bor
+çizgi
+santral
+öpücük
+pisi
+umut
+şimşek
+diploma
+tahsisat
+bakla
+şaman
+kaktüs
+bar
+soğuk
+kafesi
+göbek
+şişko
+yıldız
+kurmak
+kafa
+uzak
+kilo
+muamele
+ilk
+hin
+koca
+kel
+küçük
+yaramaz
+taş
+kes
+hayal
+modül
+altın
+ısrar
+zencefil
+derin
+bant
+hemen
+argo
+gündüz
+kare
+üst
+bulut
+amir
+havza
+dikkatli
+bayrak
+kalabalık
+alay
+devrim
+karpuz
+vur
+telaffuz
+koştum
+kalp
+vızır
+örgü
+kasa
+ayak
+cila
+zeki
+pek
+çatlamış
+saygın
+kahkaha
+kova
+kıtlık
+muck
+göz
+sol
+paramparça
+istifa
+zurnacı
+yendi
+buhar
+baloncuk
+duymak
+yakarım
+onay
+sinsice
+homurdanıyor
+azamet
+ada
+cazip
+ebat
+yönetmelik
+müzik
+başarılı
+çıngırak
+kıvrık
+ideal
+guru
+şeytan
+iki
+şipşak
+ışık
+içten
+inanılmazlı
+repo
+cilt
+
+ASSISTANT: <think>The user wants me to rate a list of Turkish words based on their imageability - how easily they arouse mental images. This is a psycholinguistic task where I need to rate each word from 1 (difficult to form mental image) to 7 (very easy to form mental image).
+
+Let me go through each word and assign an imageability rating:
+
+1. beğendin (you liked) - abstract verb form, low imagery ~2
+2. koruyucu (protective/protector) - somewhat abstract but can imagine a protector ~4
+3. sos (sauce) - concrete, can see/taste sauce ~6
+4. bezelye (pea) - very concrete, easy to visualize ~7
+5. sevk (dispatch/enthusiasm) - abstract concept ~2
+6. baba (father) - concrete person, easy to visualize ~7
+7. kıtır (crispy) - sensory word, can imagine the sound/texture ~6
+8. eko (echo) - can imagine sound echoing ~5
+9. resmî (official) - abstract adjective ~2
+10. kalın (thick) - can visualize thickness ~5
+11. aptalca (stupidly) - abstract adverb ~2
+12. yarı (half) - somewhat abstract ~3
+13. nöbet (duty/watch) - can imagine a guard on duty ~5
+14. güm (boom/explosion sound) - onomatopoeic, can hear it ~6
+15. bölme (compartment/division) - can visualize ~5
+16. klan (clan) - abstract group concept ~3
+17. zihin (mind) - abstract but can imagine a head/brain ~3
+18. suç (crime) - abstract concept ~3
+19. enayi (sucker/fool) - can imagine a person ~5
+20. kül (ash) - concrete, can see ash ~6
+
+
+21. zımbırtı (gadget/thingamajig) - vague object ~4
+22. çorba (soup) - very concrete, can see/smell ~7
+23. merhametli (merciful) - abstract quality ~3
+24. medya (media) - abstract concept ~3
+25. berbat (terrible) - abstract adjective ~2
+26. deney (experiment) - can visualize lab scene ~5
+27. diken (thorn) - very concrete, can see/feel ~7
+28. şikayet (complaint) - abstract ~3
+29. umursamaz (indifferent) - abstract personality trait ~2
+30. esna (during) - abstract temporal ~2
+31. çoban (shepherd) - concrete person, easy to visualize ~7
+32. sünger (sponge) - very concrete ~7
+33. kesik (cut) - can visualize a cut ~6
+34. köprüye (to the bridge) - concrete location ~6
+35. kütle (mass) - somewhat abstract physics concept ~3
+36. sema (sky/heaven) - can visualize sky ~6
+37. haşır (rustling sound) - auditory, can imagine ~5
+38. suni (artificial) - abstract adjective ~3
+39. akışkan (fluid) - can visualize liquid flowing ~5
+40. ağa (landlord/agha) - can imagine a person ~5
+41. deve (camel) - very concrete animal ~7
+42. kask (helmet) - concrete object ~7
+43. öksürük (cough) - can hear/feel it ~6
+44. boru (pipe) - concrete object ~6
+45. olumlu (positive) - abstract ~2
+46. biçilmiş (tailored/cut) - can visualize ~5
+47. gök (sky) - very concrete, easy to visualize ~7
+48. çıkış (exit) - can visualize a sign/door ~5
+49. kumru (turtledove) - concrete bird ~6
+50. bor (boron/mineral) - somewhat abstract ~4
+51. çizgi (line) - concrete, can draw ~6
+52. santral (switchboard/central) - can visualize ~5
+53. öpücük (kiss) - concrete action ~6
+54. pisi (kitty cat sound) - onomatopoeic ~6
+55. umut (hope) - abstract emotion ~3
+56. şimşek (lightning) - very concrete, visual ~7
+57. diploma (diploma) - concrete object ~6
+58. tahsisat (allowance/allocation) - abstract ~2
+59. bakla (fava bean) - concrete food ~6
+60. şaman (shaman) - can visualize a person ~5
+61. kaktüs (cactus) - very concrete plant ~7
+62. bar (bar) - concrete place ~6
+63. soğuk (cold) - sensory, can feel ~5
+64. kafesi (its cage) - concrete object ~6
+65. göbek (belly button) - concrete body part ~6
+66. şişko (chubby) - can visualize a person ~5
+67. yıldız (star) - very concrete, visual ~7
+68. kurmak (to set up) - abstract verb ~3
+69. kafa (head) - concrete body part ~6
+70. uzak (far) - abstract spatial ~3
+71. kilo (kilo) - can visualize weight/scale ~5
+72. muamele (treatment) - abstract ~2
+73. ilk (first) - abstract ~2
+74. hin (cunning) - abstract quality ~3
+75. koca (husband/big) - concrete person ~6
+76. kel (bald) - can visualize ~6
+77. küçük (small) - abstract size ~4
+78. yaramaz (naughty) - can visualize a child ~5
+79. taş (stone) - very concrete ~7
+80. kes (cut) - action, can visualize ~5
+81. hayal (imagination/dream) - abstract ~3
+82. modül (module) - somewhat abstract ~4
+83. altın (gold) - concrete, can see ~7
+84. ısrar (insistence) - abstract ~2
+85. zencefil (ginger) - concrete spice ~6
+86. derin (deep) - can visualize depth ~5
+87. bant (tape) - concrete object ~6
+88. hemen (immediately) - abstract temporal ~2
+89. argo (slang) - abstract concept ~3
+90. gündüz (daytime) - can visualize daylight ~5
+91. kare (square) - concrete shape ~6
+92. üst (upper) - abstract spatial ~3
+93. bulut (cloud) - very concrete, visual ~7
+94. amir (boss) - can visualize a person ~5
+95. havza (basin) - can visualize geographical ~5
+96. dikkatli (careful) - abstract quality ~3
+97. bayrak (flag) - concrete object ~7
+98. kalabalık (crowd) - can visualize many people ~6
+99. alay (mockery/regiment) - abstract ~3
+100. devrim (revolution) - abstract concept ~3
+101. karpuz (watermelon) - very concrete ~7
+102. vur (hit) - action, can visualize ~5
+103. telaffuz (pronunciation) - abstract ~2
+104. koştum (I ran) - action, can visualize ~5
+105. kalp (heart) - concrete organ/symbol ~7
+106. vızır (buzzing sound) - onomatopoeic ~6
+107. örgü (knitting) - concrete, can visualize ~6
+108. kasa (safe/box) - concrete object ~6
+109. ayak (foot) - concrete body part ~7
+110. cila (polish) - can visualize shiny surface ~5
+111. zeki (intelligent) - abstract quality ~3
+112. pek (very) - abstract adverb ~2
+113. çatlamış (cracked) - can visualize ~6
+114. saygın (respected) - abstract ~3
+115. kahkaha (laughter) - can hear it ~6
+116. kova (bucket) - concrete object ~7
+117. kıtlık (scarcity) - abstract ~2
+118. muck - not Turkish, skip or rate low ~1
+119. göz (eye) - very concrete ~7
+120. sol (left) - abstract direction ~3
+121. paramparça (shattered) - can visualize ~6
+122. istifa (resignation) - abstract ~3
+123. zurnacı (zurna player) - can visualize person ~6
+124. yendi (defeated) - abstract action ~3
+125. buhar (steam) - concrete, can see ~6
+126. baloncuk (bubble) - very concrete, visual ~7
+127. duymak (to hear) - abstract verb ~3
+128. yakarım (I'll burn) - action, can visualize ~5
+129. onay (approval) - abstract ~2
+130. sinsice (sneakily) - abstract adverb ~2
+131. homurdanıyor (grumbling) - can hear it ~5
+132. azamet (grandeur) - abstract ~2
+133. ada (island) - concrete, can visualize ~7
+134. cazip (attractive) - abstract ~3
+135. ebat (size/dimensions) - somewhat abstract ~4
+136. yönetmelik (regulation) - abstract document ~2
+137. müzik (music) - can hear it ~6
+138. başarılı (successful) - abstract ~3
+139. çıngırak (bell/rattle) - concrete, can hear ~6
+140. kıvrık (curly) - can visualize ~5
+141. ideal (ideal) - abstract ~2
+142. guru (guru) - can visualize a person ~5
+143. şeytan (devil) - can visualize ~6
+144. iki (two) - abstract number ~3
+145. şipşak (quickly/in a flash) - abstract adverb ~3
+146. ışık (light) - concrete, can see ~7
+147. içten (sincere) - abstract ~3
+148. inanılmazlı - seems like typo, maybe "inanılmaz" (incredible) - abstract ~2
+149. repo (repo) - abstract financial ~2
+150. cilt (volume/skin) - concrete ~5
+
+I need to format this as JSON with each word and its imageability rating.
+</think>
+
+I'll rate each Turkish word based on how easily it arouses mental images, from 1 (difficult/abstract) to 7 (easy/concrete).
+
+```json
+[
+  {"Word": "beğendin", "Imageability": 2},
+  {"Word": "koruyucu", "Imageability": 4},
+  {"Word": "sos", "Imageability": 6},
+  {"Word": "bezelye", "Imageability": 7},
+  {"Word": "sevk", "Imageability": 2},
+  {"Word": "baba", "Imageability": 7},
+  {"Word": "kıtır", "Imageability": 6},
+  {"Word": "eko", "Imageability": 5},
+  {"Word": "resmî", "Imageability": 2},
+  {"Word": "kalın", "Imageability": 5},
+  {"Word": "aptalca", "Imageability": 2},
+  {"Word": "yarı", "Imageability": 3},
+  {"Word": "nöbet", "Imageability": 5},
+  {"Word": "güm", "Imageability": 6},
+  {"Word": "bölme", "Imageability": 5},
+  {"Word": "klan", "Imageability": 3},
+  {"Word": "zihin", "Imageability": 3},
+  {"Word": "suç", "Imageability": 3},
+  {"Word": "enayi", "Imageability": 5},
+  {"Word": "kül", "Imageability": 6},
+  {"Word": "zımbırtı", "Imageability": 4},
+  {"Word": "çorba", "Imageability": 7},
+  {"Word": "merhametli", "Imageability": 3},
+  {"Word": "medya", "Imageability": 3},
+  {"Word": "berbat", "Imageability": 2},
+  {"Word": "deney", "Imageability": 5},
+  {"Word": "diken", "Imageability": 7},
+  {"Word": "şikayet", "Imageability": 3},
+  {"Word": "umursamaz", "Imageability": 2},
+  {"Word": "esna", "Imageability": 2},
+  {"Word": "çoban", "Imageability": 7},
+  {"Word": "sünger", "Imageability": 7},
+  {"Word": "kesik", "Imageability": 6},
+  {"Word": "köprüye", "Imageability": 6},
+  {"Word": "kütle", "Imageability": 3},
+  {"Word": "sema", "Imageability": 6},
+  {"Word": "haşır", "Imageability": 5},
+  {"Word": "suni", "Imageability": 3},
+  {"Word": "akışkan", "Imageability": 5},
+  {"Word": "ağa", "Imageability": 5},
+  {"Word": "deve", "Imageability": 7},
+  {"Word": "kask", "Imageability": 7},
+  {"Word": "öksürük", "Imageability": 6},
+  {"Word": "boru", "Imageability": 6},
+  {"Word": "olumlu", "Imageability": 2},
+  {"Word": "biçilmiş", "Imageability": 5},
+  {"Word": "gök", "Imageability": 7},
+  {"Word": "çıkış", "Imageability": 5},
+  {"Word": "kumru", "Imageability": 6},
+  {"Word": "bor", "Imageability": 4},
+  {"Word": "çizgi", "Imageability": 6},
+  {"Word": "santral", "Imageability": 5},
+  {"Word": "öpücük", "Imageability": 6},
+  {"Word": "pisi", "Imageability": 6},
+  {"Word": "umut", "Imageability": 3},
+  {"Word": "şimşek", "Imageability": 7},
+  {"Word": "diploma", "Imageability": 6},
+  {"Word": "tahsisat", "Imageability": 2},
+  {"Word": "bakla", "Imageability": 6},
+  {"Word": "şaman", "Imageability": 5},
+  {"Word": "kaktüs", "Imageability": 7},
+  {"Word": "bar", "Imageability": 6},
+  {"Word": "soğuk", "Imageability": 5},
+  {"Word": "kafesi", "Imageability": 6},
+  {"Word": "göbek", "Imageability": 6},
+  {"Word": "şişko", "Imageability": 5},
+  {"Word": "yıldız", "Imageability": 7},
+  {"Word": "kurmak", "Imageability": 3},
+  {"Word": "kafa", "Imageability": 6},
+  {"Word": "uzak", "Imageability": 3},
+  {"Word": "kilo", "Imageability": 5},
+  {"Word": "muamele", "Imageability": 2},
+  {"Word": "ilk", "Imageability": 2},
+  {"Word": "hin", "Imageability": 3},
+  {"Word": "koca", "Imageability": 6},
+  {"Word": "kel", "Imageability": 6},
+  {"Word": "küçük", "Imageability": 4},
+  {"Word": "yaramaz", "Imageability": 5},
+  {"Word": "taş", "Imageability": 7},
+  {"Word": "kes", "Imageability": 5},
+  {"Word": "hayal", "Imageability": 3},
+  {"Word": "modül", "Imageability": 4},
+  {"Word": "altın", "Imageability": 7},
+  {"Word": "ısrar", "Imageability": 2},
+  {"Word": "zencefil", "Imageability": 6},
+  {"Word": "derin", "Imageability": 5},
+  {"Word": "bant", "Imageability": 6},
+  {"Word": "hemen", "Imageability": 2},
+  {"Word": "argo", "Imageability": 3},
+  {"Word": "gündüz", "Imageability": 5},
+  {"Word": "kare", "Imageability": 6},
+  {"Word": "üst", "Imageability": 3},
+  {"Word": "bulut", "Imageability": 7},
+  {"Word": "amir", "Imageability": 5},
+  {"Word": "havza", "Imageability": 5},
+  {"Word": "dikkatli", "Imageability": 3},
+  {"Word": "bayrak", "Imageability": 7},
+  {"Word": "kalabalık", "Imageability": 6},
+  {"Word": "alay", "Imageability": 3},
+  {"Word": "devrim", "Imageability": 3},
+  {"Word": "karpuz", "Imageability": 7},
+  {"Word": "vur", "Imageability": 5},
+  {"Word": "telaffuz", "Imageability": 2},
+  {"Word": "koştum", "Imageability": 5},
+  {"Word": "kalp", "Imageability": 7},
+  {"Word": "vızır", "Imageability": 6},
+  {"Word": "örgü", "Imageability": 6},
+  {"Word": "kasa", "Imageability": 6},
+  {"Word": "ayak", "Imageability": 7},
+  {"Word": "cila", "Imageability": 5},
+  {"Word": "zeki", "Imageability": 3},
+  {"Word": "pek", "Imageability": 2},
+  {"Word": "çatlamış", "Imageability": 6},
+  {"Word": "saygın", "Imageability": 3},
+  {"Word": "kahkaha", "Imageability": 6},
+  {"Word": "kova", "Imageability": 7},
+  {"Word": "kıtlık", "Imageability": 2},
+  {"Word": "muck", "Imageability": 1},
+  {"Word": "göz", "Imageability": 7},
+  {"Word": "sol", "Imageability": 3},
+  {"Word": "paramparça", "Imageability": 6},
+  {"Word": "istifa", "Imageability": 3},
+  {"Word": "zurnacı", "Imageability": 6},
+  {"Word": "yendi", "Imageability": 3},
+  {"Word": "buhar", "Imageability": 6},
+  {"Word": "baloncuk", "Imageability": 7},
+  {"Word": "duymak", "Imageability": 3},
+  {"Word": "yakarım", "Imageability": 5},
+  {"Word": "onay", "Imageability": 2},
+  {"Word": "sinsice", "Imageability": 2},
+  {"Word": "homurdanıyor", "Imageability": 5},
+  {"Word": "azamet", "Imageability": 2},
+  {"Word": "ada", "Imageability": 7},
+  {"Word": "cazip", "Imageability": 3},
+  {"Word": "ebat", "Imageability": 4},
+  {"Word": "yönetmelik", "Imageability": 2},
+  {"Word": "müzik", "Imageability": 6},
+  {"Word": "başarılı", "Imageability": 3},
+  {"Word": "çıngırak", "Imageability": 6},
+  {"Word": "kıvrık", "Imageability": 5},
+  {"Word": "ideal", "Imageability": 2},
+  {"Word": "guru", "Imageability": 5},
+  {"Word": "şeytan", "Imageability": 6},
+  {"Word": "iki", "Imageability": 3},
+  {"Word": "şipşak", "Imageability": 3},
+  {"Word": "ışık", "Imageability": 7},
+  {"Word": "içten", "Imageability": 3},
+  {"Word": "inanılmazlı", "Imageability": 2},
+  {"Word": "repo", "Imageability": 2},
+  {"Word": "cilt", "Imageability": 5}
+]
+```
+
+**Açıklama:** Bu derecelendirmede somut nesneler (taş, karpuz, göz, baba gibi) yüksek puan (6-7) aldı çünkü zihinde kolayca canlandırılabilirler. Soyut kavramlar (ısrar, olumlu, ideal gibi) düşük puan (1-3) aldı çünkü zihinsel imge oluşturması zordur. Yansıma sözcükler (güm, vızır, kahkaha) ve duyusal kelimeler (kıtır, soğuk) orta-yüksek puan aldı çünkü işitsel/dokunsal deneyim çağrıştırırlar.
+
+USER:  amblem
+blöf
+taburcu
+tüyo
+site
+piliç
+düt
+fırlattı
+boş
+düzgün
+savmacılık
+kâbus
+istiklal
+yepyeni
+oluk
+koptu
+kasıtlı
+masa
+tartım
+vida
+ağaç
+fısıltı
+tavan
+defol
+domuz
+takviye
+yuvarlak
+yastık
+tuğ
+judo
+pürüzsüz
+hıçkırık
+bayılıyorum
+zam
+çorap
+sabır
+erkek
+düpedüz
+rahibe
+üstat
+taç
+zıpzıp
+eylem
+kelebek
+bariz
+yazık
+çırpı
+içme
+tekme
+broş
+aşağı
+mal
+zevkli
+temas
+ateş
+ak
+halat
+gasp
+kale
+zoka
+ak
+tanıştık
+esir
+incelemek
+tıkırtı
+sır
+atak
+şebeke
+cadı
+paye
+lastik
+kuzen
+vıcık
+sıkıntılı
+giyecek
+teki
+kabuğu
+dansçı
+üzgün
+saat
+ıslak
+inkar
+tanecik
+eşek
+ileri
+şanslı
+seçim
+tekbir
+dostluk
+muştu
+akrep
+filolog
+ödül
+kalamata
+hücre
+hoşçakal
+badminton
+iğrenç
+dâhi
+mızrak
+lokum
+vasi
+bomba
+mâni
+solo
+minik
+kulak
+tez
+topluluk
+uzun
+kurtçuk
+model
+turşu
+buz
+karınca
+cıva
+sergi
+açık
+birazcık
+kımılda
+şövalye
+sürpriz
+sarımsak
+şak
+para
+aft
+şut
+göç
+dörtgen
+konsorsiyum
+tekne
+geyik
+fıçı
+acı
+kreş
+beka
+feda
+namuslu
+sert
+kıvırcık
+saklanma
+berrak
+düz
+koku
+indirmek
+yuva
+çağır
+net
+aziz
+kısa
+
+ASSISTANT: <think>The user wants me to continue rating Turkish words for imageability on a scale of 1-7, where 7 means the word easily arouses mental images and 1 means it's difficult or impossible to form a mental image. I need to continue the JSON format from before.
+
+Let me rate each word based on how concrete/imagery-evoking it is:
+
+- amblem (emblem) - 5-6, can visualize
+- blöf (bluff) - 2-3, abstract concept
+- taburcu (discharged) - 3, action but abstract
+- tüyo (tip/hint) - 2-3, abstract
+- site (website/site) - 4-5, can visualize
+- piliç (chicken) - 7, very concrete
+- düt (beep sound) - 6, auditory image
+- fırlattı (threw) - 5, action verb
+- boş (empty) - 3-4, somewhat abstract
+- düzgün (smooth/neat) - 4, descriptive
+- savmacılık - 2, abstract concept
+- kâbus (nightmare) - 5-6, can imagine
+- istiklal (independence) - 2, abstract
+- yepyeni (brand new) - 3, abstract quality
+- oluk (gutter/groove) - 6, concrete
+- koptu (broke/snapped) - 5, action
+- kasıtlı (intentional) - 2, abstract
+- masa (table) - 7, very concrete
+- tartım - 3, unclear/abstract
+- vida (screw) - 6-7, concrete
+- ağaç (tree) - 7, very concrete
+- fısıltı (whisper) - 6, auditory
+
+
+- tavan (ceiling) - 6, concrete
+- defol (go away) - 3, command
+- domuz (pig) - 7, very concrete
+- takviye (supplement) - 3-4, somewhat abstract
+- yuvarlak (round) - 5, shape
+- yastık (pillow) - 7, concrete
+- tuğ - 2, unclear word
+- judo - 5-6, can visualize the sport
+- pürüzsüz (smooth) - 4, texture
+- hıçkırık (hiccup) - 6, physical sensation
+- bayılıyorum (I'm fainting/loving) - 3-4, depends on context
+- zam (price increase) - 3, economic concept
+- çorap (sock) - 7, concrete
+- sabır (patience) - 2, abstract virtue
+- erkek (man/male) - 6-7, concrete
+- düpedüz (outright) - 2, abstract adverb
+- rahibe (nun) - 6-7, concrete person
+- üstat (master/expert) - 4-5, can visualize
+- taç (crown) - 7, very concrete
+- zıpzıp (bouncy) - 5-6, descriptive
+- eylem (action/protest) - 3-4, somewhat abstract
+- kelebek (butterfly) - 7, very concrete
+- bariz (obvious) - 2, abstract
+- yazık (pity/sad) - 3, emotional
+- çırpı (twig) - 6, concrete
+- içme (drinking) - 5, action
+- tekme (kick) - 6, concrete action
+- broş (brooch) - 6, concrete object
+- aşağı (down/below) - 4, spatial
+- mal (goods/material) - 4, somewhat concrete
+- zevkli (tasty/fun) - 3-4, subjective quality
+- temas (contact) - 4, can visualize
+- ateş (fire) - 7, very concrete
+- ak (white/flow) - 5, depends on meaning
+- halat (rope) - 6-7, concrete
+- gasp (robbery) - 4-5, can visualize action
+- kale (castle/goal) - 6-7, concrete
+- zoka - 2, slang/unclear
+- ak (white) - 5, color
+- tanıştık (we met) - 4, action
+- esir (captive) - 5, can visualize
+- incelemek (to examine) - 4, action
+- tıkırtı (clicking sound) - 6, auditory
+- sır (secret) - 3, abstract
+- atak (attack) - 5, action
+- şebeke (network) - 4, can visualize
+- cadı (witch) - 7, concrete image
+- paye (rank/title) - 3, abstract
+- lastik (tire/rubber) - 6-7, concrete
+- kuzen (cousin) - 5-6, person
+- vıcık (slimy) - 5, sensory
+- sıkıntılı (troubled) - 3, emotional state
+- giyecek (clothing) - 6, concrete category
+- teki (one of them) - 3, vague
+- kabuğu (its shell) - 6, concrete
+- dansçı (dancer) - 6-7, concrete person
+- üzgün (sad) - 3, emotion
+- saat (clock/hour) - 7, concrete
+- ıslak (wet) - 5, sensory
+- inkar (denial) - 2, abstract
+- tanecik (particle) - 5, small concrete thing
+- eşek (donkey) - 7, very concrete
+- ileri (forward) - 4, directional
+- şanslı (lucky) - 3, abstract quality
+- seçim (election/choice) - 3-4, somewhat abstract
+- tekbir (Islamic chant) - 4-5, auditory
+- dostluk (friendship) - 3, abstract
+- muştu (good news) - 4, can imagine the scene
+- akrep (scorpion) - 7, concrete animal
+- filolog (philologist) - 4, specific profession
+- ödül (prize/award) - 5-6, concrete object
+- kalamata - 5, place name
+- hücre (cell) - 5-6, can visualize
+- hoşçakal (goodbye) - 3, abstract greeting
+- badminton - 6, concrete sport
+- iğrenç (disgusting) - 4, emotional/sensory
+- dâhi (genius) - 4, can visualize person
+- mızrak (spear) - 7, concrete weapon
+- lokum (Turkish delight) - 7, concrete food
+- vasi (guardian) - 3-4, role
+- bomba (bomb) - 7, very concrete
+- mâni (obstacle) - 3, abstract
+- solo - 5, can imagine performance
+- minik (tiny) - 4-5, descriptive
+- kulak (ear) - 7, body part
+- tez (thesis) - 4, concrete document
+- topluluk (community) - 4, group concept
+- uzun (long) - 4, descriptive
+- kurtçuk (worm/larva) - 6-7, concrete
+- model (model) - 5, can visualize
+- turşu (pickle) - 7, concrete food
+- buz (ice) - 7, very concrete
+- karınca (ant) - 7, concrete insect
+- cıva (mercury) - 6, concrete substance
+- sergi (exhibition) - 5-6, can visualize
+- açık (open) - 4, descriptive
+- birazcık (a little bit) - 2, abstract quantifier
+- kımılda - 3, unclear/rare word
+- şövalye (knight) - 7, concrete image
+- sürpriz (surprise) - 4, emotional concept
+- sarımsak (garlic) - 7, concrete food
+- şak (sound effect) - 5-6, auditory
+- para (money) - 7, very concrete
+- aft - 2, unclear word
+- şut (shot) - 6, sports action
+- göç (migration) - 4, can visualize
+- dörtgen (quadrilateral) - 5, geometric shape
+- konsorsiyum (consortium) - 2, abstract business term
+- tekne (boat) - 7, concrete
+- geyik (deer) - 7, concrete animal
+- fıçı (barrel) - 6-7, concrete
+- acı (pain/bitter) - 4-5, sensory
+- kreş (daycare) - 5-6, concrete place
+- beka (survival/continuity) - 2, abstract
+- feda (sacrifice) - 3-4, abstract concept
+- namuslu (honorable) - 3, abstract quality
+- sert (hard/harsh) - 4-5, sensory
+- kıvırcık (curly) - 6, visual texture
+- saklanma (hiding) - 5, action
+- berrak (clear) - 4-5, visual quality
+- düz (flat/plain) - 4-5, descriptive
+- koku (smell) - 6, sensory
+- indirmek (to lower/download) - 4, action
+- yuva (nest/home) - 6-7, concrete
+- çağır (call) - 4, action
+- net (clear/net) - 4, descriptive
+- aziz (dear/saint) - 4-5, can visualize
+- kısa (short) - 4, descriptive
+
+I'll organize these into a JSON structure now.
+</think>
+
+```json
+[
+  {"Word": "amblem", "Imageability": 6},
+  {"Word": "blöf", "Imageability": 2},
+  {"Word": "taburcu", "Imageability": 3},
+  {"Word": "tüyo", "Imageability": 2},
+  {"Word": "site", "Imageability": 5},
+  {"Word": "piliç", "Imageability": 7},
+  {"Word": "düt", "Imageability": 6},
+  {"Word": "fırlattı", "Imageability": 5},
+  {"Word": "boş", "Imageability": 3},
+  {"Word": "düzgün", "Imageability": 4},
+  {"Word": "savmacılık", "Imageability": 2},
+  {"Word": "kâbus", "Imageability": 6},
+  {"Word": "istiklal", "Imageability": 2},
+  {"Word": "yepyeni", "Imageability": 3},
+  {"Word": "oluk", "Imageability": 6},
+  {"Word": "koptu", "Imageability": 5},
+  {"Word": "kasıtlı", "Imageability": 2},
+  {"Word": "masa", "Imageability": 7},
+  {"Word": "tartım", "Imageability": 3},
+  {"Word": "vida", "Imageability": 7},
+  {"Word": "ağaç", "Imageability": 7},
+  {"Word": "fısıltı", "Imageability": 6},
+  {"Word": "tavan", "Imageability": 6},
+  {"Word": "defol", "Imageability": 3},
+  {"Word": "domuz", "Imageability": 7},
+  {"Word": "takviye", "Imageability": 3},
+  {"Word": "yuvarlak", "Imageability": 5},
+  {"Word": "yastık", "Imageability": 7},
+  {"Word": "tuğ", "Imageability": 2},
+  {"Word": "judo", "Imageability": 6},
+  {"Word": "pürüzsüz", "Imageability": 4},
+  {"Word": "hıçkırık", "Imageability": 6},
+  {"Word": "bayılıyorum", "Imageability": 3},
+  {"Word": "zam", "Imageability": 3},
+  {"Word": "çorap", "Imageability": 7},
+  {"Word": "sabır", "Imageability": 2},
+  {"Word": "erkek", "Imageability": 7},
+  {"Word": "düpedüz", "Imageability": 2},
+  {"Word": "rahibe", "Imageability": 7},
+  {"Word": "üstat", "Imageability": 5},
+  {"Word": "taç", "Imageability": 7},
+  {"Word": "zıpzıp", "Imageability": 5},
+  {"Word": "eylem", "Imageability": 3},
+  {"Word": "kelebek", "Imageability": 7},
+  {"Word": "bariz", "Imageability": 2},
+  {"Word": "yazık", "Imageability": 3},
+  {"Word": "çırpı", "Imageability": 6},
+  {"Word": "içme", "Imageability": 5},
+  {"Word": "tekme", "Imageability": 6},
+  {"Word": "broş", "Imageability": 6},
+  {"Word": "aşağı", "Imageability": 4},
+  {"Word": "mal", "Imageability": 4},
+  {"Word": "zevkli", "Imageability": 3},
+  {"Word": "temas", "Imageability": 4},
+  {"Word": "ateş", "Imageability": 7},
+  {"Word": "ak", "Imageability": 5},
+  {"Word": "halat", "Imageability": 7},
+  {"Word": "gasp", "Imageability": 5},
+  {"Word": "kale", "Imageability": 7},
+  {"Word": "zoka", "Imageability": 2},
+  {"Word": "ak", "Imageability": 5},
+  {"Word": "tanıştık", "Imageability": 4},
+  {"Word": "esir", "Imageability": 5},
+  {"Word": "incelemek", "Imageability": 4},
+  {"Word": "tıkırtı", "Imageability": 6},
+  {"Word": "sır", "Imageability": 3},
+  {"Word": "atak", "Imageability": 5},
+  {"Word": "şebeke", "Imageability": 4},
+  {"Word": "cadı", "Imageability": 7},
+  {"Word": "paye", "Imageability": 3},
+  {"Word": "lastik", "Imageability": 7},
+  {"Word": "kuzen", "Imageability": 6},
+  {"Word": "vıcık", "Imageability": 5},
+  {"Word": "sıkıntılı", "Imageability": 3},
+  {"Word": "giyecek", "Imageability": 6},
+  {"Word": "teki", "Imageability": 3},
+  {"Word": "kabuğu", "Imageability": 6},
+  {"Word": "dansçı", "Imageability": 7},
+  {"Word": "üzgün", "Imageability": 3},
+  {"Word": "saat", "Imageability": 7},
+  {"Word": "ıslak", "Imageability": 5},
+  {"Word": "inkar", "Imageability": 2},
+  {"Word": "tanecik", "Imageability": 5},
+  {"Word": "eşek", "Imageability": 7},
+  {"Word": "ileri", "Imageability": 4},
+  {"Word": "şanslı", "Imageability": 3},
+  {"Word": "seçim", "Imageability": 3},
+  {"Word": "tekbir", "Imageability": 5},
+  {"Word": "dostluk", "Imageability": 3},
+  {"Word": "muştu", "Imageability": 4},
+  {"Word": "akrep", "Imageability": 7},
+  {"Word": "filolog", "Imageability": 4},
+  {"Word": "ödül", "Imageability": 6},
+  {"Word": "kalamata", "Imageability": 5},
+  {"Word": "hücre", "Imageability": 6},
+  {"Word": "hoşçakal", "Imageability": 3},
+  {"Word": "badminton", "Imageability": 6},
+  {"Word": "iğrenç", "Imageability": 4},
+  {"Word": "dâhi", "Imageability": 4},
+  {"Word": "mızrak", "Imageability": 7},
+  {"Word": "lokum", "Imageability": 7},
+  {"Word": "vasi", "Imageability": 3},
+  {"Word": "bomba", "Imageability": 7},
+  {"Word": "mâni", "Imageability": 3},
+  {"Word": "solo", "Imageability": 5},
+  {"Word": "minik", "Imageability": 5},
+  {"Word": "kulak", "Imageability": 7},
+  {"Word": "tez", "Imageability": 4},
+  {"Word": "topluluk", "Imageability": 4},
+  {"Word": "uzun", "Imageability": 4},
+  {"Word": "kurtçuk", "Imageability": 7},
+  {"Word": "model", "Imageability": 5},
+  {"Word": "turşu", "Imageability": 7},
+  {"Word": "buz", "Imageability": 7},
+  {"Word": "karınca", "Imageability": 7},
+  {"Word": "cıva", "Imageability": 6},
+  {"Word": "sergi", "Imageability": 6},
+  {"Word": "açık", "Imageability": 4},
+  {"Word": "birazcık", "Imageability": 2},
+  {"Word": "kımılda", "Imageability": 3},
+  {"Word": "şövalye", "Imageability": 7},
+  {"Word": "sürpriz", "Imageability": 4},
+  {"Word": "sarımsak", "Imageability": 7},
+  {"Word": "şak", "Imageability": 6},
+  {"Word": "para", "Imageability": 7},
+  {"Word": "aft", "Imageability": 2},
+  {"Word": "şut", "Imageability": 6},
+  {"Word": "göç", "Imageability": 4},
+  {"Word": "dörtgen", "Imageability": 5},
+  {"Word": "konsorsiyum", "Imageability": 2},
+  {"Word": "tekne", "Imageability": 7},
+  {"Word": "geyik", "Imageability": 7},
+  {"Word": "fıçı", "Imageability": 7},
+  {"Word": "acı", "Imageability": 5},
+  {"Word": "kreş", "Imageability": 6},
+  {"Word": "beka", "Imageability": 2},
+  {"Word": "feda", "Imageability": 3},
+  {"Word": "namuslu", "Imageability": 3},
+  {"Word": "sert", "Imageability": 4},
+  {"Word": "kıvırcık", "Imageability": 6},
+  {"Word": "saklanma", "Imageability": 5},
+  {"Word": "berrak", "Imageability": 5},
+  {"Word": "düz", "Imageability": 4},
+  {"Word": "koku", "Imageability": 6},
+  {"Word": "indirmek", "Imageability": 4},
+  {"Word": "yuva", "Imageability": 7},
+  {"Word": "çağır", "Imageability": 4},
+  {"Word": "net", "Imageability": 4},
+  {"Word": "aziz", "Imageability": 5},
+  {"Word": "kısa", "Imageability": 4}
+]
+```
+
+USER: acıyor
+ağır
+tombul
+alt
+ara
+aşırı
+at
+bayağı
+bıçak
+birinci
+boşa
+canavar
+cılız
+cimri
+çabuk
+çarptık
+çat
+çatlak
+çattı
+çırp
+delilik
+dik
+değer
+doğal
+düdük
+eksik
+epey
+fırladı
+fısır
+geç
+gel
+gelecek
+gezi
+güneş
+gir
+görüntü
+güç
+gümbür
+güney
+gümüş
+gürültü
+hâlâ
+horluyor
+hoşt
+ihtiyar
+inanılmaz
+incelik
+kapat
+karanlık
+katil
+kavga
+keskin
+kırt
+kıvrak
+kıvrım
+kıymık
+kirpi
+kokarca
+korkunç
+koy
+kutsal
+kuzey
+melek
+meme
+merhamet
+metal
+mini
+miyav
+salak
+pat
+patlayıcı
+pekala
+pırlanta
+pırt
+pirinç
+pörçük
+pürüz
+rüya
+sağlam
+sahi
+sakin
+sıcaklık
+sıkı
+sıkışık
+sıradan
+sihirli
+sivri
+sivrisinek
+siyah
+sonsuz
+suçlu
+sus
+sürtük
+şarkı
+şaşırtıcı
+şeker
+tam
+tık
+tıkandı
+tırtıklı
+titriyor
+tuz
+hop
+uçtu
+uçurmak
+uzay
+vızıltı
+yağmur
+yapışkan
+yumurta
+yumuşakça
+yüksek
+zayıf
+zarar
+zıp
+zırh
+zikzak
+zonkluyor
+patlayacak
+hızlı
+oval
+rahat
+afet
+jön
+aktarım
+alabora
+alım
+mas
+amirlik
+arka
+arsa
+ayıp
+bas
+bebek
+beden
+bira
+büro
+cesaretsizlik
+ceza
+çatal
+çaydanlık
+çörek
+doktora
+emlakçı
+falaka
+fani
+farz
+folklor
+gaf
+gereksinim
+
+ASSISTANT: <think>The user is asking me to continue rating Turkish words for imageability on a scale of 1-7. I need to rate each word based on how easily it arouses mental images. Concrete nouns and sensory words get high ratings (6-7), while abstract concepts get low ratings (1-3).
+
+Let me go through each word and assign appropriate ratings.
+</think>
+
+```json
+[
+  {"Word": "acıyor", "Imageability": 5},
+  {"Word": "ağır", "Imageability": 4},
+  {"Word": "tombul", "Imageability": 6},
+  {"Word": "alt", "Imageability": 4},
+  {"Word": "ara", "Imageability": 3},
+  {"Word": "aşırı", "Imageability": 2},
+  {"Word": "at", "Imageability": 7},
+  {"Word": "bayağı", "Imageability": 2},
+  {"Word": "bıçak", "Imageability": 7},
+  {"Word": "birinci", "Imageability": 3},
+  {"Word": "boşa", "Imageability": 3},
+  {"Word": "canavar", "Imageability": 7},
+  {"Word": "cılız", "Imageability": 5},
+  {"Word": "cimri", "Imageability": 4},
+  {"Word": "çabuk", "Imageability": 3},
+  {"Word": "çarptık", "Imageability": 5},
+  {"Word": "çat", "Imageability": 6},
+  {"Word": "çatlak", "Imageability": 6},
+  {"Word": "çattı", "Imageability": 4},
+  {"Word": "çırp", "Imageability": 5},
+  {"Word": "delilik", "Imageability": 3},
+  {"Word": "dik", "Imageability": 5},
+  {"Word": "değer", "Imageability": 2},
+  {"Word": "doğal", "Imageability": 3},
+  {"Word": "düdük", "Imageability": 7},
+  {"Word": "eksik", "Imageability": 3},
+  {"Word": "epey", "Imageability": 2},
+  {"Word": "fırladı", "Imageability": 5},
+  {"Word": "fısır", "Imageability": 6},
+  {"Word": "geç", "Imageability": 3},
+  {"Word": "gel", "Imageability": 4},
+  {"Word": "gelecek", "Imageability": 2},
+  {"Word": "gezi", "Imageability": 5},
+  {"Word": "güneş", "Imageability": 7},
+  {"Word": "gir", "Imageability": 4},
+  {"Word": "görüntü", "Imageability": 5},
+  {"Word": "güç", "Imageability": 3},
+  {"Word": "gümbür", "Imageability": 6},
+  {"Word": "güney", "Imageability": 5},
+  {"Word": "gümüş", "Imageability": 7},
+  {"Word": "gürültü", "Imageability": 6},
+  {"Word": "hâlâ", "Imageability": 2},
+  {"Word": "horluyor", "Imageability": 6},
+  {"Word": "hoşt", "Imageability": 5},
+  {"Word": "ihtiyar", "Imageability": 6},
+  {"Word": "inanılmaz", "Imageability": 2},
+  {"Word": "incelik", "Imageability": 3},
+  {"Word": "kapat", "Imageability": 5},
+  {"Word": "karanlık", "Imageability": 5},
+  {"Word": "katil", "Imageability": 6},
+  {"Word": "kavga", "Imageability": 6},
+  {"Word": "keskin", "Imageability": 5},
+  {"Word": "kırt", "Imageability": 6},
+  {"Word": "kıvrak", "Imageability": 5},
+  {"Word": "kıvrım", "Imageability": 5},
+  {"Word": "kıymık", "Imageability": 6},
+  {"Word": "kirpi", "Imageability": 7},
+  {"Word": "kokarca", "Imageability": 7},
+  {"Word": "korkunç", "Imageability": 4},
+  {"Word": "koy", "Imageability": 5},
+  {"Word": "kutsal", "Imageability": 3},
+  {"Word": "kuzey", "Imageability": 5},
+  {"Word": "melek", "Imageability": 7},
+  {"Word": "meme", "Imageability": 7},
+  {"Word": "merhamet", "Imageability": 3},
+  {"Word": "metal", "Imageability": 6},
+  {"Word": "mini", "Imageability": 4},
+  {"Word": "miyav", "Imageability": 7},
+  {"Word": "salak", "Imageability": 4},
+  {"Word": "pat", "Imageability": 6},
+  {"Word": "patlayıcı", "Imageability": 6},
+  {"Word": "pekala", "Imageability": 2},
+  {"Word": "pırlanta", "Imageability": 7},
+  {"Word": "pırt", "Imageability": 6},
+  {"Word": "pirinç", "Imageability": 7},
+  {"Word": "pörçük", "Imageability": 5},
+  {"Word": "pürüz", "Imageability": 5},
+  {"Word": "rüya", "Imageability": 5},
+  {"Word": "sağlam", "Imageability": 4},
+  {"Word": "sahi", "Imageability": 2},
+  {"Word": "sakin", "Imageability": 3},
+  {"Word": "sıcaklık", "Imageability": 5},
+  {"Word": "sıkı", "Imageability": 4},
+  {"Word": "sıkışık", "Imageability": 5},
+  {"Word": "sıradan", "Imageability": 3},
+  {"Word": "sihirli", "Imageability": 5},
+  {"Word": "sivri", "Imageability": 6},
+  {"Word": "sivrisinek", "Imageability": 7},
+  {"Word": "siyah", "Imageability": 5},
+  {"Word": "sonsuz", "Imageability": 2},
+  {"Word": "suçlu", "Imageability": 5},
+  {"Word": "sus", "Imageability": 4},
+  {"Word": "sürtük", "Imageability": 4},
+  {"Word": "şarkı", "Imageability": 6},
+  {"Word": "şaşırtıcı", "Imageability": 3},
+  {"Word": "şeker", "Imageability": 7},
+  {"Word": "tam", "Imageability": 3},
+  {"Word": "tık", "Imageability": 6},
+  {"Word": "tıkandı", "Imageability": 5},
+  {"Word": "tırtıklı", "Imageability": 6},
+  {"Word": "titriyor", "Imageability": 5},
+  {"Word": "tuz", "Imageability": 7},
+  {"Word": "hop", "Imageability": 6},
+  {"Word": "uçtu", "Imageability": 5},
+  {"Word": "uçurmak", "Imageability": 5},
+  {"Word": "uzay", "Imageability": 6},
+  {"Word": "vızıltı", "Imageability": 6},
+  {"Word": "yağmur", "Imageability": 7},
+  {"Word": "yapışkan", "Imageability": 6},
+  {"Word": "yumurta", "Imageability": 7},
+  {"Word": "yumuşakça", "Imageability": 4},
+  {"Word": "yüksek", "Imageability": 4},
+  {"Word": "zayıf", "Imageability": 4},
+  {"Word": "zarar", "Imageability": 3},
+  {"Word": "zıp", "Imageability": 6},
+  {"Word": "zırh", "Imageability": 7},
+  {"Word": "zikzak", "Imageability": 6},
+  {"Word": "zonkluyor", "Imageability": 5},
+  {"Word": "patlayacak", "Imageability": 6},
+  {"Word": "hızlı", "Imageability": 4},
+  {"Word": "oval", "Imageability": 5},
+  {"Word": "rahat", "Imageability": 4},
+  {"Word": "afet", "Imageability": 5},
+  {"Word": "jön", "Imageability": 5},
+  {"Word": "aktarım", "Imageability": 3},
+  {"Word": "alabora", "Imageability": 5},
+  {"Word": "alım", "Imageability": 4},
+  {"Word": "mas", "Imageability": 2},
+  {"Word": "amirlik", "Imageability": 3},
+  {"Word": "arka", "Imageability": 4},
+  {"Word": "arsa", "Imageability": 6},
+  {"Word": "ayıp", "Imageability": 3},
+  {"Word": "bas", "Imageability": 5},
+  {"Word": "bebek", "Imageability": 7},
+  {"Word": "beden", "Imageability": 6},
+  {"Word": "bira", "Imageability": 7},
+  {"Word": "büro", "Imageability": 6},
+  {"Word": "cesaretsizlik", "Imageability": 2},
+  {"Word": "ceza", "Imageability": 4},
+  {"Word": "çatal", "Imageability": 7},
+  {"Word": "çaydanlık", "Imageability": 7},
+  {"Word": "çörek", "Imageability": 7},
+  {"Word": "doktora", "Imageability": 5},
+  {"Word": "emlakçı", "Imageability": 5},
+  {"Word": "falaka", "Imageability": 6},
+  {"Word": "fani", "Imageability": 3},
+  {"Word": "farz", "Imageability": 2},
+  {"Word": "folklor", "Imageability": 4},
+  {"Word": "gaf", "Imageability": 3},
+  {"Word": "gereksinim", "Imageability": 2}
+]
+```
+
+USER: hektar
+herkes
+hit
+idam
+karton
+kaşan
+kil
+kokpit
+koltuk
+kriminoloji
+kuka
+kuraklık
+lanet
+mezalim
+lime
+mama
+marul
+mink
+meclis
+merdane
+mevzuat
+mil
+motosiklet
+müktesebat
+naif
+nitelik
+ofis
+ormancılık
+parite
+plaket
+rom
+saki
+sevinç
+sığa
+silsile
+sivil
+nan
+sunu
+süit
+şeftali
+taka
+tercüman
+toksikolog
+niş
+törpü
+uğraş
+üzüm
+vekil
+yansıtıcı
+hap
+yazar
+yönetici
+yüksük
+zamk
+zürafa
+tekerleme
+tahmin
+boya
+sera
+kaya
+dilek
+akaç
+talk
+ala
+ast
+bakalit
+eşey
+eten
+şamandıra
+haya
+ihya
+suma
+iktiza
+yuna
+ait
+amiral
+antrenman
+arazi
+bataklık
+tokat
+logo
+beyefendi
+boyut
+cevap
+çalışkan
+çete
+dalga
+lider
+doğaüstü
+tünel
+dönen
+düğün
+ek
+elbiseli
+esrarengiz
+ev
+felsefe
+fidye
+fikir
+gurur
+havuz
+hoş
+ipek
+işçi
+kahve
+kaplan
+kırıcı
+kiraz
+korsan
+limon
+medyum
+mis
+muhafaza
+narin
+neşeli
+nişanlı
+okul
+olağan
+olumsuz
+pratik
+soluk
+rehber
+rehin
+savaş
+saygılı
+seri
+sessiz
+hatun
+yarış
+sürekli
+şahıs
+şerefe
+şükran
+takip
+kuşku
+tedirgin
+telefon
+tesadüfen
+karate
+velet
+yaban
+yanlış
+yapay
+yaralı
+yaşlı
+yolculuklar
+yön
+zengin
+zor
+doğum
+
+ASSISTANT: <think>The user wants me to continue rating Turkish words for imageability on a scale of 1-7. I need to evaluate each word based on how easily it arouses mental images. Concrete nouns (objects, animals, foods, body parts) typically get high ratings (6-7), while abstract concepts get low ratings (1-3).
+
+Let me go through each word:
+
+- hektar: 3 (unit of measurement, somewhat abstract)
+- herkes: 2 (abstract - "everyone")
+- hit: 3 (could be a hit song/product, somewhat abstract)
+- idam: 5 (execution - can visualize)
+- karton: 7 (cardboard - concrete object)
+- kaşan: 4 (a place name or type of carpet, moderately concrete)
+- kil: 6 (clay - concrete material)
+- kokpit: 7 (cockpit - concrete place)
+- koltuk: 7 (chair/seat - concrete object)
+- kriminoloji: 2 (criminology - abstract field)
+- kuka: 5 (doll/puppet - can visualize)
+- kuraklık: 4 (drought - can imagine dry landscape)
+- lanet: 3 (curse - somewhat abstract)
+- mezalim: 2 (oppression/tyranny - abstract)
+- lime: 5 (shreds/tatters - can visualize)
+- mama: 7 (baby food - concrete)
+- marul: 7 (lettuce - concrete food)
+- mink: 6 (mink animal/fur - can visualize)
+- meclis: 4 (parliament/assembly - can visualize building)
+- merdane: 6 (rolling pin - concrete object)
+- mevzuat: 2 (legislation - abstract)
+
+
+- mil: 5 (millimeter or axle - concrete)
+- motosiklet: 7 (motorcycle - concrete object)
+- müktesebat: 1 (acquis/legacy - very abstract legal term)
+- naif: 3 (naive - abstract quality)
+- nitelik: 2 (quality/attribute - abstract)
+- ofis: 7 (office - concrete place)
+- ormancılık: 4 (forestry - can visualize)
+- parite: 2 (parity - abstract economic term)
+- plaket: 6 (plaque - concrete object)
+- rom: 6 (rum - concrete drink)
+- saki: 5 (cupbearer - can visualize)
+- sevinç: 4 (joy - can visualize expression)
+- sığa: 3 (shallow place - somewhat concrete)
+- silsile: 3 (chain/sequence - somewhat abstract)
+- sivil: 4 (civilian - can visualize)
+- nan: 2 (bread in some languages, but unclear in Turkish - abstract)
+- sunu: 3 (presentation - somewhat abstract)
+- süit: 5 (suite - can visualize room)
+- şeftali: 7 (peach - concrete fruit)
+- taka: 4 (small boat - concrete)
+- tercüman: 6 (translator - can visualize person)
+- toksikolog: 5 (toxicologist - can visualize person)
+- niş: 5 (niche - can visualize)
+- törpü: 7 (file - concrete tool)
+- uğraş: 3 (occupation/activity - somewhat abstract)
+- üzüm: 7 (grapes - concrete fruit)
+- vekil: 5 (representative - can visualize person)
+- yansıtıcı: 4 (reflective - can visualize)
+- hap: 7 (pill - concrete object)
+- yazar: 6 (writer - can visualize person)
+- yönetici: 5 (manager - can visualize person)
+- yüksük: 7 (thimble - concrete object)
+- zamk: 6 (gum/glue - concrete substance)
+- zürafa: 7 (giraffe - concrete animal)
+- tekerleme: 5 (tongue twister - can visualize activity)
+- tahmin: 3 (guess - somewhat abstract)
+- boya: 7 (paint - concrete)
+- sera: 7 (greenhouse - concrete place)
+- kaya: 7 (rock - concrete object)
+- dilek: 4 (wish - somewhat abstract)
+- akaç: 4 (drain - concrete but uncommon)
+- talk: 5 (talc - concrete substance)
+- ala: 4 (piebald/mottled - visual quality)
+- ast: 4 (subordinate - can visualize person)
+- bakalit: 5 (bakelite - concrete material)
+- eşey: 3 (gender/sex - somewhat abstract)
+- eten: 2 (ethylene - abstract chemical)
+- şamandıra: 7 (buoy - concrete object)
+- haya: 3 (modesty - abstract)
+- ihya: 2 (revival - abstract)
+- suma: 5 (rakı byproduct - concrete drink)
+- iktiza: 2 (necessity - abstract)
+- yuna: 2 (unclear meaning - abstract)
+- ait: 2 (belonging to - abstract)
+- amiral: 6 (admiral - can visualize person)
+- antrenman: 6 (training - can visualize activity)
+- arazi: 6 (land/terrain - concrete)
+- bataklık: 7 (swamp - concrete place)
+- tokat: 6 (slap - can visualize action)
+- logo: 6 (logo - can visualize)
+- beyefendi: 6 (gentleman - can visualize person)
+- boyut: 3 (dimension - somewhat abstract)
+- cevap: 3 (answer - somewhat abstract)
+- çalışkan: 4 (hardworking - can visualize behavior)
+- çete: 6 (gang - can visualize group)
+- dalga: 6 (wave - concrete)
+- lider: 5 (leader - can visualize person)
+- doğaüstü: 4 (supernatural - can visualize somewhat)
+- tünel: 7 (tunnel - concrete place)
+- dönen: 4 (spinning/returning - can visualize)
+- düğün: 7 (wedding - concrete event)
+- ek: 3 (addition/appendix - somewhat abstract)
+- elbiseli: 5 (dressed - can visualize)
+- esrarengiz: 4 (mysterious - can visualize somewhat)
+- ev: 7 (house - concrete)
+- felsefe: 2 (philosophy - abstract)
+- fidye: 5 (ransom - can visualize money/exchange)
+- fikir: 2 (idea - abstract)
+- gurur: 3 (pride - somewhat abstract)
+- havuz: 7 (pool - concrete)
+- hoş: 4 (pleasant - somewhat abstract)
+- ipek: 7 (silk - concrete material)
+- işçi: 7 (worker - can visualize person)
+- kahve: 7 (coffee - concrete)
+- kaplan: 7 (tiger - concrete animal)
+- kırıcı: 5 (hurtful/breaker - can visualize)
+- kiraz: 7 (cherry - concrete fruit)
+- korsan: 7 (pirate - can visualize person)
+- limon: 7 (lemon - concrete fruit)
+- medyum: 5 (medium/psychic - can visualize person)
+- mis: 5 (fresh/new - somewhat abstract)
+- muhafaza: 4 (protection - somewhat abstract)
+- narin: 4 (delicate - can visualize)
+- neşeli: 5 (cheerful - can visualize expression)
+- nişanlı: 6 (fiancé - can visualize person)
+- okul: 7 (school - concrete place)
+- olağan: 3 (ordinary - somewhat abstract)
+- olumsuz: 2 (negative - abstract)
+- pratik: 4 (practical - somewhat abstract)
+- soluk: 5 (breath/pale - can visualize)
+- rehber: 6 (guide - can visualize person)
+- rehin: 5 (hostage - can visualize)
+- savaş: 6 (war - can visualize)
+- saygılı: 4 (respectful - can visualize behavior)
+- seri: 4 (series/quick - somewhat abstract)
+- sessiz: 4 (quiet - can visualize state)
+- hatun: 6 (lady/woman - can visualize person)
+- yarış: 6 (race - can visualize event)
+- sürekli: 3 (continuous - abstract)
+- şahıs: 4 (person - can visualize)
+- şerefe: 5 (cheers - can visualize toast)
+- şükran: 4 (gratitude - somewhat abstract)
+- takip: 4 (follow/tracking - can visualize)
+- kuşku: 3 (doubt - somewhat abstract)
+- tedirgin: 4 (anxious - can visualize expression)
+- telefon: 7 (telephone - concrete object)
+- tesadüfen: 3 (by chance - abstract)
+- karate: 7 (karate - can visualize activity)
+- velet: 5 (kid/brat - can visualize person)
+- yaban: 5 (wild/wilderness - can visualize)
+- yanlış: 3 (wrong - abstract)
+- yapay: 4 (artificial - somewhat abstract)
+- yaralı: 6 (wounded - can visualize)
+- yaşlı: 6 (elderly - can visualize person)
+- yolculuklar: 6 (journeys - can visualize)
+- yön: 4 (direction - somewhat abstract)
+- zengin: 5 (rich - can visualize)
+- zor: 3 (difficult - abstract)
+- doğum: 6 (birth - can visualize event)
+</think>
+
+```json
+[
+  {"Word": "hektar", "Imageability": 3},
+  {"Word": "herkes", "Imageability": 2},
+  {"Word": "hit", "Imageability": 3},
+  {"Word": "idam", "Imageability": 5},
+  {"Word": "karton", "Imageability": 7},
+  {"Word": "kaşan", "Imageability": 4},
+  {"Word": "kil", "Imageability": 6},
+  {"Word": "kokpit", "Imageability": 7},
+  {"Word": "koltuk", "Imageability": 7},
+  {"Word": "kriminoloji", "Imageability": 2},
+  {"Word": "kuka", "Imageability": 5},
+  {"Word": "kuraklık", "Imageability": 4},
+  {"Word": "lanet", "Imageability": 3},
+  {"Word": "mezalim", "Imageability": 2},
+  {"Word": "lime", "Imageability": 5},
+  {"Word": "mama", "Imageability": 7},
+  {"Word": "marul", "Imageability": 7},
+  {"Word": "mink", "Imageability": 6},
+  {"Word": "meclis", "Imageability": 4},
+  {"Word": "merdane", "Imageability": 6},
+  {"Word": "mevzuat", "Imageability": 2},
+  {"Word": "mil", "Imageability": 5},
+  {"Word": "motosiklet", "Imageability": 7},
+  {"Word": "müktesebat", "Imageability": 1},
+  {"Word": "naif", "Imageability": 3},
+  {"Word": "nitelik", "Imageability": 2},
+  {"Word": "ofis", "Imageability": 7},
+  {"Word": "ormancılık", "Imageability": 4},
+  {"Word": "parite", "Imageability": 2},
+  {"Word": "plaket", "Imageability": 6},
+  {"Word": "rom", "Imageability": 6},
+  {"Word": "saki", "Imageability": 5},
+  {"Word": "sevinç", "Imageability": 4},
+  {"Word": "sığa", "Imageability": 3},
+  {"Word": "silsile", "Imageability": 3},
+  {"Word": "sivil", "Imageability": 4},
+  {"Word": "nan", "Imageability": 2},
+  {"Word": "sunu", "Imageability": 3},
+  {"Word": "süit", "Imageability": 5},
+  {"Word": "şeftali", "Imageability": 7},
+  {"Word": "taka", "Imageability": 4},
+  {"Word": "tercüman", "Imageability": 6},
+  {"Word": "toksikolog", "Imageability": 5},
+  {"Word": "niş", "Imageability": 5},
+  {"Word": "törpü", "Imageability": 7},
+  {"Word": "uğraş", "Imageability": 3},
+  {"Word": "üzüm", "Imageability": 7},
+  {"Word": "vekil", "Imageability": 5},
+  {"Word": "yansıtıcı", "Imageability": 4},
+  {"Word": "hap", "Imageability": 7},
+  {"Word": "yazar", "Imageability": 6},
+  {"Word": "yönetici", "Imageability": 5},
+  {"Word": "yüksük", "Imageability": 7},
+  {"Word": "zamk", "Imageability": 6},
+  {"Word": "zürafa", "Imageability": 7},
+  {"Word": "tekerleme", "Imageability": 5},
+  {"Word": "tahmin", "Imageability": 3},
+  {"Word": "boya", "Imageability": 7},
+  {"Word": "sera", "Imageability": 7},
+  {"Word": "kaya", "Imageability": 7},
+  {"Word": "dilek", "Imageability": 4},
+  {"Word": "akaç", "Imageability": 4},
+  {"Word": "talk", "Imageability": 5},
+  {"Word": "ala", "Imageability": 4},
+  {"Word": "ast", "Imageability": 4},
+  {"Word": "bakalit", "Imageability": 5},
+  {"Word": "eşey", "Imageability": 3},
+  {"Word": "eten", "Imageability": 2},
+  {"Word": "şamandıra", "Imageability": 7},
+  {"Word": "haya", "Imageability": 3},
+  {"Word": "ihya", "Imageability": 2},
+  {"Word": "suma", "Imageability": 5},
+  {"Word": "iktiza", "Imageability": 2},
+  {"Word": "yuna", "Imageability": 2},
+  {"Word": "ait", "Imageability": 2},
+  {"Word": "amiral", "Imageability": 6},
+  {"Word": "antrenman", "Imageability": 6},
+  {"Word": "arazi", "Imageability": 6},
+  {"Word": "bataklık", "Imageability": 7},
+  {"Word": "tokat", "Imageability": 6},
+  {"Word": "logo", "Imageability": 6},
+  {"Word": "beyefendi", "Imageability": 6},
+  {"Word": "boyut", "Imageability": 3},
+  {"Word": "cevap", "Imageability": 3},
+  {"Word": "çalışkan", "Imageability": 4},
+  {"Word": "çete", "Imageability": 6},
+  {"Word": "dalga", "Imageability": 6},
+  {"Word": "lider", "Imageability": 5},
+  {"Word": "doğaüstü", "Imageability": 4},
+  {"Word": "tünel", "Imageability": 7},
+  {"Word": "dönen", "Imageability": 4},
+  {"Word": "düğün", "Imageability": 7},
+  {"Word": "ek", "Imageability": 3},
+  {"Word": "elbiseli", "Imageability": 5},
+  {"Word": "esrarengiz", "Imageability": 4},
+  {"Word": "ev", "Imageability": 7},
+  {"Word": "felsefe", "Imageability": 2},
+  {"Word": "fidye", "Imageability": 5},
+  {"Word": "fikir", "Imageability": 2},
+  {"Word": "gurur", "Imageability": 3},
+  {"Word": "havuz", "Imageability": 7},
+  {"Word": "hoş", "Imageability": 4},
+  {"Word": "ipek", "Imageability": 7},
+  {"Word": "işçi", "Imageability": 7},
+  {"Word": "kahve", "Imageability": 7},
+  {"Word": "kaplan", "Imageability": 7},
+  {"Word": "kırıcı", "Imageability": 5},
+  {"Word": "kiraz", "Imageability": 7},
+  {"Word": "korsan", "Imageability": 7},
+  {"Word": "limon", "Imageability": 7},
+  {"Word": "medyum", "Imageability": 5},
+  {"Word": "mis", "Imageability": 5},
+  {"Word": "muhafaza", "Imageability": 4},
+  {"Word": "narin", "Imageability": 4},
+  {"Word": "neşeli", "Imageability": 5},
+  {"Word": "nişanlı", "Imageability": 6},
+  {"Word": "okul", "Imageability": 7},
+  {"Word": "olağan", "Imageability": 3},
+  {"Word": "olumsuz", "Imageability": 2},
+  {"Word": "pratik", "Imageability": 4},
+  {"Word": "soluk", "Imageability": 5},
+  {"Word": "rehber", "Imageability": 6},
+  {"Word": "rehin", "Imageability": 5},
+  {"Word": "savaş", "Imageability": 6},
+  {"Word": "saygılı", "Imageability": 4},
+  {"Word": "seri", "Imageability": 4},
+  {"Word": "sessiz", "Imageability": 4},
+  {"Word": "hatun", "Imageability": 6},
+  {"Word": "yarış", "Imageability": 6},
+  {"Word": "sürekli", "Imageability": 3},
+  {"Word": "şahıs", "Imageability": 4},
+  {"Word": "şerefe", "Imageability": 5},
+  {"Word": "şükran", "Imageability": 4},
+  {"Word": "takip", "Imageability": 4},
+  {"Word": "kuşku", "Imageability": 3},
+  {"Word": "tedirgin", "Imageability": 4},
+  {"Word": "telefon", "Imageability": 7},
+  {"Word": "tesadüfen", "Imageability": 3},
+  {"Word": "karate", "Imageability": 7},
+  {"Word": "velet", "Imageability": 5},
+  {"Word": "yaban", "Imageability": 5},
+  {"Word": "yanlış", "Imageability": 3},
+  {"Word": "yapay", "Imageability": 4},
+  {"Word": "yaralı", "Imageability": 6},
+  {"Word": "yaşlı", "Imageability": 6},
+  {"Word": "yolculuklar", "Imageability": 6},
+  {"Word": "yön", "Imageability": 4},
+  {"Word": "zengin", "Imageability": 5},
+  {"Word": "zor", "Imageability": 3},
+  {"Word": "doğum", "Imageability": 6}
+]
+```
+
+USER: cik
+çığlık
+çiçek
+kelime
+kırık
+patlak
+patlama
+pır
+tıklım
+yavaş
+zıpkın
+aç
+annemin
+arada
+bağırma
+balon
+bangır
+biri
+biricik
+bir
+boncuk
+boyunca
+buçuk
+cam
+cıvıl
+cici
+cüce
+çağlar
+çağlayan
+çarpışmaya
+çatışma
+çınlıyor
+çın
+çırpıda
+çırpınan
+çirkin
+dua
+dede
+dışı
+geçen
+eyvah
+geçmiş
+geriye
+gezmek
+gıcır
+göl
+güçlü
+gümbürtü
+güzelsin
+hal
+hart
+hav
+ilginç
+ince
+kabarcık
+kapalı
+karşıya
+kılıç
+kıvrılıp
+komik
+korku
+kurt
+renk
+makas
+muhteşem
+nefes
+ön
+parça
+parıltısı
+parlak
+patladı
+patlatmak
+pembe
+pırıl
+pırıltı
+pis
+pofuduk
+sahte
+ses
+sessizlik
+sıcak
+sıfır
+sık
+şişman
+tehlikeli
+temiz
+tıkılıp
+tıkır
+tıkmak
+tırnak
+tomurcuk
+topu
+toz
+allah
+tükürük
+uçak
+tuzak
+uçurumdan
+uçuşu
+vahim
+vahşet
+vahşice
+vız
+yanak
+yukarı
+yumuşak
+yüce
+zıkkım
+zıpla
+zil
+zirve
+müthiş
+adaptasyon
+usul
+ajan
+amaç
+anahtar
+uzam
+ayı
+ayna
+bacak
+baharat
+bariyer
+basımcılık
+blok
+boşaltım
+burç
+burun
+çeşme
+çilek
+dadı
+dalgınlık
+darı
+dem
+dikkatsizlik
+dolaşım
+dondurucu
+dram
+eğitmenlik
+enkaz
+evrak
+fener
+fiş
+gaddarlık
+gen
+gevşeklik
+görkem
+gözlük
+hain
+hendek
+
+ASSISTANT: <think>The user is continuing to provide Turkish words for me to rate on imageability (1-7 scale). I need to continue rating these words based on how easily they arouse mental images. Let me go through each word and assign appropriate ratings.
+
+Concrete nouns, objects, animals, body parts, foods, etc. tend to get high ratings (6-7).
+Abstract concepts, emotions, adverbs, function words tend to get low ratings (1-3).
+Onomatopoeic words and sensory words get medium-high ratings (5-6).
+Verbs and adjectives vary based on concreteness.
+
+Let me rate each word:
+
+cik - sound word, 5
+çığlık - scream, concrete sound, 6
+çiçek - flower, very concrete, 7
+kelime - word, abstract, 3
+kırık - broken, can visualize, 5
+patlak - burst/popped, 5
+patlama - explosion, 6
+pır - sound word, 5
+tıklım - packed/full, 4
+yavaş - slow, abstract quality, 3
+aç - open/hungry, 4
+annemin - my mother's, 5
+arada - in between, 3
+bağırma - shouting, 5
+balon - balloon, 7
+bangır - loud sound, 6
+biri - someone, 3
+biricik - unique/special, 3
+bir - one, 2
+boncuk - bead, 7
+boyunca - along/throughout, 3
+buçuk - half, 4
+cam - glass/window, 7
+cıvıl - chirping sound, 6
+cici - cute/nice, 4
+cüce - dwarf, 7
+çağlar - ages/eras, 4
+çağlayan - waterfall, 7
+çarpışmaya - to collide, 5
+çatışma - conflict, 5
+
+
+çınlıyor - ringing, 6
+çın - sound, 5
+çırpıda - instantly, 3
+çırpınan - struggling, 5
+çirkin - ugly, 4
+dua - prayer, 5
+dede - grandfather, 7
+dışı - outside, 4
+geçen - passing, 4
+eyvah - exclamation, 3
+geçmiş - past, 3
+geriye - backward, 4
+gezmek - to walk/travel, 5
+gıcır - creaking sound, 6
+göl - lake, 7
+güçlü - strong, 4
+gümbürtü - rumbling sound, 6
+güzelsin - you're beautiful, 4
+hal - state/condition, 3
+hart - sound word, 5
+hav - bark sound, 6
+ilginç - interesting, 3
+ince - thin, 5
+kabarcık - bubble, 7
+kapalı - closed, 5
+karşıya - to the other side, 4
+kılıç - sword, 7
+kıvrılıp - curling, 5
+komik - funny, 4
+korku - fear, 4
+kurt - wolf, 7
+renk - color, 6
+makas - scissors, 7
+muhteşem - magnificent, 4
+nefes - breath, 6
+ön - front, 4
+parça - piece, 5
+parıltısı - its shine, 5
+parlak - shiny, 5
+patladı - exploded, 6
+patlatmak - to explode, 5
+pembe - pink, 6
+pırıl - sparkling, 5
+pırıltı - sparkle, 6
+pis - dirty, 4
+pofuduk - fluffy, 6
+sahte - fake, 3
+ses - sound, 6
+sessizlik - silence, 4
+sıcak - hot, 5
+sıfır - zero, 4
+sık - frequent/dense, 4
+şişman - fat, 6
+tehlikeli - dangerous, 4
+temiz - clean, 5
+tıkılıp - getting stuck, 5
+tıkır - clicking sound, 6
+tıkmak - to stuff, 5
+tırnak - nail, 7
+tomurcuk - bud, 7
+topu - its ball, 6
+toz - dust, 6
+allah - God, 4
+tükürük - saliva, 6
+uçak - airplane, 7
+tuzak - trap, 6
+uçurumdan - from the cliff, 6
+uçuşu - its flight, 5
+vahim - grave/serious, 3
+vahşet - savagery, 4
+vahşice - savagely, 3
+vız - buzzing sound, 6
+yanak - cheek, 7
+yukarı - up, 4
+yumuşak - soft, 5
+yüce - lofty/sublime, 4
+zıkkım - poisonous plant, 5
+zıpla - jump, 6
+zil - bell, 7
+zirve - peak/summit, 6
+müthiş - tremendous, 3
+adaptasyon - adaptation, 2
+usul - method/quietly, 3
+ajan - agent, 5
+amaç - purpose, 2
+anahtar - key, 7
+uzam - dimension, 2
+ayı - bear, 7
+ayna - mirror, 7
+bacak - leg, 7
+baharat - spice, 7
+bariyer - barrier, 6
+basımcılık - printing, 4
+blok - block, 6
+boşaltım - excretion, 3
+burç - zodiac sign, 5
+burun - nose, 7
+çeşme - fountain, 7
+çilek - strawberry, 7
+dadı - nanny, 6
+dalgınlık - absent-mindedness, 3
+darı - millet (grain), 6
+dem - moment/tea brewing, 4
+dikkatsizlik - carelessness, 2
+dolaşım - circulation, 4
+dondurucu - freezing, 5
+dram - drama, 4
+eğitmenlik - teaching, 4
+enkaz - wreckage, 6
+evrak - documents, 5
+fener - lantern, 7
+fiş - plug/receipt, 6
+gaddarlık - cruelty, 3
+gen - gene, 5
+gevşeklik - looseness, 3
+görkem - splendor, 4
+gözlük - glasses, 7
+hain - traitor, 5
+hendek - trench, 6
+</think>
+
+```json
+[
+  {"Word": "cik", "Imageability": 5},
+  {"Word": "çığlık", "Imageability": 6},
+  {"Word": "çiçek", "Imageability": 7},
+  {"Word": "kelime", "Imageability": 3},
+  {"Word": "kırık", "Imageability": 5},
+  {"Word": "patlak", "Imageability": 5},
+  {"Word": "patlama", "Imageability": 6},
+  {"Word": "pır", "Imageability": 5},
+  {"Word": "tıklım", "Imageability": 4},
+  {"Word": "yavaş", "Imageability": 3},
+  {"Word": "aç", "Imageability": 4},
+  {"Word": "annemin", "Imageability": 5},
+  {"Word": "arada", "Imageability": 3},
+  {"Word": "bağırma", "Imageability": 5},
+  {"Word": "balon", "Imageability": 7},
+  {"Word": "bangır", "Imageability": 6},
+  {"Word": "biri", "Imageability": 3},
+  {"Word": "biricik", "Imageability": 3},
+  {"Word": "bir", "Imageability": 2},
+  {"Word": "boncuk", "Imageability": 7},
+  {"Word": "boyunca", "Imageability": 3},
+  {"Word": "buçuk", "Imageability": 4},
+  {"Word": "cam", "Imageability": 7},
+  {"Word": "cıvıl", "Imageability": 6},
+  {"Word": "cici", "Imageability": 4},
+  {"Word": "cüce", "Imageability": 7},
+  {"Word": "çağlar", "Imageability": 4},
+  {"Word": "çağlayan", "Imageability": 7},
+  {"Word": "çarpışmaya", "Imageability": 5},
+  {"Word": "çatışma", "Imageability": 5},
+  {"Word": "çınlıyor", "Imageability": 6},
+  {"Word": "çın", "Imageability": 5},
+  {"Word": "çırpıda", "Imageability": 3},
+  {"Word": "çırpınan", "Imageability": 5},
+  {"Word": "çirkin", "Imageability": 4},
+  {"Word": "dua", "Imageability": 5},
+  {"Word": "dede", "Imageability": 7},
+  {"Word": "dışı", "Imageability": 4},
+  {"Word": "geçen", "Imageability": 4},
+  {"Word": "eyvah", "Imageability": 3},
+  {"Word": "geçmiş", "Imageability": 3},
+  {"Word": "geriye", "Imageability": 4},
+  {"Word": "gezmek", "Imageability": 5},
+  {"Word": "gıcır", "Imageability": 6},
+  {"Word": "göl", "Imageability": 7},
+  {"Word": "güçlü", "Imageability": 4},
+  {"Word": "gümbürtü", "Imageability": 6},
+  {"Word": "güzelsin", "Imageability": 4},
+  {"Word": "hal", "Imageability": 3},
+  {"Word": "hart", "Imageability": 5},
+  {"Word": "hav", "Imageability": 6},
+  {"Word": "ilginç", "Imageability": 3},
+  {"Word": "ince", "Imageability": 5},
+  {"Word": "kabarcık", "Imageability": 7},
+  {"Word": "kapalı", "Imageability": 5},
+  {"Word": "karşıya", "Imageability": 4},
+  {"Word": "kılıç", "Imageability": 7},
+  {"Word": "kıvrılıp", "Imageability": 5},
+  {"Word": "komik", "Imageability": 4},
+  {"Word": "korku", "Imageability": 4},
+  {"Word": "kurt", "Imageability": 7},
+  {"Word": "renk", "Imageability": 6},
+  {"Word": "makas", "Imageability": 7},
+  {"Word": "muhteşem", "Imageability": 4},
+  {"Word": "nefes", "Imageability": 6},
+  {"Word": "ön", "Imageability": 4},
+  {"Word": "parça", "Imageability": 5},
+  {"Word": "parıltısı", "Imageability": 5},
+  {"Word": "parlak", "Imageability": 5},
+  {"Word": "patladı", "Imageability": 6},
+  {"Word": "patlatmak", "Imageability": 5},
+  {"Word": "pembe", "Imageability": 6},
+  {"Word": "pırıl", "Imageability": 5},
+  {"Word": "pırıltı", "Imageability": 6},
+  {"Word": "pis", "Imageability": 4},
+  {"Word": "pofuduk", "Imageability": 6},
+  {"Word": "sahte", "Imageability": 3},
+  {"Word": "ses", "Imageability": 6},
+  {"Word": "sessizlik", "Imageability": 4},
+  {"Word": "sıcak", "Imageability": 5},
+  {"Word": "sıfır", "Imageability": 4},
+  {"Word": "sık", "Imageability": 4},
+  {"Word": "şişman", "Imageability": 6},
+  {"Word": "tehlikeli", "Imageability": 4},
+  {"Word": "temiz", "Imageability": 5},
+  {"Word": "tıkılıp", "Imageability": 5},
+  {"Word": "tıkır", "Imageability": 6},
+  {"Word": "tıkmak", "Imageability": 5},
+  {"Word": "tırnak", "Imageability": 7},
+  {"Word": "tomurcuk", "Imageability": 7},
+  {"Word": "topu", "Imageability": 6},
+  {"Word": "toz", "Imageability": 6},
+  {"Word": "allah", "Imageability": 4},
+  {"Word": "tükürük", "Imageability": 6},
+  {"Word": "uçak", "Imageability": 7},
+  {"Word": "tuzak", "Imageability": 6},
+  {"Word": "uçurumdan", "Imageability": 6},
+  {"Word": "uçuşu", "Imageability": 5},
+  {"Word": "vahim", "Imageability": 3},
+  {"Word": "vahşet", "Imageability": 4},
+  {"Word": "vahşice", "Imageability": 3},
+  {"Word": "vız", "Imageability": 6},
+  {"Word": "yanak", "Imageability": 7},
+  {"Word": "yukarı", "Imageability": 4},
+  {"Word": "yumuşak", "Imageability": 5},
+  {"Word": "yüce", "Imageability": 4},
+  {"Word": "zıkkım", "Imageability": 5},
+  {"Word": "zıpla", "Imageability": 6},
+  {"Word": "zil", "Imageability": 7},
+  {"Word": "zirve", "Imageability": 6},
+  {"Word": "müthiş", "Imageability": 3},
+  {"Word": "adaptasyon", "Imageability": 2},
+  {"Word": "usul", "Imageability": 3},
+  {"Word": "ajan", "Imageability": 5},
+  {"Word": "amaç", "Imageability": 2},
+  {"Word": "anahtar", "Imageability": 7},
+  {"Word": "uzam", "Imageability": 2},
+  {"Word": "ayı", "Imageability": 7},
+  {"Word": "ayna", "Imageability": 7},
+  {"Word": "bacak", "Imageability": 7},
+  {"Word": "baharat", "Imageability": 7},
+  {"Word": "bariyer", "Imageability": 6},
+  {"Word": "basımcılık", "Imageability": 4},
+  {"Word": "blok", "Imageability": 6},
+  {"Word": "boşaltım", "Imageability": 3},
+  {"Word": "burç", "Imageability": 5},
+  {"Word": "burun", "Imageability": 7},
+  {"Word": "çeşme", "Imageability": 7},
+  {"Word": "çilek", "Imageability": 7},
+  {"Word": "dadı", "Imageability": 6},
+  {"Word": "dalgınlık", "Imageability": 3},
+  {"Word": "darı", "Imageability": 6},
+  {"Word": "dem", "Imageability": 4},
+  {"Word": "dikkatsizlik", "Imageability": 2},
+  {"Word": "dolaşım", "Imageability": 4},
+  {"Word": "dondurucu", "Imageability": 5},
+  {"Word": "dram", "Imageability": 4},
+  {"Word": "eğitmenlik", "Imageability": 4},
+  {"Word": "enkaz", "Imageability": 6},
+  {"Word": "evrak", "Imageability": 5},
+  {"Word": "fener", "Imageability": 7},
+  {"Word": "fiş", "Imageability": 6},
+  {"Word": "gaddarlık", "Imageability": 3},
+  {"Word": "gen", "Imageability": 5},
+  {"Word": "gevşeklik", "Imageability": 3},
+  {"Word": "görkem", "Imageability": 4},
+  {"Word": "gözlük", "Imageability": 7},
+  {"Word": "hain", "Imageability": 5},
+  {"Word": "hendek", "Imageability": 6}
+]
+```
+
+USER: homojenlik
+ısı
+ıstakoz
+ülkü
+iris
+kabile
+kapitalizm
+vaşak
+karşılık
+kazak
+kıskaç
+kıyak
+kilit
+koşum
+köşk
+kuğu
+madenci
+mandıra
+mantar
+masumiyet
+merdiven
+meşrubat
+motor
+muhtaç
+nota
+olanak
+vazo
+otobüs
+önerge
+parmak
+pencere
+post
+sarkaçlı
+vücut
+sefa
+sel
+sıhhat
+sıpa
+sirk
+sözcük
+sucu
+şaheser
+şaka
+şapka
+şike
+şive
+tabu
+takoz
+tane
+tanı
+tatlı
+zebra
+tavuk
+tere
+tıkaç
+topaç
+tur
+yalı
+tuzluk
+tüfek
+yelek
+uçuk
+uyuz
+deli
+depo
+bulgur
+heykel
+sağlıklı
+abaküs
+yakın
+açlık
+adres
+ağız
+altı
+mantıksız
+armağan
+aşık
+başa
+belki
+beslenme
+bisküvi
+cumhuriyet
+büyükelçi
+insanım
+dağ
+davul
+denizci
+devlet
+dinlen
+dizi
+eğil
+gazete
+giysi
+görevin
+hamilelik
+hassas
+hayran
+siper
+??laç
+iletişim
+isim
+izin
+keşif
+dedikodu
+hasır
+alçak
+konuşan
+sahtekar
+küresel
+kütüphane
+maden
+hatalı
+mayın
+mikrofon
+mutsuz
+mum
+olmak
+kıl
+ölümcül
+reklam
+tipik
+rutin
+palyaço
+sığır
+silah
+sohbet
+sözlü
+şair
+takas
+sulamak
+tilki
+tiyatro
+tütün
+çapraz
+gençlik
+yakıt
+yaklaş
+yolcu
+çöl
+yüzyıl
+zararsız
+zevk
+güvence
+imparator
+ruhsal
+sosyal
+filo
+un
+şehir
+çiftlik
+
+ASSISTANT: <think>The user is continuing to provide Turkish words for me to rate on imageability (1-7 scale). I need to continue rating each word based on how easily it arouses mental images. Let me go through each word systematically.
+
+Let me rate each word:
+
+1. homojenlik - abstract concept, 2
+2. ısı - heat, can feel it, 5
+3. ıstakoz - lobster, concrete animal, 7
+4. ülkü - ideal/cause, abstract, 2
+5. iris - eye part or flower, 6
+6. kabile - tribe, 4
+7. kapitalizm - capitalism, abstract, 2
+8. vaşak - lynx, concrete animal, 7
+9. karşılık - response/reciprocity, abstract, 3
+10. kazak - sweater, concrete, 7
+11. kıskaç - clamp/clip, concrete, 6
+12. kıyak - favor, abstract, 3
+13. kilit - lock, concrete, 7
+14. koşum - harness, 5
+15. köşk - mansion, concrete, 7
+16. kuğu - swan, concrete, 7
+17. madenci - miner, concrete person, 7
+18. mandıra - dairy farm, 6
+19. mantar - mushroom, concrete, 7
+20. masumiyet - innocence, abstract, 2
+21. merdiven - stairs, concrete, 7
+22. meşrubat - beverage, 5
+23. motor - motor, concrete, 7
+24. muhtaç - needy, abstract quality, 3
+25. nota - musical note, 6
+26. olanak - opportunity, abstract, 2
+27. vazo - vase, concrete, 7
+28. otobüs - bus, concrete, 7
+29. önerge - proposal (parliamentary), abstract, 3
+
+
+30. parmak - finger, concrete, 7
+31. pencere - window, concrete, 7
+32. post - mail/post, 5
+33. sarkaçlı - with pendulum, 5
+34. vücut - body, concrete, 7
+35. sefa - misery, abstract, 3
+36. sel - flood, concrete, 6
+37. sıhhat - health, abstract, 3
+38. sıpa - foal, concrete animal, 7
+39. sirk - circus, concrete, 7
+40. sözcük - word, abstract, 3
+41. sucu - water seller, concrete person, 6
+42. şaheser - masterpiece, 4
+43. şaka - joke, 4
+44. şapka - hat, concrete, 7
+45. şike - match-fixing, abstract, 3
+46. şive - accent/dialect, 4
+47. tabu - taboo, abstract, 3
+48. takoz - wedge, concrete, 6
+49. tane - grain/piece, 4
+50. tanı - diagnosis, 4
+51. tatlı - sweet/dessert, concrete, 7
+52. zebra - zebra, concrete animal, 7
+53. tavuk - chicken, concrete, 7
+54. tere - watercress, concrete, 7
+55. tıkaç - cork/stopper, concrete, 6
+56. topaç - spinning top, concrete, 7
+57. tur - tour, 5
+58. yalı - waterfront mansion, concrete, 7
+59. tuzluk - salt shaker, concrete, 7
+60. tüfek - rifle, concrete, 7
+61. yelek - vest, concrete, 7
+62. uçuk - pale/lesion, 4
+63. uyuz - scabby/mange, 5
+64. deli - crazy, 4
+65. depo - warehouse, concrete, 7
+66. bulgur - bulgur wheat, concrete, 7
+67. heykel - statue, concrete, 7
+68. sağlıklı - healthy, 4
+69. abaküs - abacus, concrete, 7
+70. yakın - close/near, 3
+71. açlık - hunger, 4
+72. adres - address, 5
+73. ağız - mouth, concrete, 7
+74. altı - six, 3
+75. mantıksız - illogical, abstract, 2
+76. armağan - gift, concrete, 6
+77. aşık - in love/lover, 4
+78. başa - to the head, 3
+79. belki - maybe, abstract, 2
+80. beslenme - nutrition, 4
+81. bisküvi - biscuit, concrete, 7
+82. cumhuriyet - republic, abstract, 3
+83. büyükelçi - ambassador, concrete person, 6
+84. insanım - I am human, 3
+85. dağ - mountain, concrete, 7
+86. davul - drum, concrete, 7
+87. denizci - sailor, concrete person, 7
+88. devlet - state, abstract, 3
+89. dinlen - rest, 4
+90. dizi - series/row, 4
+91. eğil - bend, 5
+92. gazete - newspaper, concrete, 7
+93. giysi - clothing, 6
+94. görevin - your duty, 3
+95. hamilelik - pregnancy, 5
+96. hassas - sensitive, 3
+97. hayran - admirer, 5
+98. siper - trench, concrete, 6
+99. ilaç - medicine, concrete, 7
+100. iletişim - communication, abstract, 3
+101. isim - name, 3
+102. izin - permission, 3
+103. keşif - discovery, 4
+104. dedikodu - gossip, 4
+105. hasır - wicker/mat, concrete, 6
+106. alçak - low, 4
+107. konuşan - speaking, 4
+108. sahtekar - fraud, 5
+109. küresel - global, 3
+110. kütüphane - library, concrete, 7
+111. maden - mine, concrete, 6
+112. hatalı - faulty, 3
+113. mayın - mine (explosive), concrete, 6
+114. mikrofon - microphone, concrete, 7
+115. mutsuz - unhappy, 3
+116. mum - candle, concrete, 7
+117. olmak - to be, abstract, 2
+118. kıl - hair, concrete, 6
+119. ölümcül - deadly, 4
+120. reklam - advertisement, 5
+121. tipik - typical, 3
+122. rutin - routine, 3
+123. palyaço - clown, concrete, 7
+124. sığır - cattle, concrete, 7
+125. silah - weapon, concrete, 7
+126. sohbet - conversation, 4
+127. sözlü - oral, 3
+128. şair - poet, concrete person, 6
+129. takas - exchange/barter, 4
+130. sulamak - to water, 5
+131. tilki - fox, concrete animal, 7
+132. tiyatro - theater, concrete, 7
+133. tütün - tobacco, concrete, 6
+134. çapraz - cross/diagonal, 5
+135. gençlik - youth, 4
+136. yakıt - fuel, concrete, 6
+137. yaklaş - approach, 4
+138. yolcu - passenger, concrete, 6
+139. çöl - desert, concrete, 7
+140. yüzyıl - century, 3
+141. zararsız - harmless, 3
+142. zevk - pleasure, 3
+143. güvence - guarantee, 3
+144. imparator - emperor, concrete person, 7
+145. ruhsal - spiritual, 2
+146. sosyal - social, 2
+147. filo - fleet, 5
+148. un - flour, concrete, 7
+149. şehir - city, concrete, 7
+150. çiftlik - farm, concrete, 7
+</think>
+
+```json
+[
+  {"Word": "homojenlik", "Imageability": 2},
+  {"Word": "ısı", "Imageability": 5},
+  {"Word": "ıstakoz", "Imageability": 7},
+  {"Word": "ülkü", "Imageability": 2},
+  {"Word": "iris", "Imageability": 6},
+  {"Word": "kabile", "Imageability": 4},
+  {"Word": "kapitalizm", "Imageability": 2},
+  {"Word": "vaşak", "Imageability": 7},
+  {"Word": "karşılık", "Imageability": 3},
+  {"Word": "kazak", "Imageability": 7},
+  {"Word": "kıskaç", "Imageability": 6},
+  {"Word": "kıyak", "Imageability": 3},
+  {"Word": "kilit", "Imageability": 7},
+  {"Word": "koşum", "Imageability": 5},
+  {"Word": "köşk", "Imageability": 7},
+  {"Word": "kuğu", "Imageability": 7},
+  {"Word": "madenci", "Imageability": 7},
+  {"Word": "mandıra", "Imageability": 6},
+  {"Word": "mantar", "Imageability": 7},
+  {"Word": "masumiyet", "Imageability": 2},
+  {"Word": "merdiven", "Imageability": 7},
+  {"Word": "meşrubat", "Imageability": 5},
+  {"Word": "motor", "Imageability": 7},
+  {"Word": "muhtaç", "Imageability": 3},
+  {"Word": "nota", "Imageability": 6},
+  {"Word": "olanak", "Imageability": 2},
+  {"Word": "vazo", "Imageability": 7},
+  {"Word": "otobüs", "Imageability": 7},
+  {"Word": "önerge", "Imageability": 3},
+  {"Word": "parmak", "Imageability": 7},
+  {"Word": "pencere", "Imageability": 7},
+  {"Word": "post", "Imageability": 5},
+  {"Word": "sarkaçlı", "Imageability": 5},
+  {"Word": "vücut", "Imageability": 7},
+  {"Word": "sefa", "Imageability": 3},
+  {"Word": "sel", "Imageability": 6},
+  {"Word": "sıhhat", "Imageability": 3},
+  {"Word": "sıpa", "Imageability": 7},
+  {"Word": "sirk", "Imageability": 7},
+  {"Word": "sözcük", "Imageability": 3},
+  {"Word": "sucu", "Imageability": 6},
+  {"Word": "şaheser", "Imageability": 4},
+  {"Word": "şaka", "Imageability": 4},
+  {"Word": "şapka", "Imageability": 7},
+  {"Word": "şike", "Imageability": 3},
+  {"Word": "şive", "Imageability": 4},
+  {"Word": "tabu", "Imageability": 3},
+  {"Word": "takoz", "Imageability": 6},
+  {"Word": "tane", "Imageability": 4},
+  {"Word": "tanı", "Imageability": 4},
+  {"Word": "tatlı", "Imageability": 7},
+  {"Word": "zebra", "Imageability": 7},
+  {"Word": "tavuk", "Imageability": 7},
+  {"Word": "tere", "Imageability": 7},
+  {"Word": "tıkaç", "Imageability": 6},
+  {"Word": "topaç", "Imageability": 7},
+  {"Word": "tur", "Imageability": 5},
+  {"Word": "yalı", "Imageability": 7},
+  {"Word": "tuzluk", "Imageability": 7},
+  {"Word": "tüfek", "Imageability": 7},
+  {"Word": "yelek", "Imageability": 7},
+  {"Word": "uçuk", "Imageability": 4},
+  {"Word": "uyuz", "Imageability": 5},
+  {"Word": "deli", "Imageability": 4},
+  {"Word": "depo", "Imageability": 7},
+  {"Word": "bulgur", "Imageability": 7},
+  {"Word": "heykel", "Imageability": 7},
+  {"Word": "sağlıklı", "Imageability": 4},
+  {"Word": "abaküs", "Imageability": 7},
+  {"Word": "yakın", "Imageability": 3},
+  {"Word": "açlık", "Imageability": 4},
+  {"Word": "adres", "Imageability": 5},
+  {"Word": "ağız", "Imageability": 7},
+  {"Word": "altı", "Imageability": 3},
+  {"Word": "mantıksız", "Imageability": 2},
+  {"Word": "armağan", "Imageability": 6},
+  {"Word": "aşık", "Imageability": 4},
+  {"Word": "başa", "Imageability": 3},
+  {"Word": "belki", "Imageability": 2},
+  {"Word": "beslenme", "Imageability": 4},
+  {"Word": "bisküvi", "Imageability": 7},
+  {"Word": "cumhuriyet", "Imageability": 3},
+  {"Word": "büyükelçi", "Imageability": 6},
+  {"Word": "insanım", "Imageability": 3},
+  {"Word": "dağ", "Imageability": 7},
+  {"Word": "davul", "Imageability": 7},
+  {"Word": "denizci", "Imageability": 7},
+  {"Word": "devlet", "Imageability": 3},
+  {"Word": "dinlen", "Imageability": 4},
+  {"Word": "dizi", "Imageability": 4},
+  {"Word": "eğil", "Imageability": 5},
+  {"Word": "gazete", "Imageability": 7},
+  {"Word": "giysi", "Imageability": 6},
+  {"Word": "görevin", "Imageability": 3},
+  {"Word": "hamilelik", "Imageability": 5},
+  {"Word": "hassas", "Imageability": 3},
+  {"Word": "hayran", "Imageability": 5},
+  {"Word": "siper", "Imageability": 6},
+  {"Word": "ilaç", "Imageability": 7},
+  {"Word": "iletişim", "Imageability": 3},
+  {"Word": "isim", "Imageability": 3},
+  {"Word": "izin", "Imageability": 3},
+  {"Word": "keşif", "Imageability": 4},
+  {"Word": "dedikodu", "Imageability": 4},
+  {"Word": "hasır", "Imageability": 6},
+  {"Word": "alçak", "Imageability": 4},
+  {"Word": "konuşan", "Imageability": 4},
+  {"Word": "sahtekar", "Imageability": 5},
+  {"Word": "küresel", "Imageability": 3},
+  {"Word": "kütüphane", "Imageability": 7},
+  {"Word": "maden", "Imageability": 6},
+  {"Word": "hatalı", "Imageability": 3},
+  {"Word": "mayın", "Imageability": 6},
+  {"Word": "mikrofon", "Imageability": 7},
+  {"Word": "mutsuz", "Imageability": 3},
+  {"Word": "mum", "Imageability": 7},
+  {"Word": "olmak", "Imageability": 2},
+  {"Word": "kıl", "Imageability": 6},
+  {"Word": "ölümcül", "Imageability": 4},
+  {"Word": "reklam", "Imageability": 5},
+  {"Word": "tipik", "Imageability": 3},
+  {"Word": "rutin", "Imageability": 3},
+  {"Word": "palyaço", "Imageability": 7},
+  {"Word": "sığır", "Imageability": 7},
+  {"Word": "silah", "Imageability": 7},
+  {"Word": "sohbet", "Imageability": 4},
+  {"Word": "sözlü", "Imageability": 3},
+  {"Word": "şair", "Imageability": 6},
+  {"Word": "takas", "Imageability": 4},
+  {"Word": "sulamak", "Imageability": 5},
+  {"Word": "tilki", "Imageability": 7},
+  {"Word": "tiyatro", "Imageability": 7},
+  {"Word": "tütün", "Imageability": 6},
+  {"Word": "çapraz", "Imageability": 5},
+  {"Word": "gençlik", "Imageability": 4},
+  {"Word": "yakıt", "Imageability": 6},
+  {"Word": "yaklaş", "Imageability": 4},
+  {"Word": "yolcu", "Imageability": 6},
+  {"Word": "çöl", "Imageability": 7},
+  {"Word": "yüzyıl", "Imageability": 3},
+  {"Word": "zararsız", "Imageability": 3},
+  {"Word": "zevk", "Imageability": 3},
+  {"Word": "güvence", "Imageability": 3},
+  {"Word": "imparator", "Imageability": 7},
+  {"Word": "ruhsal", "Imageability": 2},
+  {"Word": "sosyal", "Imageability": 2},
+  {"Word": "filo", "Imageability": 5},
+  {"Word": "un", "Imageability": 7},
+  {"Word": "şehir", "Imageability": 7},
+  {"Word": "çiftlik", "Imageability": 7}
+]
+```
+
+USER: zıpkın
+
+ASSISTANT: <think>The user is asking me to rate the word "zıpkın" for imageability. This is a Turkish word that means "harpoon" or "spear gun" - it's a concrete object used for fishing/hunting underwater. This is a very concrete, imageable word that would easily arouse a mental image of the tool/weapon.
+
+I should rate this as a high imageability word (6-7) since it's a concrete physical object that people can easily visualize.
+</think>
+
+```json
+{"Word": "zıpkın", "Imageability": 7}
+```
+
+**Açıklama:** "Zıpkın" somut bir nesnedir (balıkçılıkta kullanılan bir av aracı) ve zihinde kolayca canlandırılabilir. Bu nedenle yüksek görüntülenebilirlik puanı (7) almıştır.
+
+Conversation settings
+title: Turkish Word Imageability Ratings
+model-name: Qwen 3.5 397B A17B
+model: qwen3.5-397b-a17b
+temperature: 0
+top_p: 1

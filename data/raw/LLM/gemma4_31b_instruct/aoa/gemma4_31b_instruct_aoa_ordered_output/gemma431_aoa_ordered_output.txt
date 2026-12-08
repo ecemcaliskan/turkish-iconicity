@@ -1,0 +1,1850 @@
+SYSTEM: You are a helpful assistant.
+
+USER: Complete the following task as a native speaker of Turkish. Some words are learned very early in life, often during childhood, while others are typically learned later, perhaps during school years or adulthood. The purpose of this experiment is to rate how early or late you believe a Turkish word is typically acquired (i.e., learned and understood) by native speakers.
+Think about when you first encountered each word or when you believe a typical Turkish-speaking child would first learn it. Words learned in early childhood (like “nose”) should be rated as early acquired, while more complex or academic words learned later (like “philologist”) should be rated as late acquired.
+You will rate each word on a 1 to 19 scale:
+1 means "very early learned" (as early as possible in life),
+19 means "very late learned" (typically in adulthood or higher education),
+Values between 1 to 19 reflect gradual stages from early to late acquisition.
+Because words may remind you of other concepts or personal memories, please base your rating only on how early you think the word itself is typically learned in Turkish. Rate every word in the list. The output format must be a JSON object. For example: {"Word": "{Word}", "AoA": // Age of acquisition of the word expressed as a number from 1 to 19. beğendin
+koruyucu
+sos
+bezelye
+sevk
+baba
+kıtır
+eko
+resmî
+kalın
+aptalca
+yarı
+nöbet
+güm
+bölme
+klan
+zihin
+suç
+enayi
+kül
+zımbırtı
+çorba
+merhametli
+medya
+berbat
+deney
+diken
+şikayet
+umursamaz
+esna
+çoban
+sünger
+kesik
+köprüye
+kütle
+sema
+haşır
+suni
+akışkan
+ağa
+deve
+kask
+öksürük
+boru
+olumlu
+biçilmiş
+gök
+çıkış
+kumru
+bor
+çizgi
+santral
+öpücük
+pisi
+umut
+şimşek
+diploma
+tahsisat
+bakla
+şaman
+kaktüs
+bar
+soğuk
+kafesi
+göbek
+şişko
+yıldız
+kurmak
+kafa
+uzak
+kilo
+muamele
+ilk
+hin
+koca
+kel
+küçük
+yaramaz
+taş
+kes
+hayal
+modül
+altın
+ısrar
+zencefil
+derin
+bant
+hemen
+argo
+gündüz
+kare
+üst
+bulut
+amir
+havza
+dikkatli
+bayrak
+kalabalık
+alay
+devrim
+karpuz
+vur
+telaffuz
+koştum
+kalp
+vızır
+örgü
+kasa
+ayak
+cila
+zeki
+pek
+çatlamış
+saygın
+kahkaha
+kova
+kıtlık
+muck
+göz
+sol
+paramparça
+istifa
+zurnacı
+yendi
+buhar
+baloncuk
+duymak
+yakarım
+onay
+sinsice
+homurdanıyor
+azamet
+ada
+cazip
+ebat
+yönetmelik
+müzik
+başarılı
+çıngırak
+kıvrık
+ideal
+guru
+şeytan
+iki
+şipşak
+ışık
+içten
+inanılmazlı
+repo
+cilt
+
+ASSISTANT: ```json
+[
+  {"Word": "beğendin", "AoA": 4},
+  {"Word": "koruyucu", "AoA": 7},
+  {"Word": "sos", "AoA": 6},
+  {"Word": "bezelye", "AoA": 5},
+  {"Word": "sevk", "AoA": 15},
+  {"Word": "baba", "AoA": 1},
+  {"Word": "kıtır", "AoA": 6},
+  {"Word": "eko", "AoA": 14},
+  {"Word": "resmî", "AoA": 11},
+  {"Word": "kalın", "AoA": 4},
+  {"Word": "aptalca", "AoA": 7},
+  {"Word": "yarı", "AoA": 6},
+  {"Word": "nöbet", "AoA": 10},
+  {"Word": "güm", "AoA": 3},
+  {"Word": "bölme", "AoA": 8},
+  {"Word": "klan", "AoA": 16},
+  {"Word": "zihin", "AoA": 12},
+  {"Word": "suç", "AoA": 8},
+  {"Word": "enayi", "AoA": 9},
+  {"Word": "kül", "AoA": 7},
+  {"Word": "zımbırtı", "AoA": 10},
+  {"Word": "çorba", "AoA": 3},
+  {"Word": "merhametli", "AoA": 9},
+  {"Word": "medya", "AoA": 11},
+  {"Word": "berbat", "AoA": 7},
+  {"Word": "deney", "AoA": 9},
+  {"Word": "diken", "AoA": 6},
+  {"Word": "şikayet", "AoA": 7},
+  {"Word": "umursamaz", "AoA": 11},
+  {"Word": "esna", "AoA": 17},
+  {"Word": "çoban", "AoA": 7},
+  {"Word": "sünger", "AoA": 6},
+  {"Word": "kesik", "AoA": 6},
+  {"Word": "köprüye", "AoA": 5},
+  {"Word": "kütle", "AoA": 13},
+  {"Word": "sema", "AoA": 15},
+  {"Word": "haşır", "AoA": 14},
+  {"Word": "suni", "AoA": 13},
+  {"Word": "akışkan", "AoA": 12},
+  {"Word": "ağa", "AoA": 11},
+  {"Word": "deve", "AoA": 5},
+  {"Word": "kask", "AoA": 8},
+  {"Word": "öksürük", "AoA": 4},
+  {"Word": "boru", "AoA": 7},
+  {"Word": "olumlu", "AoA": 9},
+  {"Word": "biçilmiş", "AoA": 10},
+  {"Word": "gök", "AoA": 4},
+  {"Word": "çıkış", "AoA": 5},
+  {"Word": "kumru", "AoA": 10},
+  {"Word": "bor", "AoA": 14},
+  {"Word": "çizgi", "AoA": 4},
+  {"Word": "santral", "AoA": 15},
+  {"Word": "öpücük", "AoA": 3},
+  {"Word": "pisi", "AoA": 2},
+  {"Word": "umut", "AoA": 8},
+  {"Word": "şimşek", "AoA": 6},
+  {"Word": "diploma", "AoA": 12},
+  {"Word": "tahsisat", "AoA": 18},
+  {"Word": "bakla", "AoA": 9},
+  {"Word": "şaman", "AoA": 17},
+  {"Word": "kaktüs", "AoA": 8},
+  {"Word": "bar", "AoA": 11},
+  {"Word": "soğuk", "AoA": 3},
+  {"Word": "kafesi", "AoA": 6},
+  {"Word": "göbek", "AoA": 4},
+  {"Word": "şişko", "AoA": 5},
+  {"Word": "yıldız", "AoA": 4},
+  {"Word": "kurmak", "AoA": 7},
+  {"Word": "kafa", "AoA": 3},
+  {"Word": "uzak", "AoA": 5},
+  {"Word": "kilo", "AoA": 6},
+  {"Word": "muamele", "AoA": 14},
+  {"Word": "ilk", "AoA": 6},
+  {"Word": "hin", "AoA": 16},
+  {"Word": "koca", "AoA": 6},
+  {"Word": "kel", "AoA": 7},
+  {"Word": "küçük", "AoA": 3},
+  {"Word": "yaramaz", "AoA": 4},
+  {"Word": "taş", "AoA": 3},
+  {"Word": "kes", "AoA": 5},
+  {"Word": "hayal", "AoA": 7},
+  {"Word": "modül", "AoA": 15},
+  {"Word": "altın", "AoA": 6},
+  {"Word": "ısrar", "AoA": 10},
+  {"Word": "zencefil", "AoA": 11},
+  {"Word": "derin", "AoA": 6},
+  {"Word": "bant", "AoA": 7},
+  {"Word": "hemen", "AoA": 4},
+  {"Word": "argo", "AoA": 13},
+  {"Word": "gündüz", "AoA": 4},
+  {"Word": "kare", "AoA": 7},
+  {"Word": "üst", "AoA": 3},
+  {"Word": "bulut", "AoA": 4},
+  {"Word": "amir", "AoA": 15},
+  {"Word": "havza", "AoA": 16},
+  {"Word": "dikkatli", "AoA": 6},
+  {"Word": "bayrak", "AoA": 5},
+  {"Word": "kalabalık", "AoA": 6},
+  {"Word": "alay", "AoA": 11},
+  {"Word": "devrim", "AoA": 13},
+  {"Word": "karpuz", "AoA": 4},
+  {"Word": "vur", "AoA": 3},
+  {"Word": "telaffuz", "AoA": 14},
+  {"Word": "koştum", "AoA": 4},
+  {"Word": "kalp", "AoA": 6},
+  {"Word": "vızır", "AoA": 9},
+  {"Word": "örgü", "AoA": 7},
+  {"Word": "kasa", "AoA": 8},
+  {"Word": "ayak", "AoA": 2},
+  {"Word": "cila", "AoA": 12},
+  {"Word": "zeki", "AoA": 7},
+  {"Word": "pek", "AoA": 6},
+  {"Word": "çatlamış", "AoA": 8},
+  {"Word": "saygın", "AoA": 12},
+  {"Word": "kahkaha", "AoA": 7},
+  {"Word": "kova", "AoA": 6},
+  {"Word": "kıtlık", "AoA": 13},
+  {"Word": "muck", "AoA": 4},
+  {"Word": "göz", "AoA": 2},
+  {"Word": "sol", "AoA": 5},
+  {"Word": "paramparça", "AoA": 8},
+  {"Word": "istifa", "AoA": 15},
+  {"Word": "zurnacı", "AoA": 14},
+  {"Word": "yendi", "AoA": 6},
+  {"Word": "buhar", "AoA": 10},
+  {"Word": "baloncuk", "AoA": 5},
+  {"Word": "duymak", "AoA": 4},
+  {"Word": "yakarım", "AoA": 6},
+  {"Word": "onay", "AoA": 11},
+  {"Word": "sinsice", "AoA": 10},
+  {"Word": "homurdanıyor", "AoA": 9},
+  {"Word": "azamet", "AoA": 17},
+  {"Word": "ada", "AoA": 6},
+  {"Word": "cazip", "AoA": 13},
+  {"Word": "ebat", "AoA": 14},
+  {"Word": "yönetmelik", "AoA": 16},
+  {"Word": "müzik", "AoA": 4},
+  {"Word": "başarılı", "AoA": 7},
+  {"Word": "çıngırak", "AoA": 6},
+  {"Word": "kıvrık", "AoA": 8},
+  {"Word": "ideal", "AoA": 13},
+  {"Word": "guru", "AoA": 18},
+  {"Word": "şeytan", "AoA": 8},
+  {"Word": "iki", "AoA": 2},
+  {"Word": "şipşak", "AoA": 9},
+  {"Word": "ışık", "AoA": 4},
+  {"Word": "içten", "AoA": 11},
+  {"Word": "inanılmazlı", "AoA": 10},
+  {"Word": "repo", "AoA": 19},
+  {"Word": "cilt", "AoA": 13}
+]
+```
+
+USER: amblem
+blöf
+taburcu
+tüyo
+site
+piliç
+düt
+fırlattı
+boş
+düzgün
+savmacılık
+kâbus
+istiklal
+yepyeni
+oluk
+koptu
+kasıtlı
+masa
+tartım
+vida
+ağaç
+fısıltı
+tavan
+defol
+domuz
+takviye
+yuvarlak
+yastık
+tuğ
+judo
+pürüzsüz
+hıçkırık
+bayılıyorum
+zam
+çorap
+sabır
+erkek
+düpedüz
+rahibe
+üstat
+taç
+zıpzıp
+eylem
+kelebek
+bariz
+yazık
+çırpı
+içme
+tekme
+broş
+aşağı
+mal
+zevkli
+temas
+ateş
+ak
+halat
+gasp
+kale
+zoka
+ak
+tanıştık
+esir
+incelemek
+tıkırtı
+sır
+atak
+şebeke
+cadı
+paye
+lastik
+kuzen
+vıcık
+sıkıntılı
+giyecek
+teki
+kabuğu
+dansçı
+üzgün
+saat
+ıslak
+inkar
+tanecik
+eşek
+ileri
+şanslı
+seçim
+tekbir
+dostluk
+muştu
+akrep
+filolog
+ödül
+kalamata
+hücre
+hoşçakal
+badminton
+iğrenç
+dâhi
+mızrak
+lokum
+vasi
+bomba
+mâni
+solo
+minik
+kulak
+tez
+topluluk
+uzun
+kurtçuk
+model
+turşu
+buz
+karınca
+cıva
+sergi
+açık
+birazcık
+kımılda
+şövalye
+sürpriz
+sarımsak
+şak
+para
+aft
+şut
+göç
+dörtgen
+konsorsiyum
+tekne
+geyik
+fıçı
+acı
+kreş
+beka
+feda
+namuslu
+sert
+kıvırcık
+saklanma
+berrak
+düz
+koku
+indirmek
+yuva
+çağır
+net
+aziz
+kısa
+
+ASSISTANT: ```json
+[
+  {"Word": "amblem", "AoA": 12},
+  {"Word": "blöf", "AoA": 11},
+  {"Word": "taburcu", "AoA": 13},
+  {"Word": "tüyo", "AoA": 10},
+  {"Word": "site", "AoA": 7},
+  {"Word": "piliç", "AoA": 6},
+  {"Word": "düt", "AoA": 3},
+  {"Word": "fırlattı", "AoA": 5},
+  {"Word": "boş", "AoA": 4},
+  {"Word": "düzgün", "AoA": 6},
+  {"Word": "savmacılık", "AoA": 18},
+  {"Word": "kâbus", "AoA": 8},
+  {"Word": "istiklal", "AoA": 12},
+  {"Word": "yepyeni", "AoA": 5},
+  {"Word": "oluk", "AoA": 11},
+  {"Word": "koptu", "AoA": 5},
+  {"Word": "kasıtlı", "AoA": 11},
+  {"Word": "masa", "AoA": 3},
+  {"Word": "tartım", "AoA": 13},
+  {"Word": "vida", "AoA": 9},
+  {"Word": "ağaç", "AoA": 3},
+  {"Word": "fısıltı", "AoA": 7},
+  {"Word": "tavan", "AoA": 4},
+  {"Word": "defol", "AoA": 6},
+  {"Word": "domuz", "AoA": 5},
+  {"Word": "takviye", "AoA": 13},
+  {"Word": "yuvarlak", "AoA": 5},
+  {"Word": "yastık", "AoA": 4},
+  {"Word": "tuğ", "AoA": 17},
+  {"Word": "judo", "AoA": 11},
+  {"Word": "pürüzsüz", "AoA": 10},
+  {"Word": "hıçkırık", "AoA": 7},
+  {"Word": "bayılıyorum", "AoA": 4},
+  {"Word": "zam", "AoA": 11},
+  {"Word": "çorap", "AoA": 3},
+  {"Word": "sabır", "AoA": 9},
+  {"Word": "erkek", "AoA": 3},
+  {"Word": "düpedüz", "AoA": 10},
+  {"Word": "rahibe", "AoA": 15},
+  {"Word": "üstat", "AoA": 16},
+  {"Word": "taç", "AoA": 6},
+  {"Word": "zıpzıp", "AoA": 4},
+  {"Word": "eylem", "AoA": 12},
+  {"Word": "kelebek", "AoA": 5},
+  {"Word": "bariz", "AoA": 12},
+  {"Word": "yazık", "AoA": 6},
+  {"Word": "çırpı", "AoA": 11},
+  {"Word": "içme", "AoA": 3},
+  {"Word": "tekme", "AoA": 5},
+  {"Word": "broş", "AoA": 13},
+  {"Word": "aşağı", "AoA": 3},
+  {"Word": "mal", "AoA": 9},
+  {"Word": "zevkli", "AoA": 8},
+  {"Word": "temas", "AoA": 12},
+  {"Word": "ateş", "AoA": 4},
+  {"Word": "ak", "AoA": 6},
+  {"Word": "halat", "AoA": 9},
+  {"Word": "gasp", "AoA": 15},
+  {"Word": "kale", "AoA": 5},
+  {"Word": "zoka", "AoA": 14},
+  {"Word": "ak", "AoA": 6},
+  {"Word": "tanıştık", "AoA": 5},
+  {"Word": "esir", "AoA": 10},
+  {"Word": "incelemek", "AoA": 8},
+  {"Word": "tıkırtı", "AoA": 7},
+  {"Word": "sır", "AoA": 8},
+  {"Word": "atak", "AoA": 9},
+  {"Word": "şebeke", "AoA": 13},
+  {"Word": "cadı", "AoA": 6},
+  {"Word": "paye", "AoA": 17},
+  {"Word": "lastik", "AoA": 6},
+  {"Word": "kuzen", "AoA": 6},
+  {"Word": "vıcık", "AoA": 8},
+  {"Word": "sıkıntılı", "AoA": 8},
+  {"Word": "giyecek", "AoA": 6},
+  {"Word": "teki", "AoA": 10},
+  {"Word": "kabuğu", "AoA": 7},
+  {"Word": "dansçı", "AoA": 6},
+  {"Word": "üzgün", "AoA": 4},
+  {"Word": "saat", "AoA": 4},
+  {"Word": "ıslak", "AoA": 4},
+  {"Word": "inkar", "AoA": 13},
+  {"Word": "tanecik", "AoA": 9},
+  {"Word": "eşek", "AoA": 4},
+  {"Word": "ileri", "AoA": 4},
+  {"Word": "şanslı", "AoA": 6},
+  {"Word": "seçim", "AoA": 10},
+  {"Word": "tekbir", "AoA": 15},
+  {"Word": "dostluk", "AoA": 7},
+  {"Word": "muştu", "AoA": 11},
+  {"Word": "akrep", "AoA": 9},
+  {"Word": "filolog", "AoA": 19},
+  {"Word": "ödül", "AoA": 7},
+  {"Word": "kalamata", "AoA": 16},
+  {"Word": "hücre", "AoA": 13},
+  {"Word": "hoşçakal", "AoA": 3},
+  {"Word": "badminton", "AoA": 12},
+  {"Word": "iğrenç", "AoA": 7},
+  {"Word": "dâhi", "AoA": 12},
+  {"Word": "mızrak", "AoA": 13},
+  {"Word": "lokum", "AoA": 5},
+  {"Word": "vasi", "AoA": 17},
+  {"Word": "bomba", "AoA": 7},
+  {"Word": "mâni", "AoA": 16},
+  {"Word": "solo", "AoA": 12},
+  {"Word": "minik", "AoA": 4},
+  {"Word": "kulak", "AoA": 3},
+  {"Word": "tez", "AoA": 14},
+  {"Word": "topluluk", "AoA": 10},
+  {"Word": "uzun", "AoA": 4},
+  {"Word": "kurtçuk", "AoA": 7},
+  {"Word": "model", "AoA": 11},
+  {"Word": "turşu", "AoA": 6},
+  {"Word": "buz", "AoA": 4},
+  {"Word": "karınca", "AoA": 5},
+  {"Word": "cıva", "AoA": 14},
+  {"Word": "sergi", "AoA": 10},
+  {"Word": "açık", "AoA": 4},
+  {"Word": "birazcık", "AoA": 5},
+  {"Word": "kımılda", "AoA": 6},
+  {"Word": "şövalye", "AoA": 11},
+  {"Word": "sürpriz", "AoA": 7},
+  {"Word": "sarımsak", "AoA": 7},
+  {"Word": "şak", "AoA": 6},
+  {"Word": "para", "AoA": 5},
+  {"Word": "aft", "AoA": 16},
+  {"Word": "şut", "AoA": 8},
+  {"Word": "göç", "AoA": 13},
+  {"Word": "dörtgen", "AoA": 8},
+  {"Word": "konsorsiyum", "AoA": 19},
+  {"Word": "tekne", "AoA": 7},
+  {"Word": "geyik", "AoA": 6},
+  {"Word": "fıçı", "AoA": 12},
+  {"Word": "acı", "AoA": 5},
+  {"Word": "kreş", "AoA": 8},
+  {"Word": "beka", "AoA": 17},
+  {"Word": "feda", "AoA": 13},
+  {"Word": "namuslu", "AoA": 12},
+  {"Word": "sert", "AoA": 6},
+  {"Word": "kıvırcık", "AoA": 7},
+  {"Word": "saklanma", "AoA": 6},
+  {"Word": "berrak", "AoA": 11},
+  {"Word": "düz", "AoA": 5},
+  {"Word": "koku", "AoA": 5},
+  {"Word": "indirmek", "AoA": 6},
+  {"Word": "yuva", "AoA": 7},
+  {"Word": "çağır", "AoA": 5},
+  {"Word": "net", "AoA": 10},
+  {"Word": "aziz", "AoA": 14},
+  {"Word": "kısa", "AoA": 4}
+]
+```
+
+USER: acıyor
+ağır
+tombul
+alt
+ara
+aşırı
+at
+bayağı
+bıçak
+birinci
+boşa
+canavar
+cılız
+cimri
+çabuk
+çarptık
+çat
+çatlak
+çattı
+çırp
+delilik
+dik
+değer
+doğal
+düdük
+eksik
+epey
+fırladı
+fısır
+geç
+gel
+gelecek
+gezi
+güneş
+gir
+görüntü
+güç
+gümbür
+güney
+gümüş
+gürültü
+hâlâ
+horluyor
+hoşt
+ihtiyar
+inanılmaz
+incelik
+kapat
+karanlık
+katil
+kavga
+keskin
+kırt
+kıvrak
+kıvrım
+kıymık
+kirpi
+kokarca
+korkunç
+koy
+kutsal
+kuzey
+melek
+meme
+merhamet
+metal
+mini
+miyav
+salak
+pat
+patlayıcı
+pekala
+pırlanta
+pırt
+pirinç
+pörçük
+pürüz
+rüya
+sağlam
+sahi
+sakin
+sıcaklık
+sıkı
+sıkışık
+sıradan
+sihirli
+sivri
+sivrisinek
+siyah
+sonsuz
+suçlu
+sus
+sürtük
+şarkı
+şaşırtıcı
+şeker
+tam
+tık
+tıkandı
+tırtıklı
+titriyor
+tuz
+hop
+uçtu
+uçurmak
+uzay
+vızıltı
+yağmur
+yapışkan
+yumurta
+yumuşakça
+yüksek
+zayıf
+zarar
+zıp
+zırh
+zikzak
+zonkluyor
+patlayacak
+hızlı
+oval
+rahat
+afet
+jön
+aktarım
+alabora
+alım
+mas
+amirlik
+arka
+arsa
+ayıp
+bas
+bebek
+beden
+bira
+büro
+cesaretsizlik
+ceza
+çatal
+çaydanlık
+çörek
+doktora
+emlakçı
+falaka
+fani
+farz
+folklor
+gaf
+gereksinim
+
+ASSISTANT: ```json
+[
+  {"Word": "acıyor", "AoA": 4},
+  {"Word": "ağır", "AoA": 5},
+  {"Word": "tombul", "AoA": 6},
+  {"Word": "alt", "AoA": 3},
+  {"Word": "ara", "AoA": 4},
+  {"Word": "aşırı", "AoA": 9},
+  {"Word": "at", "AoA": 3},
+  {"Word": "bayağı", "AoA": 10},
+  {"Word": "bıçak", "AoA": 5},
+  {"Word": "birinci", "AoA": 4},
+  {"Word": "boşa", "AoA": 8},
+  {"Word": "canavar", "AoA": 5},
+  {"Word": "cılız", "AoA": 11},
+  {"Word": "cimri", "AoA": 9},
+  {"Word": "çabuk", "AoA": 4},
+  {"Word": "çarptık", "AoA": 6},
+  {"Word": "çat", "AoA": 5},
+  {"Word": "çatlak", "AoA": 8},
+  {"Word": "çattı", "AoA": 10},
+  {"Word": "çırp", "AoA": 8},
+  {"Word": "delilik", "AoA": 11},
+  {"Word": "dik", "AoA": 6},
+  {"Word": "değer", "AoA": 10},
+  {"Word": "doğal", "AoA": 11},
+  {"Word": "düdük", "AoA": 5},
+  {"Word": "eksik", "AoA": 7},
+  {"Word": "epey", "AoA": 11},
+  {"Word": "fırladı", "AoA": 6},
+  {"Word": "fısır", "AoA": 12},
+  {"Word": "geç", "AoA": 4},
+  {"Word": "gel", "AoA": 2},
+  {"Word": "gelecek", "AoA": 7},
+  {"Word": "gezi", "AoA": 6},
+  {"Word": "güneş", "AoA": 4},
+  {"Word": "gir", "AoA": 3},
+  {"Word": "görüntü", "AoA": 9},
+  {"Word": "güç", "AoA": 8},
+  {"Word": "gümbür", "AoA": 6},
+  {"Word": "güney", "AoA": 10},
+  {"Word": "gümüş", "AoA": 8},
+  {"Word": "gürültü", "AoA": 6},
+  {"Word": "hâlâ", "AoA": 6},
+  {"Word": "horluyor", "AoA": 8},
+  {"Word": "hoşt", "AoA": 6},
+  {"Word": "ihtiyar", "AoA": 11},
+  {"Word": "inanılmaz", "AoA": 7},
+  {"Word": "incelik", "AoA": 12},
+  {"Word": "kapat", "AoA": 3},
+  {"Word": "karanlık", "AoA": 5},
+  {"Word": "katil", "AoA": 10},
+  {"Word": "kavga", "AoA": 7},
+  {"Word": "keskin", "AoA": 9},
+  {"Word": "kırt", "AoA": 7},
+  {"Word": "kıvrak", "AoA": 11},
+  {"Word": "kıvrım", "AoA": 13},
+  {"Word": "kıymık", "AoA": 10},
+  {"Word": "kirpi", "AoA": 8},
+  {"Word": "kokarca", "AoA": 11},
+  {"Word": "korkunç", "AoA": 6},
+  {"Word": "koy", "AoA": 12},
+  {"Word": "kutsal", "AoA": 13},
+  {"Word": "kuzey", "AoA": 10},
+  {"Word": "melek", "AoA": 6},
+  {"Word": "meme", "AoA": 3},
+  {"Word": "merhamet", "AoA": 11},
+  {"Word": "metal", "AoA": 9},
+  {"Word": "mini", "AoA": 5},
+  {"Word": "miyav", "AoA": 3},
+  {"Word": "salak", "AoA": 7},
+  {"Word": "pat", "AoA": 5},
+  {"Word": "patlayıcı", "AoA": 11},
+  {"Word": "pekala", "AoA": 8},
+  {"Word": "pırlanta", "AoA": 9},
+  {"Word": "pırt", "AoA": 6},
+  {"Word": "pirinç", "AoA": 7},
+  {"Word": "pörçük", "AoA": 15},
+  {"Word": "pürüz", "AoA": 13},
+  {"Word": "rüya", "AoA": 6},
+  {"Word": "sağlam", "AoA": 9},
+  {"Word": "sahi", "AoA": 8},
+  {"Word": "sakin", "AoA": 8},
+  {"Word": "sıcaklık", "AoA": 8},
+  {"Word": "sıkı", "AoA": 7},
+  {"Word": "sıkışık", "AoA": 10},
+  {"Word": "sıradan", "AoA": 12},
+  {"Word": "sihirli", "AoA": 7},
+  {"Word": "sivri", "AoA": 8},
+  {"Word": "sivrisinek", "AoA": 6},
+  {"Word": "siyah", "AoA": 4},
+  {"Word": "sonsuz", "AoA": 11},
+  {"Word": "suçlu", "AoA": 9},
+  {"Word": "sus", "AoA": 3},
+  {"Word": "sürtük", "AoA": 16},
+  {"Word": "şarkı", "AoA": 4},
+  {"Word": "şaşırtıcı", "AoA": 9},
+  {"Word": "şeker", "AoA": 4},
+  {"Word": "tam", "AoA": 6},
+  {"Word": "tık", "AoA": 6},
+  {"Word": "tıkandı", "AoA": 10},
+  {"Word": "tırtıklı", "AoA": 13},
+  {"Word": "titriyor", "AoA": 8},
+  {"Word": "tuz", "AoA": 5},
+  {"Word": "hop", "AoA": 4},
+  {"Word": "uçtu", "AoA": 5},
+  {"Word": "uçurmak", "AoA": 8},
+  {"Word": "uzay", "AoA": 8},
+  {"Word": "vızıltı", "AoA": 10},
+  {"Word": "yağmur", "AoA": 4},
+  {"Word": "yapışkan", "AoA": 7},
+  {"Word": "yumurta", "AoA": 4},
+  {"Word": "yumuşakça", "AoA": 10},
+  {"Word": "yüksek", "AoA": 6},
+  {"Word": "zayıf", "AoA": 7},
+  {"Word": "zarar", "AoA": 10},
+  {"Word": "zıp", "AoA": 5},
+  {"Word": "zırh", "AoA": 12},
+  {"Word": "zikzak", "AoA": 11},
+  {"Word": "zonkluyor", "AoA": 13},
+  {"Word": "patlayacak", "AoA": 9},
+  {"Word": "hızlı", "AoA": 5},
+  {"Word": "oval", "AoA": 13},
+  {"Word": "rahat", "AoA": 7},
+  {"Word": "afet", "AoA": 13},
+  {"Word": "jön", "AoA": 17},
+  {"Word": "aktarım", "AoA": 15},
+  {"Word": "alabora", "AoA": 14},
+  {"Word": "alım", "AoA": 13},
+  {"Word": "mas", "AoA": 18},
+  {"Word": "amirlik", "AoA": 15},
+  {"Word": "arka", "AoA": 4},
+  {"Word": "arsa", "AoA": 14},
+  {"Word": "ayıp", "AoA": 6},
+  {"Word": "bas", "AoA": 6},
+  {"Word": "bebek", "AoA": 2},
+  {"Word": "beden", "AoA": 9},
+  {"Word": "bira", "AoA": 14},
+  {"Word": "büro", "AoA": 13},
+  {"Word": "cesaretsizlik", "AoA": 14},
+  {"Word": "ceza", "AoA": 8},
+  {"Word": "çatal", "AoA": 4},
+  {"Word": "çaydanlık", "AoA": 6},
+  {"Word": "çörek", "AoA": 7},
+  {"Word": "doktora", "AoA": 15},
+  {"Word": "emlakçı", "AoA": 14},
+  {"Word": "falaka", "AoA": 16},
+  {"Word": "fani", "AoA": 17},
+  {"Word": "farz", "AoA": 16},
+  {"Word": "folklor", "AoA": 15},
+  {"Word": "gaf", "AoA": 16},
+  {"Word": "gereksinim", "AoA": 14}
+]
+```
+
+USER: hektar
+herkes
+hit
+idam
+karton
+kaşan
+kil
+kokpit
+koltuk
+kriminoloji
+kuka
+kuraklık
+lanet
+mezalim
+lime
+mama
+marul
+mink
+meclis
+merdane
+mevzuat
+mil
+motosiklet
+müktesebat
+naif
+nitelik
+ofis
+ormancılık
+parite
+plaket
+rom
+saki
+sevinç
+sığa
+silsile
+sivil
+nan
+sunu
+süit
+şeftali
+taka
+tercüman
+toksikolog
+niş
+törpü
+uğraş
+üzüm
+vekil
+yansıtıcı
+hap
+yazar
+yönetici
+yüksük
+zamk
+zürafa
+tekerleme
+tahmin
+boya
+sera
+kaya
+dilek
+akaç
+talk
+ala
+ast
+bakalit
+eşey
+eten
+şamandıra
+haya
+ihya
+suma
+iktiza
+yuna
+ait
+amiral
+antrenman
+arazi
+bataklık
+tokat
+logo
+beyefendi
+boyut
+cevap
+çalışkan
+çete
+dalga
+lider
+doğaüstü
+tünel
+dönen
+düğün
+ek
+elbiseli
+esrarengiz
+ev
+felsefe
+fidye
+fikir
+gurur
+havuz
+hoş
+ipek
+işçi
+kahve
+kaplan
+kırıcı
+kiraz
+korsan
+limon
+medyum
+mis
+muhafaza
+narin
+neşeli
+nişanlı
+okul
+olağan
+olumsuz
+pratik
+soluk
+rehber
+rehin
+savaş
+saygılı
+seri
+sessiz
+hatun
+yarış
+sürekli
+şahıs
+şerefe
+şükran
+takip
+kuşku
+tedirgin
+telefon
+tesadüfen
+karate
+velet
+yaban
+yanlış
+yapay
+yaralı
+yaşlı
+yolculuklar
+yön
+zengin
+zor
+doğum
+
+ASSISTANT: ```json
+[
+  {"Word": "hektar", "AoA": 15},
+  {"Word": "herkes", "AoA": 4},
+  {"Word": "hit", "AoA": 11},
+  {"Word": "idam", "AoA": 14},
+  {"Word": "karton", "AoA": 6},
+  {"Word": "kaşan", "AoA": 17},
+  {"Word": "kil", "AoA": 11},
+  {"Word": "kokpit", "AoA": 13},
+  {"Word": "koltuk", "AoA": 4},
+  {"Word": "kriminoloji", "AoA": 19},
+  {"Word": "kuka", "AoA": 12},
+  {"Word": "kuraklık", "AoA": 12},
+  {"Word": "lanet", "AoA": 11},
+  {"Word": "mezalim", "AoA": 18},
+  {"Word": "lime", "AoA": 15},
+  {"Word": "mama", "AoA": 2},
+  {"Word": "marul", "AoA": 6},
+  {"Word": "mink", "AoA": 17},
+  {"Word": "meclis", "AoA": 13},
+  {"Word": "merdane", "AoA": 11},
+  {"Word": "mevzuat", "AoA": 17},
+  {"Word": "mil", "AoA": 14},
+  {"Word": "motosiklet", "AoA": 6},
+  {"Word": "müktesebat", "AoA": 19},
+  {"Word": "naif", "AoA": 15},
+  {"Word": "nitelik", "AoA": 14},
+  {"Word": "ofis", "AoA": 9},
+  {"Word": "ormancılık", "AoA": 15},
+  {"Word": "parite", "AoA": 18},
+  {"Word": "plaket", "AoA": 13},
+  {"Word": "rom", "AoA": 16},
+  {"Word": "saki", "AoA": 17},
+  {"Word": "sevinç", "AoA": 6},
+  {"Word": "sığa", "AoA": 18},
+  {"Word": "silsile", "AoA": 16},
+  {"Word": "sivil", "AoA": 13},
+  {"Word": "nan", "AoA": 18},
+  {"Word": "sunu", "AoA": 14},
+  {"Word": "süit", "AoA": 15},
+  {"Word": "şeftali", "AoA": 5},
+  {"Word": "taka", "AoA": 14},
+  {"Word": "tercüman", "AoA": 11},
+  {"Word": "toksikolog", "AoA": 19},
+  {"Word": "niş", "AoA": 17},
+  {"Word": "törpü", "AoA": 11},
+  {"Word": "uğraş", "AoA": 10},
+  {"Word": "üzüm", "AoA": 5},
+  {"Word": "vekil", "AoA": 14},
+  {"Word": "yansıtıcı", "AoA": 13},
+  {"Word": "hap", "AoA": 8},
+  {"Word": "yazar", "AoA": 8},
+  {"Word": "yönetici", "AoA": 11},
+  {"Word": "yüksük", "AoA": 15},
+  {"Word": "zamk", "AoA": 13},
+  {"Word": "zürafa", "AoA": 6},
+  {"Word": "tekerleme", "AoA": 7},
+  {"Word": "tahmin", "AoA": 9},
+  {"Word": "boya", "AoA": 5},
+  {"Word": "sera", "AoA": 12},
+  {"Word": "kaya", "AoA": 6},
+  {"Word": "dilek", "AoA": 6},
+  {"Word": "akaç", "AoA": 18},
+  {"Word": "talk", "AoA": 17},
+  {"Word": "ala", "AoA": 16},
+  {"Word": "ast", "AoA": 15},
+  {"Word": "bakalit", "AoA": 19},
+  {"Word": "eşey", "AoA": 17},
+  {"Word": "eten", "AoA": 18},
+  {"Word": "şamandıra", "AoA": 14},
+  {"Word": "haya", "AoA": 17},
+  {"Word": "ihya", "AoA": 18},
+  {"Word": "suma", "AoA": 18},
+  {"Word": "iktiza", "AoA": 19},
+  {"Word": "yuna", "AoA": 19},
+  {"Word": "ait", "AoA": 10},
+  {"Word": "amiral", "AoA": 14},
+  {"Word": "antrenman", "AoA": 8},
+  {"Word": "arazi", "AoA": 13},
+  {"Word": "bataklık", "AoA": 10},
+  {"Word": "tokat", "AoA": 7},
+  {"Word": "logo", "AoA": 11},
+  {"Word": "beyefendi", "AoA": 9},
+  {"Word": "boyut", "AoA": 12},
+  {"Word": "cevap", "AoA": 5},
+  {"Word": "çalışkan", "AoA": 7},
+  {"Word": "çete", "AoA": 11},
+  {"Word": "dalga", "AoA": 6},
+  {"Word": "lider", "AoA": 10},
+  {"Word": "doğaüstü", "AoA": 13},
+  {"Word": "tünel", "AoA": 9},
+  {"Word": "dönen", "AoA": 6},
+  {"Word": "düğün", "AoA": 7},
+  {"Word": "ek", "AoA": 11},
+  {"Word": "elbiseli", "AoA": 6},
+  {"Word": "esrarengiz", "AoA": 12},
+  {"Word": "ev", "AoA": 2},
+  {"Word": "felsefe", "AoA": 14},
+  {"Word": "fidye", "AoA": 15},
+  {"Word": "fikir", "AoA": 8},
+  {"Word": "gurur", "AoA": 11},
+  {"Word": "havuz", "AoA": 6},
+  {"Word": "hoş", "AoA": 5},
+  {"Word": "ipek", "AoA": 9},
+  {"Word": "işçi", "AoA": 8},
+  {"Word": "kahve", "AoA": 7},
+  {"Word": "kaplan", "AoA": 6},
+  {"Word": "kırıcı", "AoA": 10},
+  {"Word": "kiraz", "AoA": 6},
+  {"Word": "korsan", "AoA": 9},
+  {"Word": "limon", "AoA": 5},
+  {"Word": "medyum", "AoA": 15},
+  {"Word": "mis", "AoA": 13},
+  {"Word": "muhafaza", "AoA": 15},
+  {"Word": "narin", "AoA": 12},
+  {"Word": "neşeli", "AoA": 7},
+  {"Word": "nişanlı", "AoA": 13},
+  {"Word": "okul", "AoA": 4},
+  {"Word": "olağan", "AoA": 13},
+  {"Word": "olumsuz", "AoA": 11},
+  {"Word": "pratik", "AoA": 12},
+  {"Word": "soluk", "AoA": 10},
+  {"Word": "rehber", "AoA": 11},
+  {"Word": "rehin", "AoA": 14},
+  {"Word": "savaş", "AoA": 9},
+  {"Word": "saygılı", "AoA": 8},
+  {"Word": "seri", "AoA": 11},
+  {"Word": "sessiz", "AoA": 5},
+  {"Word": "hatun", "AoA": 13},
+  {"Word": "yarış", "AoA": 7},
+  {"Word": "sürekli", "AoA": 10},
+  {"Word": "şahıs", "AoA": 14},
+  {"Word": "şerefe", "AoA": 15},
+  {"Word": "şükran", "AoA": 15},
+  {"Word": "takip", "AoA": 10},
+  {"Word": "kuşku", "AoA": 12},
+  {"Word": "tedirgin", "AoA": 11},
+  {"Word": "telefon", "AoA": 5},
+  {"Word": "tesadüfen", "AoA": 12},
+  {"Word": "karate", "AoA": 11},
+  {"Word": "velet", "AoA": 10},
+  {"Word": "yaban", "AoA": 13},
+  {"Word": "yanlış", "AoA": 6},
+  {"Word": "yapay", "AoA": 13},
+  {"Word": "yaralı", "AoA": 8},
+  {"Word": "yaşlı", "AoA": 6},
+  {"Word": "yolculuklar", "AoA": 8},
+  {"Word": "yön", "AoA": 10},
+  {"Word": "zengin", "AoA": 8},
+  {"Word": "zor", "AoA": 6},
+  {"Word": "doğum", "AoA": 10}
+]
+```
+
+USER: cik
+çığlık
+çiçek
+kelime
+kırık
+patlak
+patlama
+pır
+tıklım
+yavaş
+zıpkın
+aç
+annemin
+arada
+bağırma
+balon
+bangır
+biri
+biricik
+bir
+boncuk
+boyunca
+buçuk
+cam
+cıvıl
+cici
+cüce
+çağlar
+çağlayan
+çarpışmaya
+çatışma
+çınlıyor
+çın
+çırpıda
+çırpınan
+çirkin
+dua
+dede
+dışı
+geçen
+eyvah
+geçmiş
+geriye
+gezmek
+gıcır
+göl
+güçlü
+gümbürtü
+güzelsin
+hal
+hart
+hav
+ilginç
+ince
+kabarcık
+kapalı
+karşıya
+kılıç
+kıvrılıp
+komik
+korku
+kurt
+renk
+makas
+muhteşem
+nefes
+ön
+parça
+parıltısı
+parlak
+patladı
+patlatmak
+pembe
+pırıl
+pırıltı
+pis
+pofuduk
+sahte
+ses
+sessizlik
+sıcak
+sıfır
+sık
+şişman
+tehlikeli
+temiz
+tıkılıp
+tıkır
+tıkmak
+tırnak
+tomurcuk
+topu
+toz
+allah
+tükürük
+uçak
+tuzak
+uçurumdan
+uçuşu
+vahim
+vahşet
+vahşice
+vız
+yanak
+yukarı
+yumuşak
+yüce
+zıkkım
+zıpla
+zil
+zirve
+müthiş
+adaptasyon
+usul
+ajan
+amaç
+anahtar
+uzam
+ayı
+ayna
+bacak
+baharat
+bariyer
+basımcılık
+blok
+boşaltım
+burç
+burun
+çeşme
+çilek
+dadı
+dalgınlık
+darı
+dem
+dikkatsizlik
+dolaşım
+dondurucu
+dram
+eğitmenlik
+enkaz
+evrak
+fener
+fiş
+gaddarlık
+gen
+gevşeklik
+görkem
+gözlük
+hain
+hendek
+
+ASSISTANT: ```json
+[
+  {"Word": "cik", "AoA": 4},
+  {"Word": "çığlık", "AoA": 6},
+  {"Word": "çiçek", "AoA": 4},
+  {"Word": "kelime", "AoA": 7},
+  {"Word": "kırık", "AoA": 6},
+  {"Word": "patlak", "AoA": 8},
+  {"Word": "patlama", "AoA": 8},
+  {"Word": "pır", "AoA": 7},
+  {"Word": "tıklım", "AoA": 11},
+  {"Word": "yavaş", "AoA": 4},
+  {"Word": "zıpkın", "AoA": 13},
+  {"Word": "aç", "AoA": 3},
+  {"Word": "annemin", "AoA": 2},
+  {"Word": "arada", "AoA": 6},
+  {"Word": "bağırma", "AoA": 5},
+  {"Word": "balon", "AoA": 4},
+  {"Word": "bangır", "AoA": 9},
+  {"Word": "biri", "AoA": 4},
+  {"Word": "biricik", "AoA": 6},
+  {"Word": "bir", "AoA": 2},
+  {"Word": "boncuk", "AoA": 6},
+  {"Word": "boyunca", "AoA": 8},
+  {"Word": "buçuk", "AoA": 7},
+  {"Word": "cam", "AoA": 4},
+  {"Word": "cıvıl", "AoA": 8},
+  {"Word": "cici", "AoA": 3},
+  {"Word": "cüce", "AoA": 7},
+  {"Word": "çağlar", "AoA": 12},
+  {"Word": "çağlayan", "AoA": 11},
+  {"Word": "çarpışmaya", "AoA": 9},
+  {"Word": "çatışma", "AoA": 12},
+  {"Word": "çınlıyor", "AoA": 9},
+  {"Word": "çın", "AoA": 8},
+  {"Word": "çırpıda", "AoA": 13},
+  {"Word": "çırpınan", "AoA": 11},
+  {"Word": "çirkin", "AoA": 5},
+  {"Word": "dua", "AoA": 7},
+  {"Word": "dede", "AoA": 2},
+  {"Word": "dışı", "AoA": 5},
+  {"Word": "geçen", "AoA": 6},
+  {"Word": "eyvah", "AoA": 5},
+  {"Word": "geçmiş", "AoA": 8},
+  {"Word": "geriye", "AoA": 5},
+  {"Word": "gezmek", "AoA": 5},
+  {"Word": "gıcır", "AoA": 8},
+  {"Word": "göl", "AoA": 6},
+  {"Word": "güçlü", "AoA": 6},
+  {"Word": "gümbürtü", "AoA": 9},
+  {"Word": "güzelsin", "AoA": 4},
+  {"Word": "hal", "AoA": 10},
+  {"Word": "hart", "AoA": 9},
+  {"Word": "hav", "AoA": 3},
+  {"Word": "ilginç", "AoA": 8},
+  {"Word": "ince", "AoA": 5},
+  {"Word": "kabarcık", "AoA": 9},
+  {"Word": "kapalı", "AoA": 5},
+  {"Word": "karşıya", "AoA": 6},
+  {"Word": "kılıç", "AoA": 8},
+  {"Word": "kıvrılıp", "AoA": 11},
+  {"Word": "komik", "AoA": 6},
+  {"Word": "korku", "AoA": 7},
+  {"Word": "kurt", "AoA": 6},
+  {"Word": "renk", "AoA": 5},
+  {"Word": "makas", "AoA": 6},
+  {"Word": "muhteşem", "AoA": 8},
+  {"Word": "nefes", "AoA": 7},
+  {"Word": "ön", "AoA": 4},
+  {"Word": "parça", "AoA": 7},
+  {"Word": "parıltısı", "AoA": 10},
+  {"Word": "parlak", "AoA": 7},
+  {"Word": "patladı", "AoA": 7},
+  {"Word": "patlatmak", "AoA": 8},
+  {"Word": "pembe", "AoA": 5},
+  {"Word": "pırıl", "AoA": 9},
+  {"Word": "pırıltı", "AoA": 9},
+  {"Word": "pis", "AoA": 4},
+  {"Word": "pofuduk", "AoA": 7},
+  {"Word": "sahte", "AoA": 11},
+  {"Word": "ses", "AoA": 4},
+  {"Word": "sessizlik", "AoA": 8},
+  {"Word": "sıcak", "AoA": 4},
+  {"Word": "sıfır", "AoA": 6},
+  {"Word": "sık", "AoA": 9},
+  {"Word": "şişman", "AoA": 6},
+  {"Word": "tehlikeli", "AoA": 8},
+  {"Word": "temiz", "AoA": 5},
+  {"Word": "tıkılıp", "AoA": 10},
+  {"Word": "tıkır", "AoA": 9},
+  {"Word": "tıkmak", "AoA": 8},
+  {"Word": "tırnak", "AoA": 6},
+  {"Word": "tomurcuk", "AoA": 12},
+  {"Word": "topu", "AoA": 3},
+  {"Word": "toz", "AoA": 6},
+  {"Word": "allah", "AoA": 4},
+  {"Word": "tükürük", "AoA": 8},
+  {"Word": "uçak", "AoA": 4},
+  {"Word": "tuzak", "AoA": 10},
+  {"Word": "uçurumdan", "AoA": 11},
+  {"Word": "uçuşu", "AoA": 9},
+  {"Word": "vahim", "AoA": 15},
+  {"Word": "vahşet", "AoA": 14},
+  {"Word": "vahşice", "AoA": 15},
+  {"Word": "vız", "AoA": 6},
+  {"Word": "yanak", "AoA": 5},
+  {"Word": "yukarı", "AoA": 4},
+  {"Word": "yumuşak", "AoA": 6},
+  {"Word": "yüce", "AoA": 13},
+  {"Word": "zıkkım", "AoA": 12},
+  {"Word": "zıpla", "AoA": 4},
+  {"Word": "zil", "AoA": 5},
+  {"Word": "zirve", "AoA": 11},
+  {"Word": "müthiş", "AoA": 8},
+  {"Word": "adaptasyon", "AoA": 16},
+  {"Word": "usul", "AoA": 14},
+  {"Word": "ajan", "AoA": 11},
+  {"Word": "amaç", "AoA": 11},
+  {"Word": "anahtar", "AoA": 7},
+  {"Word": "uzam", "AoA": 17},
+  {"Word": "ayı", "AoA": 5},
+  {"Word": "ayna", "AoA": 5},
+  {"Word": "bacak", "AoA": 4},
+  {"Word": "baharat", "AoA": 10},
+  {"Word": "bariyer", "AoA": 13},
+  {"Word": "basımcılık", "AoA": 17},
+  {"Word": "blok", "AoA": 13},
+  {"Word": "boşaltım", "AoA": 15},
+  {"Word": "burç", "AoA": 13},
+  {"Word": "burun", "AoA": 4},
+  {"Word": "çeşme", "AoA": 6},
+  {"Word": "çilek", "AoA": 5},
+  {"Word": "dadı", "AoA": 8},
+  {"Word": "dalgınlık", "AoA": 11},
+  {"Word": "darı", "AoA": 14},
+  {"Word": "dem", "AoA": 15},
+  {"Word": "dikkatsizlik", "AoA": 11},
+  {"Word": "dolaşım", "AoA": 14},
+  {"Word": "dondurucu", "AoA": 9},
+  {"Word": "dram", "AoA": 13},
+  {"Word": "eğitmenlik", "AoA": 15},
+  {"Word": "enkaz", "AoA": 13},
+  {"Word": "evrak", "AoA": 14},
+  {"Word": "fener", "AoA": 8},
+  {"Word": "fiş", "AoA": 11},
+  {"Word": "gaddarlık", "AoA": 14},
+  {"Word": "gen", "AoA": 15},
+  {"Word": "gevşeklik", "AoA": 13},
+  {"Word": "görkem", "AoA": 12},
+  {"Word": "gözlük", "AoA": 6},
+  {"Word": "hain", "AoA": 12},
+  {"Word": "hendek", "AoA": 14}
+]
+```
+
+USER: homojenlik
+ısı
+ıstakoz
+ülkü
+iris
+kabile
+kapitalizm
+vaşak
+karşılık
+kazak
+kıskaç
+kıyak
+kilit
+koşum
+köşk
+kuğu
+madenci
+mandıra
+mantar
+masumiyet
+merdiven
+meşrubat
+motor
+muhtaç
+nota
+olanak
+vazo
+otobüs
+önerge
+parmak
+pencere
+post
+sarkaçlı
+vücut
+sefa
+sel
+sıhhat
+sıpa
+sirk
+sözcük
+sucu
+şaheser
+şaka
+şapka
+şike
+şive
+tabu
+takoz
+tane
+tanı
+tatlı
+zebra
+tavuk
+tere
+tıkaç
+topaç
+tur
+yalı
+tuzluk
+tüfek
+yelek
+uçuk
+uyuz
+deli
+depo
+bulgur
+heykel
+sağlıklı
+abaküs
+yakın
+açlık
+adres
+ağız
+altı
+mantıksız
+armağan
+aşık
+başa
+belki
+beslenme
+bisküvi
+cumhuriyet
+büyükelçi
+insanım
+dağ
+davul
+denizci
+devlet
+dinlen
+dizi
+eğil
+gazete
+giysi
+görevin
+hamilelik
+hassas
+hayran
+siper
+??laç
+iletişim
+isim
+izin
+keşif
+dedikodu
+hasır
+alçak
+konuşan
+sahtekar
+küresel
+kütüphane
+maden
+hatalı
+mayın
+mikrofon
+mutsuz
+mum
+olmak
+kıl
+ölümcül
+reklam
+tipik
+rutin
+palyaço
+sığır
+silah
+sohbet
+sözlü
+şair
+takas
+sulamak
+tilki
+tiyatro
+tütün
+çapraz
+gençlik
+yakıt
+yaklaş
+yolcu
+çöl
+yüzyıl
+zararsız
+zevk
+güvence
+imparator
+ruhsal
+sosyal
+filo
+un
+şehir
+çiftlik
+
+ASSISTANT: ```json
+[
+  {"Word": "homojenlik", "AoA": 16},
+  {"Word": "ısı", "AoA": 9},
+  {"Word": "ıstakoz", "AoA": 12},
+  {"Word": "ülkü", "AoA": 15},
+  {"Word": "iris", "AoA": 16},
+  {"Word": "kabile", "AoA": 13},
+  {"Word": "kapitalizm", "AoA": 17},
+  {"Word": "vaşak", "AoA": 15},
+  {"Word": "karşılık", "AoA": 10},
+  {"Word": "kazak", "AoA": 4},
+  {"Word": "kıskaç", "AoA": 11},
+  {"Word": "kıyak", "AoA": 12},
+  {"Word": "kilit", "AoA": 7},
+  {"Word": "koşum", "AoA": 14},
+  {"Word": "köşk", "AoA": 11},
+  {"Word": "kuğu", "AoA": 9},
+  {"Word": "madenci", "AoA": 11},
+  {"Word": "mandıra", "AoA": 13},
+  {"Word": "mantar", "AoA": 8},
+  {"Word": "masumiyet", "AoA": 13},
+  {"Word": "merdiven", "AoA": 5},
+  {"Word": "meşrubat", "AoA": 12},
+  {"Word": "motor", "AoA": 7},
+  {"Word": "muhtaç", "AoA": 12},
+  {"Word": "nota", "AoA": 11},
+  {"Word": "olanak", "AoA": 12},
+  {"Word": "vazo", "AoA": 8},
+  {"Word": "otobüs", "AoA": 4},
+  {"Word": "önerge", "AoA": 16},
+  {"Word": "parmak", "AoA": 3},
+  {"Word": "pencere", "AoA": 4},
+  {"Word": "post", "AoA": 13},
+  {"Word": "sarkaçlı", "AoA": 14},
+  {"Word": "vücut", "AoA": 10},
+  {"Word": "sefa", "AoA": 15},
+  {"Word": "sel", "AoA": 10},
+  {"Word": "sıhhat", "AoA": 14},
+  {"Word": "sıpa", "AoA": 11},
+  {"Word": "sirk", "AoA": 7},
+  {"Word": "sözcük", "AoA": 9},
+  {"Word": "sucu", "AoA": 8},
+  {"Word": "şaheser", "AoA": 14},
+  {"Word": "şaka", "AoA": 6},
+  {"Word": "şapka", "AoA": 4},
+  {"Word": "şike", "AoA": 15},
+  {"Word": "şive", "AoA": 15},
+  {"Word": "tabu", "AoA": 16},
+  {"Word": "takoz", "AoA": 13},
+  {"Word": "tane", "AoA": 7},
+  {"Word": "tanı", "AoA": 12},
+  {"Word": "tatlı", "AoA": 4},
+  {"Word": "zebra", "AoA": 6},
+  {"Word": "tavuk", "AoA": 4},
+  {"Word": "tere", "AoA": 12},
+  {"Word": "tıkaç", "AoA": 11},
+  {"Word": "topaç", "AoA": 10},
+  {"Word": "tur", "AoA": 8},
+  {"Word": "yalı", "AoA": 13},
+  {"Word": "tuzluk", "AoA": 7},
+  {"Word": "tüfek", "AoA": 10},
+  {"Word": "yelek", "AoA": 7},
+  {"Word": "uçuk", "AoA": 11},
+  {"Word": "uyuz", "AoA": 11},
+  {"Word": "deli", "AoA": 6},
+  {"Word": "depo", "AoA": 11},
+  {"Word": "bulgur", "AoA": 7},
+  {"Word": "heykel", "AoA": 10},
+  {"Word": "sağlıklı", "AoA": 7},
+  {"Word": "abaküs", "AoA": 15},
+  {"Word": "yakın", "AoA": 5},
+  {"Word": "açlık", "AoA": 7},
+  {"Word": "adres", "AoA": 8},
+  {"Word": "ağız", "AoA": 4},
+  {"Word": "altı", "AoA": 3},
+  {"Word": "mantıksız", "AoA": 12},
+  {"Word": "armağan", "AoA": 8},
+  {"Word": "aşık", "AoA": 13},
+  {"Word": "başa", "AoA": 6},
+  {"Word": "belki", "AoA": 6},
+  {"Word": "beslenme", "AoA": 8},
+  {"Word": "bisküvi", "AoA": 5},
+  {"Word": "cumhuriyet", "AoA": 11},
+  {"Word": "büyükelçi", "AoA": 14},
+  {"Word": "insanım", "AoA": 6},
+  {"Word": "dağ", "AoA": 5},
+  {"Word": "davul", "AoA": 7},
+  {"Word": "denizci", "AoA": 8},
+  {"Word": "devlet", "AoA": 11},
+  {"Word": "dinlen", "AoA": 6},
+  {"Word": "dizi", "AoA": 7},
+  {"Word": "eğil", "AoA": 5},
+  {"Word": "gazete", "AoA": 7},
+  {"Word": "giysi", "AoA": 7},
+  {"Word": "görevin", "AoA": 11},
+  {"Word": "hamilelik", "AoA": 13},
+  {"Word": "hassas", "AoA": 12},
+  {"Word": "hayran", "AoA": 11},
+  {"Word": "siper", "AoA": 14},
+  {"Word": "??laç", "AoA": 6},
+  {"Word": "iletişim", "AoA": 13},
+  {"Word": "isim", "AoA": 6},
+  {"Word": "izin", "AoA": 8},
+  {"Word": "keşif", "AoA": 12},
+  {"Word": "dedikodu", "AoA": 10},
+  {"Word": "hasır", "AoA": 14},
+  {"Word": "alçak", "AoA": 9},
+  {"Word": "konuşan", "AoA": 6},
+  {"Word": "sahtekar", "AoA": 13},
+  {"Word": "küresel", "AoA": 15},
+  {"Word": "kütüphane", "AoA": 8},
+  {"Word": "maden", "AoA": 12},
+  {"Word": "hatalı", "AoA": 11},
+  {"Word": "mayın", "AoA": 13},
+  {"Word": "mikrofon", "AoA": 9},
+  {"Word": "mutsuz", "AoA": 7},
+  {"Word": "mum", "AoA": 6},
+  {"Word": "olmak", "AoA": 4},
+  {"Word": "kıl", "AoA": 8},
+  {"Word": "ölümcül", "AoA": 13},
+  {"Word": "reklam", "AoA": 10},
+  {"Word": "tipik", "AoA": 14},
+  {"Word": "rutin", "AoA": 15},
+  {"Word": "palyaço", "AoA": 7},
+  {"Word": "sığır", "AoA": 11},
+  {"Word": "silah", "AoA": 10},
+  {"Word": "sohbet", "AoA": 10},
+  {"Word": "sözlü", "AoA": 12},
+  {"Word": "şair", "AoA": 12},
+  {"Word": "takas", "AoA": 14},
+  {"Word": "sulamak", "AoA": 8},
+  {"Word": "tilki", "AoA": 7},
+  {"Word": "tiyatro", "AoA": 11},
+  {"Word": "tütün", "AoA": 14},
+  {"Word": "çapraz", "AoA": 12},
+  {"Word": "gençlik", "AoA": 11},
+  {"Word": "yakıt", "AoA": 14},
+  {"Word": "yaklaş", "AoA": 6},
+  {"Word": "yolcu", "AoA": 8},
+  {"Word": "çöl", "AoA": 9},
+  {"Word": "yüzyıl", "AoA": 13},
+  {"Word": "zararsız", "AoA": 12},
+  {"Word": "zevk", "AoA": 13},
+  {"Word": "güvence", "AoA": 15},
+  {"Word": "imparator", "AoA": 13},
+  {"Word": "ruhsal", "AoA": 15},
+  {"Word": "sosyal", "AoA": 13},
+  {"Word": "filo", "AoA": 15},
+  {"Word": "un", "AoA": 7},
+  {"Word": "şehir", "AoA": 6},
+  {"Word": "çiftlik", "AoA": 9}
+]
+```
+
+Conversation settings
+title: Turkish Word Acquisition Ages
+model-name: Gemma 4 31B Instruct
+model: gemma-4-31b-it
+temperature: 0
+top_p: 1

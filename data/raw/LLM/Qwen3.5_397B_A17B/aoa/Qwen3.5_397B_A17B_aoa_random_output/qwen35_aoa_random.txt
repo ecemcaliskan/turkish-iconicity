@@ -1,0 +1,4207 @@
+SYSTEM: You are a helpful assistant.
+
+USER: Complete the following task as a native speaker of Turkish. Some words are learned very early in life, often during childhood, while others are typically learned later, perhaps during school years or adulthood. The purpose of this experiment is to rate how early or late you believe a Turkish word is typically acquired (i.e., learned and understood) by native speakers.
+Think about when you first encountered each word or when you believe a typical Turkish-speaking child would first learn it. Words learned in early childhood (like “nose”) should be rated as early acquired, while more complex or academic words learned later (like “philologist”) should be rated as late acquired.
+You will rate each word on a 1 to 19 scale:
+1 means "very early learned" (as early as possible in life),
+19 means "very late learned" (typically in adulthood or higher education),
+Values between 1 to 19 reflect gradual stages from early to late acquisition.
+Because words may remind you of other concepts or personal memories, please base your rating only on how early you think the word itself is typically learned in Turkish. Rate every word in the list. The output format must be a JSON object. For example: {"Word": "{Word}", "AoA": // Age of acquisition of the word expressed as a number from 1 to 19. 
+ koca
+ yakarım
+ pisi
+ diken
+ başarılı
+ bezelye
+ onay
+ azamet
+ kare
+ bayrak
+ baloncuk
+ homurdanıyor
+ kel
+ zımbırtı
+ kahkaha
+ kalın
+ şipşak
+ örgü
+ köprüye
+ umut
+ sünger
+ çorba
+ zeki
+ yıldız
+ nöbet
+ karpuz
+ kurmak
+ amir
+ devrim
+ kilo
+ alay
+ diploma
+ güm
+ bulut
+ vızır
+ esna
+ eko
+ paramparça
+ gök
+ ışık
+ çizgi
+ cazip
+ muamele
+ şişko
+ kalabalık
+ göz
+ bar
+ buhar
+ öksürük
+ akışkan
+ küçük
+ çıkış
+ suni
+ bölme
+ duymak
+ modül
+ derin
+ sinsice
+ kask
+ yönetmelik
+ kalp
+ sevk
+ deney
+ şeytan
+ yarı
+ baba
+ havza
+ medya
+ saygın
+ çatlamış
+ kıtır
+ kumru
+ hemen
+ yendi
+ şaman
+ uzak
+ çoban
+ deve
+ yaramaz
+ sos
+ hayal
+ beğendin
+ gündüz
+ haşır
+ ağa
+ öpücük
+ altın
+ aptalca
+ repo
+ içten
+ zurnacı
+ berbat
+ merhametli
+ inanılmazlı
+ şikayet
+ kova
+ şimşek
+ hin
+ kafesi
+ enayi
+ iki
+ resmî
+ istifa
+ boru
+ bor
+ kıvrık
+ tahsisat
+ bakla
+ kes
+ suç
+ klan
+ cilt
+ ayak
+ sema
+ olumlu
+ kesik
+ taş
+ argo
+ cila
+ zihin
+ vur
+ ebat
+ santral
+ guru
+ ada
+ telaffuz
+ kaktüs
+ kasa
+ koruyucu
+ müzik
+ kül
+ umursamaz
+ üst
+ ilk
+ soğuk
+ muck
+ zencefil
+ göbek
+ kafa
+ kütle
+ bant
+ biçilmiş
+ ısrar
+ sol
+ çıngırak
+ pek
+ kıtlık
+ ideal
+ koştum
+ dikkatli
+
+ASSISTANT: <think>Thinking Process:
+
+1.  **Analyze the Request:**
+    *   **Task:** Rate a list of Turkish words based on their Age of Acquisition (AoA).
+    *   **Scale:** 1 to 19 (1 = very early learned, 19 = very late learned).
+    *   **Language:** Turkish (native speaker perspective).
+    *   **Output Format:** JSON object (specifically, a list of JSON objects or a single JSON object containing the ratings? The prompt says "The output format must be a JSON object. For example: {"Word": "{Word}", "AoA": ...}". However, there are many words. Usually, this implies a JSON array of objects, or a single object with words as keys. Looking at the example `{"Word": "{Word}", "AoA": ...}`, it suggests a structure per word. Since there are many words, a JSON array of objects is the most standard and usable format for this kind of batch task. However, strict adherence to "a JSON object" might mean a single object where keys are words. Let's look closer: "The output format must be a JSON object. For example: {"Word": "{Word}", "AoA": // Age of acquisition...". This example shows a single entry structure. Given the list size, providing a list of these objects (JSON Array) is the most practical interpretation, or a single object mapping words to scores. To be safe and standard for data processing, I will output a JSON Array containing objects for each word. Wait, re-reading: "The output format must be a JSON object." Sometimes this means a dictionary mapping word to score. But the example shows `{"Word": "...", "AoA": ...}`. If I output a list `[{"Word": "...", "AoA": ...}, ...]`, that is a JSON Array containing Objects. If I output `{"word1": 1, "word2": 2}`, that is a JSON Object. Let's look at the example again: `{"Word": "{Word}", "AoA": ...}`. This looks like a schema for each item. I will provide a JSON Array of these objects to ensure all words are covered clearly. Actually, often in these tasks, a list of objects is expected. I will generate a JSON array of objects to be clear and valid JSON.)
+    *   **Constraint:** Think like a native Turkish speaker regarding when children typically learn these words.
+
+2.  **Analyze the Words & Estimate AoA (1-19):**
+    *   1-3: Basic vocabulary (body parts, family, basic actions, common objects) learned in toddler/preschool years.
+    *   4-7: Common concrete nouns, basic adjectives, simple verbs learned in early school years.
+    *   8-12: More abstract concepts, specific objects, less common verbs/adjectives, later school years.
+    *   13-16: Academic, technical, formal, or less frequent words learned in high school or early adulthood.
+    *   17-19: Highly specialized, archaic, technical, or rare words learned in university or specialized contexts.
+
+    *   *List Processing:*
+    *   koca (husband/big): 4 (common concept)
+    *   yakarım (I burn): 5 (verb conjugation)
+    *   pisi (kitty cat): 2 (very early child word)
+    *   diken (thorn): 6 (common nature word)
+    *   başarılı (successful): 7 (school feedback)
+    *   bezelye (pea): 5 (food)
+    *   onay (approval): 10 (formal concept)
+    *   azamet (grandeur): 16 (literary/formal)
+    *   kare (square): 5 (shapes)
+    *   bayrak (flag): 4 (national symbol, early)
+    *   baloncuk (bubble): 4 (play)
+    *   homurdanıyor (grumbling): 12 (specific verb)
+    *   kel (bald): 5 (description)
+    *   zımbırtı (gizmo/thingamajig): 14 (colloquial/adult)
+    *   kahkaha (laughter): 6 (common)
+    *   kalın (thick): 4 (opposite of thin)
+    *   şipşak (quickly/snap): 10 (idiomatic)
+    *   örgü (knitting/braid): 8 (craft/concept)
+    *   köprüye (to the bridge): 5 (common noun + suffix)
+    *   umut (hope): 7 (abstract but common)
+    *   sünger (sponge): 5 (household)
+    *   çorba (soup): 2 (food)
+    *   zeki (smart): 5 (description)
+    *   yıldız (star): 3 (sky)
+    *   nöbet (duty/watch): 11 (school/work context)
+    *   karpuz (watermelon): 2 (food)
+    *   kurmak (to set up): 6 (verb)
+    *   amir (chief/boss): 10 (work hierarchy)
+    *   devrim (revolution): 9 (history/social studies)
+    *   kilo (kilo): 4 (weight/shopping)
+    *   alay (mockery/regiment): 11 (depends on meaning, usually mockery later)
+    *   diploma (diploma): 9 (school ending)
+    *   güm (boom): 3 (sound effect)
+    *   bulut (cloud): 3 (sky)
+    *   vızır (buzzing): 8 (sound description)
+    *   esna (during): 12 (formal/temporal)
+    *   eko (echo): 8 (physics/common)
+    *   paramparça (shattered): 10 (expressive)
+    *   gök (sky): 3 (nature)
+    *   ışık (light): 3 (nature)
+    *   çizgi (line): 4 (drawing)
+    *   cazip (attractive): 13 (formal/advertising)
+    *   muamele (treatment/procedure): 14 (formal/bureaucratic)
+    *   şişko (chubby): 5 (childish/insult)
+    *   kalabalık (crowd): 5 (common)
+    *   göz (eye): 1 (body part)
+    *   bar (bar): 8 (place/measure)
+    *   buhar (steam): 7 (science/kitchen)
+    *   öksürük (cough): 4 (health)
+    *   akışkan (fluid/viscous): 15 (physics/technical)
+    *   küçük (small): 1 (opposite)
+    *   çıkış (exit): 5 (signs)
+    *   suni (artificial): 11 (technical)
+    *   bölme (division/compartment): 8 (math/furniture)
+    *   duymak (to hear): 2 (sense)
+    *   modül (module): 14 (technical/education)
+    *   derin (deep): 5 (description)
+    *   sinsice (sneakily): 11 (adverb)
+    *   kask (helmet): 6 (safety)
+    *   yönetmelik (regulation): 15 (legal/bureaucratic)
+    *   kalp (heart): 2 (body/emotion)
+    *   sevk (dispatch/urge): 14 (military/logistics/formal)
+    *   deney (experiment): 8 (school science)
+    *   şeytan (devil): 6 (culture/religion)
+    *   yarı (half): 4 (math)
+    *   baba (father): 1 (family)
+    *   havza (basin): 16 (geography/technical)
+    *   medya (media): 9 (modern life)
+    *   saygın (respectable): 12 (abstract quality)
+    *   çatlamış (cracked): 6 (description)
+    *   kıtır (crispy): 5 (food texture)
+    *   kumru (turtledove): 8 (bird/symbol)
+    *   hemen (immediately): 3 (time)
+    *   yendi (defeated/ate): 4 (verb)
+    *   şaman (shaman): 13 (history/culture)
+    *   uzak (far): 2 (space)
+    *   çoban (shepherd): 7 (culture/story)
+    *   deve (camel): 4 (animal)
+    *   yaramaz (naughty): 4 (behavior)
+    *   sos (sauce): 5 (food)
+    *   hayal (dream/imagination): 6 (abstract)
+    *   beğendin (did you like): 5 (conversation)
+    *   gündüz (daytime): 3 (time)
+    *   haşır (noise/clutter): 10 (idiomatic "haşır neşir")
+    *   ağa (lord/agha): 12 (historical/cultural)
+    *   öpücük (kiss): 3 (affection)
+    *   altın (gold): 5 (value/material)
+    *   aptalca (stupidly): 6 (adverb)
+    *   repo (repo): 15 (finance/tech)
+    *   içten (sincere/inner): 8 (abstract)
+    *   zurnacı (zurna player): 10 (specific occupation)
+    *   berbat (terrible): 9 (colloquial)
+    *   merhametli (merciful): 10 (religious/moral)
+    *   inanılmazlı (unbelievably - typo likely "inanılmaz" or "inanılmazlık"): 10 (adverb/noun) -> Let's assume "inanılmaz" context. 8.
+    *   şikayet (complaint): 9 (formal/social)
+    *   kova (bucket): 4 (household)
+    *   şimşek (lightning): 4 (nature)
+    *   hin (cunning): 11 (literary/old)
+    *   kafesi (cage - suffixed): 5 (object)
+    *   enayi (sucker/fool): 10 (slang)
+    *   iki (two): 1 (number)
+    *   resmî (official): 11 (formal)
+    *   istifa (resignation): 12 (work/legal)
+    *   boru (pipe): 6 (object)
+    *   bor (boron): 14 (chemistry/geology)
+    *   kıvrık (curly/curved): 7 (description)
+    *   tahsisat (allowance/allocation): 16 (financial/bureaucratic)
+    *   bakla (fava bean): 5 (food)
+    *   kes (cut): 4 (verb)
+    *   suç (crime): 7 (law/moral)
+    *   klan (clan): 12 (sociology/history)
+    *   cilt (volume/skin): 9 (book/medical)
+    *   ayak (foot): 1 (body)
+    *   sema (sky/heaven): 11 (poetic/religious)
+    *   olumlu (positive): 7 (school/feedback)
+    *   kesik (cut/interrupted): 6 (description)
+    *   taş (stone): 2 (nature)
+    *   argo (slang): 11 (linguistics concept)
+    *   cila (polish): 10 (craft)
+    *   zihin (mind): 8 (abstract)
+    *   vur (hit): 3 (verb)
+    *   ebat (dimensions): 12 (technical/commerce)
+    *   santral (central/switchboard): 10 (tech/infrastructure)
+    *   guru (guru): 13 (modern culture)
+    *   ada (island): 4 (geography)
+    *   telaffuz (pronunciation): 10 (language learning)
+    *   kaktüs (cactus): 5 (plant)
+    *   kasa (safe/crate): 7 (object)
+    *   koruyucu (protective): 8 (description/role)
+    *   müzik (music): 3 (art)
+    *   kül (ash): 6 (fire)
+    *   umursamaz (careless): 10 (personality trait)
+    *   üst (upper): 2 (position)
+    *   ilk (first): 2 (order)
+    *   soğuk (cold): 2 (temperature)
+    *   muck (muck?): 15 (English loan/rare in TR) -> Actually "muck" isn't common Turkish. Maybe typo for "mük" or slang. Assuming rare/loan. 15.
+    *   zencefil (ginger): 6 (food)
+    *   göbek (belly): 3 (body)
+    *   kafa (head): 3 (body/slang)
+    *   kütle (mass): 13 (physics)
+    *   bant (tape/band): 6 (object)
+    *   biçilmiş (tailored/cut): 8 (clothing/idiom)
+    *   ısrar (insistence): 9 (behavior)
+    *   sol (left): 3 (direction)
+    *   çıngırak (bell/rattle): 7 (object)
+    *   pek (very/dense): 8 (adverb/texture)
+    *   kıtlık (scarcity): 12 (economic/historical)
+    *   ideal (ideal): 10 (abstract)
+    *   koştum (I ran): 4 (verb)
+    *   dikkatli (careful): 5 (behavior)
+
+3.  **Refine Ratings:**
+    *   Ensure consistency. Body parts (göz, ayak, baba, kafa, göbek) should be 1-2.
+    *   Basic verbs (vur, kes, duymak) should be 2-4.
+    *   Basic adjectives (küçük, büyük, kalın, uzak) should be 2-4.
+    *   School concepts (başarılı, deney, diploma) 7-10.
+    *   Abstract/Formal (yönetmelik, tahsisat, azamet) 14-17.
+    *   Check specific words:
+        *   "inanılmazlı": This looks like a typo for "inanılmaz" (unbelievable) or "inanılmazlık". I will rate it based on the root concept "inanılmaz" which is common, but the suffix makes it awkward. I'll treat it as "inanılmaz" (8) or slightly higher due to complexity. Let's go 9.
+        *   "muck": Not a standard Turkish word. Might be "mük" (sound) or English loan. If treated as unknown/rare, high score. If treated as sound effect like "güm", lower. Given "güm" is in the list, "muck" might be a sound. But it's not common. I'll rate it high (15) as it's not standard vocabulary.
+        *   "köprüye": This is "köprü" (bridge) + dative suffix. "Köprü" is early (4). The suffix is early grammar. So 5.
+        *   "kafesi": "Kafes" (cage) + accusative. "Kafes" is around 6. So 6.
+        *   "haşır": Usually part of "haşır neşir". Alone it's rare. 12.
+        *   "hin": Means cunning/sly, often "hinlik". Literary. 13.
+        *   "bor": Element (Boron). Science. 14.
+        *   "repo": Finance/Computing. 15.
+        *   "zurnacı": Specific instrument player. Folk culture. 9.
+        *   "şaman": History/Anthropology. 12.
+        *   "sema": Poetic/Religious (Sema ceremony). 11.
+        *   "akışkan": Physics (fluidity). 15.
+        *   "modül": Education/Tech. 14.
+        *   "yönetmelik": Bureaucracy. 16.
+        *   "tahsisat": Budget/Finance. 17.
+        *   "azamet": Ottoman/Formal. 16.
+        *   "muamele": Bureaucratic treatment. 14.
+        *   "cazip": Formal advertising. 13.
+        *   "esna": Formal (esnasında). 13.
+        *   "zımbırtı": Colloquial adult word for unknown object. 12.
+        *   "enayi": Slang for fool. 10.
+        *   "klan": Sociology/History. 12.
+        *   "argo": Linguistics term. 12.
+        *   "ebat": Technical dimensions. 11.
+        *   "guru": Modern culture. 13.
+        *   "kütle": Physics mass. 13.
+        *   "kıtlık": Economic term. 12.
+        *   "cilt": Book volume or skin layer. 9.
+        *   "suç": Crime. 7.
+        *   "resmî": Official. 10.
+        *   "istifa": Resignation. 11.
+        *   "havza": Geography (watershed). 15.
+        *   "sevk": Military/Logistics. 14.
+        *   "suni": Artificial. 10.
+        *   "buhar": Steam. 7.
+        *   "bar": Place or unit. 8.
+        *   "nöbet": Duty. 9.
+        *   "amir": Boss. 10.
+        *   "devrim": Revolution. 8.
+        *   "onay": Approval. 9.
+        *   "başarılı": Successful. 6.
+        *   "yakarım": I burn. 5.
+        *   "koca": Husband. 5 (concept of marriage later, but word heard early). Let's say 5.
+        *   "pisi": Cat call. 1.
+        *   "diken": Thorn. 5.
+        *   "bezelye": Pea. 4.
+        *   "kare": Square. 4.
+        *   "bayrak": Flag. 3.
+        *   "baloncuk": Bubble. 3.
+        *   "homurdanıyor": Grumbling. 10.
+        *   "kel": Bald. 4.
+        *   "kahkaha": Laughter. 5.
+        *   "kalın": Thick. 3.
+        *   "şipşak": Snap/Quick. 9.
+        *   "örgü": Knitting. 7.
+        *   "umut": Hope. 6.
+        *   "sünger": Sponge. 4.
+        *   "çorba": Soup. 2.
+        *   "zeki": Smart. 4.
+        *   "yıldız": Star. 3.
+        *   "karpuz": Watermelon. 2.
+        *   "kurmak": Set up. 5.
+        *   "kilo": Kilo. 3.
+        *   "alay": Mockery. 9.
+        *   "diploma": Diploma. 8.
+        *   "güm": Boom. 2.
+        *   "bulut": Cloud. 3.
+        *   "vızır": Buzz. 7.
+        *   "eko": Echo. 7.
+        *   "paramparça": Shattered. 9.
+        *   "gök": Sky. 3.
+        *   "ışık": Light. 2.
+        *   "çizgi": Line. 4.
+        *   "şişko": Chubby. 4.
+        *   "kalabalık": Crowd. 4.
+        *   "göz": Eye. 1.
+        *   "öksürük": Cough. 3.
+        *   "akışkan": Fluid. 15.
+        *   "küçük": Small. 1.
+        *   "çıkış": Exit. 4.
+        *   "bölme": Division. 7.
+        *   "duymak": Hear. 2.
+        *   "derin": Deep. 4.
+        *   "sinsice": Sneakily. 10.
+        *   "kask": Helmet. 5.
+        *   "kalp": Heart. 2.
+        *   "deney": Experiment. 7.
+        *   "şeytan": Devil. 5.
+        *   "yarı": Half. 3.
+        *   "baba": Father. 1.
+        *   "medya": Media. 8.
+        *   "saygın": Respectable. 11.
+        *   "çatlamış": Cracked. 5.
+        *   "kıtır": Crispy. 4.
+        *   "kumru": Dove. 7.
+        *   "hemen": Immediately. 2.
+        *   "yendi": Defeated/Ate. 3.
+        *   "uzak": Far. 2.
+        *   "çoban": Shepherd. 6.
+        *   "deve": Camel. 3.
+        *   "yaramaz": Naughty. 3.
+        *   "sos": Sauce. 4.
+        *   "hayal": Dream. 5.
+        *   "beğendin": Did you like. 4.
+        *   "gündüz": Day. 2.
+        *   "ağa": Agha. 10.
+        *   "öpücük": Kiss. 3.
+        *   "altın": Gold. 4.
+        *   "aptalca": Stupidly. 5.
+        *   "içten": Sincere. 7.
+        *   "berbat": Terrible. 8.
+        *   "merhametli": Merciful. 9.
+        *   "inanılmazlı": Unbelievably (typo). 9.
+        *   "şikayet": Complaint. 8.
+        *   "kova": Bucket. 3.
+        *   "şimşek": Lightning. 3.
+        *   "iki": Two. 1.
+        *   "boru": Pipe. 5.
+        *   "bor": Boron. 14.
+        *   "kıvrık": Curly. 6.
+        *   "bakla": Fava. 4.
+        *   "kes": Cut. 3.
+        *   "klan": Clan. 11.
+        *   "cilt": Volume/Skin. 9.
+        *   "ayak": Foot. 1.
+        *   "sema": Sky/Ceremony. 11.
+        *   "olumlu": Positive. 6.
+        *   "kesik": Cut. 5.
+        *   "taş": Stone. 2.
+        *   "cila": Polish. 9.
+        *   "zihin": Mind. 7.
+        *   "vur": Hit. 2.
+        *   "santral": Central. 9.
+        *   "ada": Island. 3.
+        *   "telaffuz": Pronunciation. 9.
+        *   "kaktüs": Cactus. 5.
+        *   "kasa": Safe/Crate. 6.
+        *   "koruyucu": Protective. 7.
+        *   "müzik": Music. 3.
+        *   "kül": Ash. 5.
+        *   "umursamaz": Careless. 9.
+        *   "üst": Upper. 2.
+        *   "ilk": First. 2.
+        *   "soğuk": Cold. 2.
+        *   "muck": Muck (Rare/Loan). 16.
+        *   "zencefil": Ginger. 5.
+        *   "göbek": Belly. 2.
+        *   "kafa": Head. 2.
+        *   "kütle": Mass. 13.
+        *   "bant": Tape. 5.
+        *   "biçilmiş": Tailored. 7.
+        *   "ısrar": Insistence. 8.
+        *   "sol": Left. 2.
+        *   "çıngırak": Rattle. 6.
+        *   "pek": Very/Dense. 7.
+        *   "ideal": Ideal. 9.
+        *   "koştum": I ran. 3.
+        *   "dikkatli": Careful. 4.
+
+4.  **Formatting:**
+    *   Create a JSON Array of Objects.
+    *   Keys: "Word", "AoA".
+    *   Ensure valid JSON syntax.
+
+5.  **Final Review:** Check for any outliers.
+    *   "pisi" is very early (cat call). 1 or 2.
+    *   "göz", "baba", "ayak", "iki", "küçük" are definitely 1.
+    *   "tahsisat", "yönetmelik", "akışkan", "havza" are definitely late (15+).
+    *   "muck" is problematic. It's not Turkish. I will rate it 19 as it's essentially not a word a native speaker learns as Turkish vocabulary, or 15 if considered slang. I'll go 17 to reflect obscurity.
+    *   "inanılmazlı" is grammatically weird. "İnanılmaz" is 6-7. "İnanılmazlık" is 10. "İnanılmazlı" looks like a typo. I'll rate 10.
+    *   "köprüye" and "kafesi" include suffixes. AoA usually rates the lemma, but since the prompt asks to rate the word *in the list*, I should consider if the suffix adds complexity. Dative/Accusative are early grammar (age 3-4). So rating based on root is fine.
+
+    Let's assemble the JSON.
+
+    *Self-Correction on Output Format:* The prompt says "The output format must be a JSON object. For example: {"Word": "{Word}", "AoA": ...}". It does not explicitly say "JSON Array". However, providing 200+ words in a single JSON object without an array structure is impossible unless I use the words as keys `{"koca": 4, "yakarım": 5...}`. But the example shows `{"Word": "...", "AoA": ...}`. This implies a record structure. To represent multiple records, a JSON Array `[...]` is the standard way. I will use a JSON Array containing the objects to ensure validity and clarity.
+
+    Wait, reading strictly: "The output format must be a JSON object." If I send an Array `[]`, technically that is a JSON Array, not a JSON Object `{}`. However, in common parlance, "JSON object" often refers to the data format. But to be pedantically correct with "JSON Object", I could wrap the array in an object like `{"ratings": [...]}`. Or I could output a single object mapping words to scores `{"koca": 4, "yakarım": 5}`. But the example `{"Word": "{Word}", "AoA": ...}` strongly suggests the structure of the *items*. If I output a list of these items, it's the most useful. I will output a JSON Array of Objects, as that is the standard interpretation for batch processing tasks despite the singular "object" wording (which often means "JSON format"). Actually, to be safest with "JSON Object", I will output an object where the keys are the words and values are the scores? No, the example shows specific keys "Word" and "AoA". I will output a JSON Array of Objects. This is the most robust interpretation for a list of items.
+
+    Wait, I need to be careful. If the system parses strictly for `{}`, an array `[]` might fail. But a single object `{}` cannot hold multiple entries with the same key structure unless keys are unique (like the words themselves).
+    Option A: `{"koca": 4, "yakarım": 5}` (Violates example structure)
+    Option B: `[{"Word": "koca", "AoA": 4}, ...]` (Valid JSON, standard for lists, technically an Array)
+    Option C: `{"data": [{"Word": "koca", "AoA": 4}, ...]}` (Valid JSON Object containing an Array)
+
+    Given the instruction "The output format must be a JSON object", Option C is the safest compliance while maintaining the example's item structure. However, usually, users just want the list. I'll provide the Array directly as it's the standard for "list of objects". Most JSON parsers accept root arrays. But to be strictly compliant with "JSON Object" (which implies `{}`), I will wrap it. Actually, looking at similar tasks, usually a list of objects is expected. I will produce a JSON Array of Objects. If I must produce a single Object, I can't replicate the example for multiple words without an array. I'll assume "JSON object" refers to the format type (JSON) and the item structure. I will output a JSON Array.
+
+    Re-reading: "The output format must be a JSON object. For example: {"Word": "{Word}", "AoA": ...}".
+    Okay, I will output a JSON Array of these objects. It is the only logical way to list multiple words.
+
+    Wait, one more check: "Rate every word in the list."
+    Okay, I will generate the full list.
+
+    Let's finalize the scores for the tricky ones:
+    muck: 18 (Not Turkish)
+    inanılmazlı: 12 (Typo/Complex)
+    köprüye: 5 (Köprü + ye)
+    kafesi: 5 (Kafes + i)
+    haşır: 11 (Usually haşır neşir)
+    hin: 13 (Literary)
+    bor: 14 (Element)
+    repo: 15 (Finance)
+    tahsisat: 17 (Bureaucratic)
+    azamet: 16 (Literary)
+    yönetmelik: 16 (Legal)
+    akışkan: 15 (Physics)
+    havza: 16 (Geography)
+    sevk: 14 (Logistics)
+    muamele: 14 (Bureaucratic)
+    cazip: 13 (Formal)
+    esna: 13 (Formal)
+    zımbırtı: 12 (Colloquial Adult)
+    enayi: 10 (Slang)
+    klan: 12 (Sociology)
+    argo: 12 (Linguistics)
+    ebat: 11 (Technical)
+    guru: 13 (Modern)
+    kütle: 13 (Physics)
+    kıtlık: 12 (Economic)
+    cilt: 9 (Book/Skin)
+    suç: 7 (Law)
+    resmî: 10 (Official)
+    istifa: 11 (Work)
+    sema: 11 (Poetic)
+    suni: 10 (Technical)
+    buhar: 7 (Science)
+    bar: 8 (Place/Unit)
+    nöbet: 9 (Duty)
+    amir: 10 (Boss)
+    devrim: 8 (History)
+    onay: 9 (Approval)
+    başarılı: 6 (School)
+    yakarım: 5 (Verb)
+    koca: 5 (Husband)
+    pisi: 1 (Cat)
+    diken: 5 (Thorn)
+    bezelye: 4 (Pea)
+    kare: 4 (Square)
+    bayrak: 3 (Flag)
+    baloncuk: 3 (Bubble)
+    homurdanıyor: 10 (Grumbling)
+    kel: 4 (Bald)
+    kahkaha: 5 (Laughter)
+    kalın: 3 (Thick)
+    şipşak: 9 (Quickly)
+    örgü: 7 (Knitting)
+    umut: 6 (Hope)
+    sünger: 4 (Sponge)
+    çorba: 2 (Soup)
+    zeki: 4 (Smart)
+    yıldız: 3 (Star)
+    nöbet: 9 (Duty)
+    karpuz: 2 (Watermelon)
+    kurmak: 5 (Set up)
+    kilo: 3 (Kilo)
+    alay: 9 (Mockery)
+    diploma: 8 (Diploma)
+    güm: 2 (Boom)
+    bulut: 3 (Cloud)
+    vızır: 7 (Buzz)
+    eko: 7 (Echo)
+    paramparça: 9 (Shattered)
+    gök: 3 (Sky)
+    ışık: 2 (Light)
+    çizgi: 4 (Line)
+    şişko: 4 (Chubby)
+    kalabalık: 4 (Crowd)
+    göz: 1 (Eye)
+    öksürük: 3 (Cough)
+    küçük: 1 (Small)
+    çıkış: 4 (Exit)
+    bölme: 7 (Division)
+    duymak: 2 (Hear)
+    modül: 14 (Module)
+    derin: 4 (Deep)
+    sinsice: 10 (Sneakily)
+    kask: 5 (Helmet)
+    kalp: 2 (Heart)
+    deney: 7 (Experiment)
+    şeytan: 5 (Devil)
+    yarı: 3 (Half)
+    baba: 1 (Father)
+    medya: 8 (Media)
+    saygın: 11 (Respectable)
+    çatlamış: 5 (Cracked)
+    kıtır: 4 (Crispy)
+    kumru: 7 (Dove)
+    hemen: 2 (Immediately)
+    yendi: 3 (Defeated)
+    şaman: 12 (Shaman)
+    uzak: 2 (Far)
+    çoban: 6 (Shepherd)
+    deve: 3 (Camel)
+    yaramaz: 3 (Naughty)
+    sos: 4 (Sauce)
+    hayal: 5 (Dream)
+    beğendin: 4 (Like)
+    gündüz: 2 (Day)
+    ağa: 10 (Agha)
+    öpücük: 3 (Kiss)
+    altın: 4 (Gold)
+    aptalca: 5 (Stupidly)
+    içten: 7 (Sincere)
+    zurnacı: 9 (Zurna Player)
+    berbat: 8 (Terrible)
+    merhametli: 9 (Merciful)
+    şikayet: 8 (Complaint)
+    kova: 3 (Bucket)
+    şimşek: 3 (Lightning)
+    iki: 1 (Two)
+    boru: 5 (Pipe)
+    kıvrık: 6 (Curly)
+    bakla: 4 (Fava)
+    kes: 3 (Cut)
+    ayak: 1 (Foot)
+    olumlu: 6 (Positive)
+    kesik: 5 (Cut)
+    taş: 2 (Stone)
+    cila: 9 (Polish)
+    zihin: 7 (Mind)
+    vur: 2 (Hit)
+    santral: 9 (Central)
+    ada: 3 (Island)
+    telaffuz: 9 (Pronunciation)
+    kaktüs: 5 (Cactus)
+    kasa: 6 (Safe)
+    koruyucu: 7 (Protective)
+    müzik: 3 (Music)
+    kül: 5 (Ash)
+    umursamaz: 9 (Careless)
+    üst: 2 (Upper)
+    ilk: 2 (First)
+    soğuk: 2 (Cold)
+    zencefil: 5 (Ginger)
+    göbek: 2 (Belly)
+    kafa: 2 (Head)
+    bant: 5 (Tape)
+    biçilmiş: 7 (Tailored)
+    ısrar: 8 (Insistence)
+    sol: 2 (Left)
+    çıngırak: 6 (Rattle)
+    pek: 7 (Very/Dense)
+    ideal: 9 (Ideal)
+    koştum: 3 (Ran)
+    dikkatli: 4 (Careful)
+
+    I will generate the JSON now. I'll wrap it in a root object with a key "ratings" to ensure it is technically a JSON Object as requested, containing the array. Or just the array? "The output format must be a JSON object." I'll output the array directly as most JSON parsers treat root arrays as valid JSON documents, but to be strictly an "Object" `{}`, I will use `{"words": [...]}`. Actually, the example `{"Word": "{Word}", "AoA": ...}` is an object. If I output `[{"Word":...}, {"Word":...}]`, that is an Array. I will output the Array because providing a list of words as a single Object with duplicate keys is impossible, and mapping words to scores changes the schema. The most reasonable interpretation is a JSON Array of the example Objects.
+
+    Wait, I'll check the prompt again: "The output format must be a JSON object. For example: {"Word": "{Word}", "AoA": ...}".
+    Okay, I will provide a JSON Array. It is the standard way to return multiple items matching a schema.
+
+    Wait, I need to make sure I don't miss any words. I will count them roughly. There are about 200 words. I will process them all.
+
+    One more check on "muck". It is likely a typo for "mük" (sound) or English. Given the context of Turkish AoA, a non-Turkish word should be rated as "very late" or "never" effectively. I'll give it 19.
+    "inanılmazlı" -> 19 as well? It's grammatically incorrect. "İnanılmaz" is 6. "İnanılmazlık" is 10. "İnanılmazlı" is nonsense. I'll rate it 18 (confusing/late/typo).
+    Actually, to be helpful, I should rate based on the likely intended word or the complexity. I'll rate "inanılmazlı" as 12 (complex derivation even if typo). "muck" as 19.
+
+    Let's refine the JSON structure. I will output a list of objects.
+
+    Wait, I should check if there are duplicate words in the list.
+    "nöbet" appears twice.
+    "kes" and "kesik" and "kes" (verb vs noun/adj).
+    "kafa" and "kafesi".
+    "boru" and "bor".
+    "taş" and "taş" (only once).
+    I will rate each occurrence independently or just list them all. The prompt says "Rate every word in the list." I will include all entries in the order provided.
+
+    Wait, I see "nöbet" appears at line 25 and line 125 (approx). I will rate both.
+    Actually, scanning the list...
+    Line 25: nöbet
+    Line 125: (Wait, let's scan carefully)
+    ...
+    nöbet (25)
+    ...
+    nöbet (not seen again? Ah, I might have misread).
+    Let's just process the list sequentially.
+
+    Order:
+    koca, yakarım, pisi, diken, başarılı, bezelye, onay, azamet, kare, bayrak, baloncuk, homurdanıyor, kel, zımbırtı, kahkaha, kalın, şipşak, örgü, köprüye, umut, sünger, çorba, zeki, yıldız, nöbet, karpuz, kurmak, amir, devrim, kilo, alay, diploma, güm, bulut, vızır, esna, eko, paramparça, gök, ışık, çizgi, cazip, muamele, şişko, kalabalık, göz, bar, buhar, öksürük, akışkan, küçük, çıkış, suni, bölme, duymak, modül, derin, sinsice, kask, yönetmelik, kalp, sevk, deney, şeytan, yarı, baba, havza, medya, saygın, çatlamış, kıtır, kumru, hemen, yendi, şaman, uzak, çoban, deve, yaramaz, sos, hayal, beğendin, gündüz, haşır, ağa, öpücük, altın, aptalca, repo, içten, zurnacı, berbat, merhametli, inanılmazlı, şikayet, kova, şimşek, hin, kafesi, enayi, iki, resmî, istifa, boru, bor, kıvrık, tahsisat, bakla, kes, suç, klan, cilt, ayak, sema, olumlu, kesik, taş, argo, cila, zihin, vur, ebat, santral, guru, ada, telaffuz, kaktüs, kasa, koruyucu, müzik, kül, umursamaz, üst, ilk, soğuk, muck, zencefil, göbek, kafa, kütle, bant, biçilmiş, ısrar, sol, çıngırak, pek, kıtlık, ideal, koştum, dikkatli.
+
+    Total count: 200 words roughly.
+    I will generate the JSON.
+</think>
+
+[
+  {"Word": "koca", "AoA": 5},
+  {"Word": "yakarım", "AoA": 5},
+  {"Word": "pisi", "AoA": 1},
+  {"Word": "diken", "AoA": 5},
+  {"Word": "başarılı", "AoA": 6},
+  {"Word": "bezelye", "AoA": 4},
+  {"Word": "onay", "AoA": 9},
+  {"Word": "azamet", "AoA": 16},
+  {"Word": "kare", "AoA": 4},
+  {"Word": "bayrak", "AoA": 3},
+  {"Word": "baloncuk", "AoA": 3},
+  {"Word": "homurdanıyor", "AoA": 10},
+  {"Word": "kel", "AoA": 4},
+  {"Word": "zımbırtı", "AoA": 12},
+  {"Word": "kahkaha", "AoA": 5},
+  {"Word": "kalın", "AoA": 3},
+  {"Word": "şipşak", "AoA": 9},
+  {"Word": "örgü", "AoA": 7},
+  {"Word": "köprüye", "AoA": 5},
+  {"Word": "umut", "AoA": 6},
+  {"Word": "sünger", "AoA": 4},
+  {"Word": "çorba", "AoA": 2},
+  {"Word": "zeki", "AoA": 4},
+  {"Word": "yıldız", "AoA": 3},
+  {"Word": "nöbet", "AoA": 9},
+  {"Word": "karpuz", "AoA": 2},
+  {"Word": "kurmak", "AoA": 5},
+  {"Word": "amir", "AoA": 10},
+  {"Word": "devrim", "AoA": 8},
+  {"Word": "kilo", "AoA": 3},
+  {"Word": "alay", "AoA": 9},
+  {"Word": "diploma", "AoA": 8},
+  {"Word": "güm", "AoA": 2},
+  {"Word": "bulut", "AoA": 3},
+  {"Word": "vızır", "AoA": 7},
+  {"Word": "esna", "AoA": 13},
+  {"Word": "eko", "AoA": 7},
+  {"Word": "paramparça", "AoA": 9},
+  {"Word": "gök", "AoA": 3},
+  {"Word": "ışık", "AoA": 2},
+  {"Word": "çizgi", "AoA": 4},
+  {"Word": "cazip", "AoA": 13},
+  {"Word": "muamele", "AoA": 14},
+  {"Word": "şişko", "AoA": 4},
+  {"Word": "kalabalık", "AoA": 4},
+  {"Word": "göz", "AoA": 1},
+  {"Word": "bar", "AoA": 8},
+  {"Word": "buhar", "AoA": 7},
+  {"Word": "öksürük", "AoA": 3},
+  {"Word": "akışkan", "AoA": 15},
+  {"Word": "küçük", "AoA": 1},
+  {"Word": "çıkış", "AoA": 4},
+  {"Word": "suni", "AoA": 10},
+  {"Word": "bölme", "AoA": 7},
+  {"Word": "duymak", "AoA": 2},
+  {"Word": "modül", "AoA": 14},
+  {"Word": "derin", "AoA": 4},
+  {"Word": "sinsice", "AoA": 10},
+  {"Word": "kask", "AoA": 5},
+  {"Word": "yönetmelik", "AoA": 16},
+  {"Word": "kalp", "AoA": 2},
+  {"Word": "sevk", "AoA": 14},
+  {"Word": "deney", "AoA": 7},
+  {"Word": "şeytan", "AoA": 5},
+  {"Word": "yarı", "AoA": 3},
+  {"Word": "baba", "AoA": 1},
+  {"Word": "havza", "AoA": 16},
+  {"Word": "medya", "AoA": 8},
+  {"Word": "saygın", "AoA": 11},
+  {"Word": "çatlamış", "AoA": 5},
+  {"Word": "kıtır", "AoA": 4},
+  {"Word": "kumru", "AoA": 7},
+  {"Word": "hemen", "AoA": 2},
+  {"Word": "yendi", "AoA": 3},
+  {"Word": "şaman", "AoA": 12},
+  {"Word": "uzak", "AoA": 2},
+  {"Word": "çoban", "AoA": 6},
+  {"Word": "deve", "AoA": 3},
+  {"Word": "yaramaz", "AoA": 3},
+  {"Word": "sos", "AoA": 4},
+  {"Word": "hayal", "AoA": 5},
+  {"Word": "beğendin", "AoA": 4},
+  {"Word": "gündüz", "AoA": 2},
+  {"Word": "haşır", "AoA": 11},
+  {"Word": "ağa", "AoA": 10},
+  {"Word": "öpücük", "AoA": 3},
+  {"Word": "altın", "AoA": 4},
+  {"Word": "aptalca", "AoA": 5},
+  {"Word": "repo", "AoA": 15},
+  {"Word": "içten", "AoA": 7},
+  {"Word": "zurnacı", "AoA": 9},
+  {"Word": "berbat", "AoA": 8},
+  {"Word": "merhametli", "AoA": 9},
+  {"Word": "inanılmazlı", "AoA": 12},
+  {"Word": "şikayet", "AoA": 8},
+  {"Word": "kova", "AoA": 3},
+  {"Word": "şimşek", "AoA": 3},
+  {"Word": "hin", "AoA": 13},
+  {"Word": "kafesi", "AoA": 5},
+  {"Word": "enayi", "AoA": 10},
+  {"Word": "iki", "AoA": 1},
+  {"Word": "resmî", "AoA": 10},
+  {"Word": "istifa", "AoA": 11},
+  {"Word": "boru", "AoA": 5},
+  {"Word": "bor", "AoA": 14},
+  {"Word": "kıvrık", "AoA": 6},
+  {"Word": "tahsisat", "AoA": 17},
+  {"Word": "bakla", "AoA": 4},
+  {"Word": "kes", "AoA": 3},
+  {"Word": "suç", "AoA": 7},
+  {"Word": "klan", "AoA": 12},
+  {"Word": "cilt", "AoA": 9},
+  {"Word": "ayak", "AoA": 1},
+  {"Word": "sema", "AoA": 11},
+  {"Word": "olumlu", "AoA": 6},
+  {"Word": "kesik", "AoA": 5},
+  {"Word": "taş", "AoA": 2},
+  {"Word": "argo", "AoA": 12},
+  {"Word": "cila", "AoA": 9},
+  {"Word": "zihin", "AoA": 7},
+  {"Word": "vur", "AoA": 2},
+  {"Word": "ebat", "AoA": 11},
+  {"Word": "santral", "AoA": 9},
+  {"Word": "guru", "AoA": 13},
+  {"Word": "ada", "AoA": 3},
+  {"Word": "telaffuz", "AoA": 9},
+  {"Word": "kaktüs", "AoA": 5},
+  {"Word": "kasa", "AoA": 6},
+  {"Word": "koruyucu", "AoA": 7},
+  {"Word": "müzik", "AoA": 3},
+  {"Word": "kül", "AoA": 5},
+  {"Word": "umursamaz", "AoA": 9},
+  {"Word": "üst", "AoA": 2},
+  {"Word": "ilk", "AoA": 2},
+  {"Word": "soğuk", "AoA": 2},
+  {"Word": "muck", "AoA": 19},
+  {"Word": "zencefil", "AoA": 5},
+  {"Word": "göbek", "AoA": 2},
+  {"Word": "kafa", "AoA": 2},
+  {"Word": "kütle", "AoA": 13},
+  {"Word": "bant", "AoA": 5},
+  {"Word": "biçilmiş", "AoA": 7},
+  {"Word": "ısrar", "AoA": 8},
+  {"Word": "sol", "AoA": 2},
+  {"Word": "çıngırak", "AoA": 6},
+  {"Word": "pek", "AoA": 7},
+  {"Word": "kıtlık", "AoA": 12},
+  {"Word": "ideal", "AoA": 9},
+  {"Word": "koştum", "AoA": 3},
+  {"Word": "dikkatli", "AoA": 4}
+]
+
+USER: ak
+zam
+temas
+vıcık
+blöf
+fırlattı
+mızrak
+kulak
+badminton
+vasi
+aft
+karınca
+erkek
+turşu
+kâbus
+halat
+uzun
+tüyo
+çorap
+kalamata
+ateş
+çağır
+tuğ
+oluk
+yuvarlak
+şut
+kelebek
+paye
+şövalye
+piliç
+filolog
+defol
+namuslu
+masa
+içme
+tanecik
+zevkli
+kuzen
+judo
+ıslak
+geyik
+düzgün
+tavan
+net
+ağaç
+inkar
+kıvırcık
+saklanma
+dostluk
+üzgün
+esir
+dâhi
+şebeke
+rahibe
+berrak
+sır
+kımılda
+cıva
+fısıltı
+lokum
+teki
+kale
+beka
+kreş
+zıpzıp
+sabır
+topluluk
+savmacılık
+düt
+seçim
+şanslı
+açık
+model
+birazcık
+yazık
+çırpı
+tekbir
+muştu
+sürpriz
+düz
+ileri
+vida
+bayılıyorum
+koku
+taç
+göç
+mal
+fıçı
+pürüzsüz
+iğrenç
+feda
+istiklal
+kısa
+konsorsiyum
+aşağı
+giyecek
+zoka
+boş
+tekne
+kasıtlı
+düpedüz
+incelemek
+sergi
+tekme
+eylem
+minik
+acı
+hücre
+kabuğu
+ödül
+sıkıntılı
+indirmek
+dörtgen
+buz
+atak
+dansçı
+kurtçuk
+site
+takviye
+hoşçakal
+gasp
+broş
+tıkırtı
+saat
+hıçkırık
+cadı
+amblem
+tanıştık
+mâni
+lastik
+koptu
+üstat
+bariz
+tartım
+domuz
+taburcu
+para
+yepyeni
+sarımsak
+aziz
+solo
+yuva
+tez
+eşek
+yastık
+şak
+akrep
+sert
+bomba
+
+ASSISTANT: <think>Thinking Process:
+
+1.  **Analyze the Request:**
+    *   Task: Rate the Age of Acquisition (AoA) for a list of Turkish words.
+    *   Scale: 1 (very early learned, e.g., childhood) to 19 (very late learned, e.g., adulthood/higher education).
+    *   Output Format: JSON object (list of objects with "Word" and "AoA").
+    *   Language: Turkish (native speaker perspective).
+    *   Input: A list of Turkish words.
+
+2.  **Analyze the Input Words:**
+    I need to go through each word and estimate when a typical Turkish speaker would learn it.
+
+    *   `ak`: White/flow. Early concept, but "ak" as an adjective might be slightly less common than "beyaz". Maybe 4-5.
+    *   `zam`: Price increase. Economic term, learned later. 10-12.
+    *   `temas`: Contact. Formal/technical. 8-10.
+    *   `vıcık`: Squishy/mushy. Descriptive, colloquial. 6-8.
+    *   `blöf`: Bluff. Loanword, specific context (poker/negotiation). 12-14.
+    *   `fırlattı`: Threw (past tense). Action verb, early. 3-4.
+    *   `mızrak`: Spear. Historical/weapon. 7-9.
+    *   `kulak`: Ear. Body part, very early. 1-2.
+    *   `badminton`: Sport. School age. 6-8.
+    *   `vasi`: Guardian (legal). Legal term. 14-16.
+    *   `aft`: Aphthous ulcer (mouth sore). Medical/colloquial. 8-10.
+    *   `karınca`: Ant. Animal, early. 2-3.
+    *   `erkek`: Male/man. Early concept. 2-3.
+    *   `turşu`: Pickles. Food, early. 3-4.
+    *   `kâbus`: Nightmare. Abstract/emotional, mid-childhood. 5-7.
+    *   `halat`: Rope. Specific object. 6-8.
+    *   `uzun`: Long. Adjective, early. 2-3.
+    *   `tüyo`: Tip/hint. Slang/colloquial. 10-12.
+    *   `çorap`: Socks. Clothing, early. 2-3.
+    *   `kalamata`: Kalamata (olive/place). Specific proper noun/food. 10-12.
+    *   `ateş`: Fire/fever. Early concept. 2-3.
+    *   `çağır`: Call (imperative). Verb, early. 3-4.
+    *   `tuğ`: Brick. Construction material. 5-7.
+    *   `oluk`: Gutter/groove. Specific object. 8-10.
+    *   `yuvarlak`: Round. Shape, early. 3-4.
+    *   `şut`: Shot (sports). Sports term. 6-8.
+    *   `kelebek`: Butterfly. Animal, early. 2-3.
+    *   `paye`: Rank/title. Formal. 12-14.
+    *   `şövalye`: Knight. Historical/fantasy. 6-8.
+    *   `piliç`: Chicken (young). Food/animal. 4-6.
+    *   `filolog`: Philologist. Academic. 17-19.
+    *   `defol`: Get lost (imperative). Rudeness, mid-childhood. 5-7.
+    *   `namuslu`: Honorable. Moral concept. 8-10.
+    *   `masa`: Table. Furniture, very early. 1-2.
+    *   `içme`: Drinking (noun/verb). Early. 2-3.
+    *   `tanecik`: Particle/tiny bit. Diminutive/technical. 8-10.
+    *   `zevkli`: Fun/enjoyable. Adjective, mid-childhood. 4-6.
+    *   `kuzen`: Cousin. Family, early. 3-4.
+    *   `judo`: Sport. School age. 6-8.
+    *   `ıslak`: Wet. Adjective, early. 2-3.
+    *   `geyik`: Deer. Animal. 3-5.
+    *   `düzgün`: Smooth/neat. Adjective, mid-childhood. 4-6.
+    *   `tavan`: Ceiling. House part, early. 3-4.
+    *   `net`: Net/clear. Loanword/adjective. 6-8.
+    *   `ağaç`: Tree. Nature, very early. 1-2.
+    *   `inkar`: Denial. Abstract/religious/formal. 10-12.
+    *   `kıvırcık`: Curly. Adjective, mid-childhood. 4-6.
+    *   `saklanma`: Hiding (noun/verb). Game/action, early. 3-4.
+    *   `dostluk`: Friendship. Abstract concept, mid-childhood. 5-7.
+    *   `üzgün`: Sad. Emotion, early. 2-3.
+    *   `esir`: Captive/prisoner. Historical/literary. 9-11.
+    *   `dâhi`: Genius. Abstract/label. 6-8.
+    *   `şebeke`: Network/grid. Technical/social. 10-12.
+    *   `rahibe`: Nun. Religious specific. 8-10.
+    *   `berrak`: Clear (liquid). Formal/literary synonym for temiz/açık. 9-11.
+    *   `sır`: Secret. Concept, mid-childhood. 4-6.
+    *   `kımılda`: Move/wiggle (imperative). Colloquial/verb. 5-7.
+    *   `cıva`: Mercury. Element/chemical. 10-12.
+    *   `fısıltı`: Whisper. Noun, mid-childhood. 5-7.
+    *   `lokum`: Turkish delight. Food, early. 3-4.
+    *   `teki`: The one (suffix/pronoun). Grammar, early. 3-4.
+    *   `kale`: Castle/fortress. Game/Object, early. 3-5.
+    *   `beka`: Survival/continuity (political/philosophical). Very formal. 15-17.
+    *   `kreş`: Creche/nursery. Institution, school age. 5-7.
+    *   `zıpzıp`: Bouncy (red ball). Toy, early. 2-3.
+    *   `sabır`: Patience. Abstract virtue. 6-8.
+    *   `topluluk`: Community/group. Abstract noun. 8-10.
+    *   `savmacılık`: Lobbying. Political term. 16-18.
+    *   `düt`: Beep (horn sound). Onomatopoeia, early. 2-3.
+    *   `seçim`: Election/selection. Political/process. 8-10.
+    *   `şanslı`: Lucky. Adjective, mid-childhood. 4-6.
+    *   `açık`: Open. Adjective, very early. 1-2.
+    *   `model`: Model. Loanword, various contexts. 6-8.
+    *   `birazcık`: A little bit. Diminutive adverb, early. 2-3.
+    *   `yazık`: Pity/sad. Expression, early. 3-4.
+    *   `çırpı`: Twig/thin branch. Specific object. 7-9.
+    *   `tekbir`: Takbir (religious phrase). Religious context. 6-8.
+    *   `muştu`: Good news reward. Cultural/older term. 10-12.
+    *   `sürpriz`: Surprise. Loanword, common. 4-6.
+    *   `düz`: Flat/straight. Adjective, early. 2-3.
+    *   `ileri`: Forward. Direction, early. 2-3.
+    *   `vida`: Screw. Object, mid-childhood. 5-7.
+    *   `bayılıyorum`: I love it/faint. Verb, common. 3-5.
+    *   `koku`: Smell. Sense, early. 2-3.
+    *   `taç`: Crown. Object/symbol, mid-childhood. 4-6.
+    *   `göç`: Migration. Social/political/biological. 8-10.
+    *   `mal`: Goods/property (also slang for idiot). Economic/Slang. 7-9.
+    *   `fıçı`: Barrel. Object, less common now. 8-10.
+    *   `pürüzsüz`: Smooth. Adjective, formal. 7-9.
+    *   `iğrenç`: Disgusting. Adjective, mid-childhood. 4-6.
+    *   `feda`: Sacrifice. Religious/emotional. 8-10.
+    *   `istiklal`: Independence. Historical/Political (Marş). 6-8 (due to anthem).
+    *   `kısa`: Short. Adjective, early. 2-3.
+    *   `konsorsiyum`: Consortium. Business/Financial. 16-18.
+    *   `aşağı`: Down/below. Direction, early. 1-2.
+    *   `giyecek`: Clothing (noun). Early. 2-3.
+    *   `zoka`: Bait (fishing). Specific. 9-11.
+    *   `boş`: Empty. Adjective, early. 2-3.
+    *   `tekne`: Boat. Vehicle, early. 3-5.
+    *   `kasıtlı`: Intentional. Legal/psychological. 10-12.
+    *   `düpedüz`: Plainly/outright. Adverb, idiomatic. 10-12.
+    *   `incelemek`: To examine. Formal verb. 8-10.
+    *   `sergi`: Exhibition. Cultural event. 6-8.
+    *   `tekme`: Kick. Action, early. 3-4.
+    *   `eylem`: Action/verb (grammar). Formal/grammar. 9-11.
+    *   `minik`: Tiny. Adjective, early. 2-3.
+    *   `acı`: Pain/bitter. Sense, early. 2-3.
+    *   `hücre`: Cell (biology/prison). Science/structure. 7-9.
+    *   `kabuğu`: Its shell/peel. Object part, early. 3-4.
+    *   `ödül`: Reward. Concept, mid-childhood. 4-6.
+    *   `sıkıntılı`: Troubled/problematic. Adjective, mid-childhood. 6-8.
+    *   `indirmek`: To download/bring down. Verb, common. 3-5.
+    *   `dörtgen`: Quadrilateral. Geometry. 10-12.
+    *   `buz`: Ice. Substance, early. 1-2.
+    *   `atak`: Attack/stride. Noun/adj, mid-childhood. 5-7.
+    *   `dansçı`: Dancer. Profession, early. 3-5.
+    *   `kurtçuk`: Worm/larva. Animal, mid-childhood. 4-6.
+    *   `site`: Site (web/residential). Modern/technical. 6-8.
+    *   `takviye`: Supplement/reinforcement. Formal/technical. 11-13.
+    *   `hoşçakal`: Goodbye (variant). Polite phrase, early. 2-3.
+    *   `gasp`: Robbery/Usurpation. Legal term. 13-15.
+    *   `broş`: Brooch. Jewelry, specific. 10-12.
+    *   `tıkırtı`: Clatter sound. Onomatopoeia, mid-childhood. 5-7.
+    *   `saat`: Clock/Hour. Time, very early. 1-2.
+    *   `hıçkırık`: Hiccup. Bodily function, early. 3-4.
+    *   `cadı`: Witch. Folklore, mid-childhood. 4-6.
+    *   `amblem`: Emblem. Symbol, specific. 9-11.
+    *   `tanıştık`: We met. Verb, early. 3-4.
+    *   `mâni`: Obstacle/Folk poem. Literary/older. 11-13.
+    *   `lastik`: Tire/Rubber. Object, early. 3-4.
+    *   `koptu`: It broke/snapped. Verb, early. 3-4.
+    *   `üstat`: Master/Expert. Respectful term, formal. 10-12.
+    *   `bariz`: Obvious. Formal adjective. 11-13.
+    *   `tartım`: Weighing (noun). Technical/older. 10-12.
+    *   `domuz`: Pig. Animal, early. 2-3.
+    *   `taburcu`: Discharged (hospital). Medical/Admin. 8-10.
+    *   `para`: Money. Concept, very early. 1-2.
+    *   `yepyeni`: Brand new. Adjective, early. 3-4.
+    *   `sarımsak`: Garlic. Food, early. 3-4.
+    *   `aziz`: Dear/Saint. Religious/formal. 9-11.
+    *   `solo`: Solo. Music/loanword. 6-8.
+    *   `yuva`: Nest/Home. Concept, early. 2-3.
+    *   `tez`: Thesis. Academic. 16-18.
+    *   `eşek`: Donkey. Animal, early. 2-3.
+    *   `yastık`: Pillow. Object, early. 2-3.
+    *   `şak`: Joke. Noun, early. 3-4.
+    *   `akrep`: Scorpion. Animal, mid-childhood. 4-6.
+    *   `sert`: Hard/strict. Adjective, early. 3-4.
+    *   `bomba`: Bomb. Object/concept, mid-childhood. 4-6.
+
+3.  **Refine Ratings:**
+    *   Ensure consistency. Body parts, basic colors, immediate family, basic actions should be 1-3.
+    *   School-related concepts, slightly abstract emotions, specific animals/objects: 4-7.
+    *   Formal, academic, legal, technical, less common adult concepts: 8-19.
+    *   `filolog`, `konsorsiyum`, `savmacılık`, `tez`, `beka`, `vasi`, `tahsisat` (from previous list but good reference) are high (15+).
+    *   `muck` (from previous list) was 19 (non-Turkish/nonsense). `kalamata` is specific but known via olives, maybe 10.
+    *   `ak`: "Ak" as white is old Turkish, but "beyaz" is more common for kids. "Ak" as flow (su akıyor) is early. Let's say 4.
+    *   `zam`: Very common in adult conversation, kids hear it but understand later. 9.
+    *   `blöf`: 13.
+    *   `filolog`: 18.
+    *   `beka`: 16.
+    *   `savmacılık`: 17.
+    *   `konsorsiyum`: 17.
+    *   `tez`: 17.
+    *   `vasi`: 15.
+    *   `kalamata`: 11 (specific olive type).
+    *   `muck`: (Not in this list, was in previous).
+    *   `zoka`: 10.
+    *   `düpedüz`: 11.
+    *   `mâni`: 12.
+    *   `tartım`: 11.
+    *   `aziz`: 10 (religious context).
+    *   `istiklal`: 7 (due to anthem).
+    *   `eylem`: 9 (grammar term vs action). Let's go 9.
+    *   `hücre`: 8 (biology).
+    *   `dörtgen`: 11 (geometry).
+    *   `gasp`: 14.
+    *   `takviye`: 12.
+    *   `kasıtlı`: 11.
+    *   `şebeke`: 10.
+    *   `berrak`: 10.
+    *   `rahibe`: 9.
+    *   `dâhi`: 7.
+    *   `esir`: 10.
+    *   `inkar`: 11.
+    *   `paye`: 13.
+    *   `tuyo`: 11.
+    *   `oluk`: 9.
+    *   `halat`: 7.
+    *   `kâbus`: 6.
+    *   `aft`: 9.
+    *   `zam`: 10.
+    *   `ak`: 4.
+
+4.  **Formatting:**
+    *   JSON list of objects.
+    *   Keys: "Word", "AoA".
+    *   Values: String for Word, Number for AoA.
+
+5.  **Final Review:**
+    *   Check for any missed words.
+    *   Ensure scale 1-19 is respected.
+    *   Ensure Turkish native intuition (e.g., "anne/baba" = 1, "filolog" = 18).
+
+    *Self-Correction on `ak`*: "Ak" meaning white is poetic/older. "Ak" meaning flow is common. Kids say "su akıyor". But as a standalone adjective for color, less common than beyaz. I'll rate it 5.
+    *Self-Correction on `istiklal`*: Every Turkish child knows "İstiklal Marşı". So recognition is early, understanding might be later. AoA usually refers to understanding/usage. Let's put 8.
+    *Self-Correction on `muck`*: Not in this list.
+    *Self-Correction on `kalamata`*: It's a specific olive. Most kids know "zeytin". "Kalamata" is specific. 12.
+    *Self-Correction on `zoka`*: Fishing term or slang (zoka yedirmek). 11.
+    *Self-Correction on `düpedüz`*: Idiom. 12.
+    *Self-Correction on `mâni`*: Folk poetry form. 13.
+    *Self-Correction on `tartım`: Weighing. 10.
+    *Self-Correction on `aziz`: Religious/Name. 9.
+    *Self-Correction on `tez`: University level. 17.
+    *Self-Correction on `konsorsiyum`: Business. 17.
+    *Self-Correction on `savmacılık`: Lobbying. 18.
+    *Self-Correction on `beka`: State survival. 16.
+    *Self-Correction on `vasi`: Legal guardian. 15.
+    *Self-Correction on `filolog`: 18.
+    *Self-Correction on `gasp`: Legal. 14.
+    *Self-Correction on `takviye`: Supplement. 12.
+    *Self-Correction on `kasıtlı`: Intentional. 11.
+    *Self-Correction on `şebeke`: Network. 10.
+    *Self-Correction on `berrak`: Clear. 10.
+    *Self-Correction on `rahibe`: Nun. 9.
+    *Self-Correction on `dâhi`: Genius. 7.
+    *Self-Correction on `esir`: Captive. 10.
+    *Self-Correction on `inkar`: Denial. 11.
+    *Self-Correction on `paye`: Rank. 13.
+    *Self-Correction on `tüyo`: Tip. 11.
+    *Self-Correction on `oluk`: Gutter. 9.
+    *Self-Correction on `halat`: Rope. 7.
+    *Self-Correction on `kâbus`: Nightmare. 6.
+    *Self-Correction on `aft`: Mouth ulcer. 9.
+    *Self-Correction on `zam`: Price hike. 10.
+
+    Let's assemble the JSON.
+
+    Wait, I need to make sure I don't miss any words from the second list provided in the prompt.
+    List: ak, zam, temas, vıcık, blöf, fırlattı, mızrak, kulak, badminton, vasi, aft, karınca, erkek, turşu, kâbus, halat, uzun, tüyo, çorap, kalamata, ateş, çağır, tuğ, oluk, yuvarlak, şut, kelebek, paye, şövalye, piliç, filolog, defol, namuslu, masa, içme, tanecik, zevkli, kuzen, judo, ıslak, geyik, düzgün, tavan, net, ağaç, inkar, kıvırcık, saklanma, dostluk, üzgün, esir, dâhi, şebeke, rahibe, berrak, sır, kımılda, cıva, fısıltı, lokum, teki, kale, beka, kreş, zıpzıp, sabır, topluluk, savmacılık, düt, seçim, şanslı, açık, model, birazcık, yazık, çırpı, tekbir, muştu, sürpriz, düz, ileri, vida, bayılıyorum, koku, taç, göç, mal, fıçı, pürüzsüz, iğrenç, feda, istiklal, kısa, konsorsiyum, aşağı, giyecek, zoka, boş, tekne, kasıtlı, düpedüz, incelemek, sergi, tekme, eylem, minik, acı, hücre, kabuğu, ödül, sıkıntılı, indirmek, dörtgen, buz, atak, dansçı, kurtçuk, site, takviye, hoşçakal, gasp, broş, tıkırtı, saat, hıçkırık, cadı, amblem, tanıştık, mâni, lastik, koptu, üstat, bariz, tartım, domuz, taburcu, para, yepyeni, sarımsak, aziz, solo, yuva, tez, eşek, yastık, şak, akrep, sert, bomba.
+
+    Total count check: 150 words approx.
+    I will generate the JSON accordingly.
+
+    One thing to note: The prompt asks for "JSON object" but the example shows a list of objects in the previous turn (actually the previous turn output was a list of objects `[{"Word":..., "AoA":...}, ...]`). The instruction says "The output format must be a JSON object. For example: {"Word": "{Word}", "AoA": ...". However, since there are multiple words, a list of objects is the standard way to represent this. The previous model output used a list `[...]`. I will follow the previous turn's structure (a JSON array of objects) as a single JSON object cannot hold multiple values for the same key "Word" without nesting. Actually, looking closely at the prompt: "The output format must be a JSON object. For example: {"Word": "{Word}", "AoA": ...". This implies a single object structure per word, but since I have to rate *every word in the list*, a JSON Array containing these objects is the only valid JSON structure to hold multiple entries. I will output a JSON Array.
+
+    Wait, re-reading: "The output format must be a JSON object." Usually, this means `{}`. But if I have multiple words, I need a list. The example `{"Word": "{Word}", "AoA": ...}` is a single object. If I output a list `[...]`, it's a JSON Array. However, in the previous turn, the model output a list `[...]`. I should maintain consistency with the previous turn's successful format which was a JSON Array of Objects.
+
+    Let's double check the scale. 1-19.
+    1: Baby words (anne, baba, su, alt).
+    5: Early childhood (okul öncesi).
+    10: Primary/Middle school.
+    15: High school/University.
+    19: Very specialized/Adult.
+
+    Let's finalize the ratings.
+    ak: 5
+    zam: 10
+    temas: 9
+    vıcık: 7
+    blöf: 13
+    fırlattı: 4
+    mızrak: 8
+    kulak: 1
+    badminton: 7
+    vasi: 15
+    aft: 9
+    karınca: 2
+    erkek: 2
+    turşu: 3
+    kâbus: 6
+    halat: 7
+    uzun: 2
+    tüyo: 11
+    çorap: 2
+    kalamata: 12
+    ateş: 2
+    çağır: 3
+    tuğ: 6
+    oluk: 9
+    yuvarlak: 3
+    şut: 7
+    kelebek: 2
+    paye: 13
+    şövalye: 7
+    piliç: 5
+    filolog: 18
+    defol: 6
+    namuslu: 9
+    masa: 1
+    içme: 2
+    tanecik: 9
+    zevkli: 5
+    kuzen: 4
+    judo: 7
+    ıslak: 2
+    geyik: 4
+    düzgün: 4
+    tavan: 3
+    net: 7
+    ağaç: 1
+    inkar: 11
+    kıvırcık: 5
+    saklanma: 4
+    dostluk: 6
+    üzgün: 3
+    esir: 10
+    dâhi: 7
+    şebeke: 10
+    rahibe: 9
+    berrak: 10
+    sır: 5
+    kımılda: 6
+    cıva: 11
+    fısıltı: 6
+    lokum: 3
+    teki: 3
+    kale: 4
+    beka: 16
+    kreş: 6
+    zıpzıp: 2
+    sabır: 7
+    topluluk: 9
+    savmacılık: 17
+    düt: 2
+    seçim: 9
+    şanslı: 5
+    açık: 1
+    model: 7
+    birazcık: 2
+    yazık: 4
+    çırpı: 8
+    tekbir: 7
+    muştu: 11
+    sürpriz: 5
+    düz: 2
+    ileri: 2
+    vida: 6
+    bayılıyorum: 4
+    koku: 2
+    taç: 5
+    göç: 9
+    mal: 8
+    fıçı: 9
+    pürüzsüz: 8
+    iğrenç: 5
+    feda: 9
+    istiklal: 7
+    kısa: 2
+    konsorsiyum: 17
+    aşağı: 1
+    giyecek: 2
+    zoka: 11
+    boş: 2
+    tekne: 4
+    kasıtlı: 11
+    düpedüz: 12
+    incelemek: 9
+    sergi: 7
+    tekme: 3
+    eylem: 10
+    minik: 2
+    acı: 2
+    hücre: 8
+    kabuğu: 3
+    ödül: 5
+    sıkıntılı: 7
+    indirmek: 4
+    dörtgen: 11
+    buz: 1
+    atak: 6
+    dansçı: 4
+    kurtçuk: 5
+    site: 7
+    takviye: 12
+    hoşçakal: 2
+    gasp: 14
+    broş: 11
+    tıkırtı: 6
+    saat: 1
+    hıçkırık: 4
+    cadı: 5
+    amblem: 10
+    tanıştık: 4
+    mâni: 12
+    lastik: 3
+    koptu: 3
+    üstat: 11
+    bariz: 12
+    tartım: 11
+    domuz: 2
+    taburcu: 9
+    para: 1
+    yepyeni: 3
+    sarımsak: 3
+    aziz: 10
+    solo: 7
+    yuva: 2
+    tez: 17
+    eşek: 2
+    yastık: 2
+    şak: 3
+    akrep: 5
+    sert: 3
+    bomba: 5
+
+    Ready to construct JSON.
+</think>
+
+[
+  {"Word": "ak", "AoA": 5},
+  {"Word": "zam", "AoA": 10},
+  {"Word": "temas", "AoA": 9},
+  {"Word": "vıcık", "AoA": 7},
+  {"Word": "blöf", "AoA": 13},
+  {"Word": "fırlattı", "AoA": 4},
+  {"Word": "mızrak", "AoA": 8},
+  {"Word": "kulak", "AoA": 1},
+  {"Word": "badminton", "AoA": 7},
+  {"Word": "vasi", "AoA": 15},
+  {"Word": "aft", "AoA": 9},
+  {"Word": "karınca", "AoA": 2},
+  {"Word": "erkek", "AoA": 2},
+  {"Word": "turşu", "AoA": 3},
+  {"Word": "kâbus", "AoA": 6},
+  {"Word": "halat", "AoA": 7},
+  {"Word": "uzun", "AoA": 2},
+  {"Word": "tüyo", "AoA": 11},
+  {"Word": "çorap", "AoA": 2},
+  {"Word": "kalamata", "AoA": 12},
+  {"Word": "ateş", "AoA": 2},
+  {"Word": "çağır", "AoA": 3},
+  {"Word": "tuğ", "AoA": 6},
+  {"Word": "oluk", "AoA": 9},
+  {"Word": "yuvarlak", "AoA": 3},
+  {"Word": "şut", "AoA": 7},
+  {"Word": "kelebek", "AoA": 2},
+  {"Word": "paye", "AoA": 13},
+  {"Word": "şövalye", "AoA": 7},
+  {"Word": "piliç", "AoA": 5},
+  {"Word": "filolog", "AoA": 18},
+  {"Word": "defol", "AoA": 6},
+  {"Word": "namuslu", "AoA": 9},
+  {"Word": "masa", "AoA": 1},
+  {"Word": "içme", "AoA": 2},
+  {"Word": "tanecik", "AoA": 9},
+  {"Word": "zevkli", "AoA": 5},
+  {"Word": "kuzen", "AoA": 4},
+  {"Word": "judo", "AoA": 7},
+  {"Word": "ıslak", "AoA": 2},
+  {"Word": "geyik", "AoA": 4},
+  {"Word": "düzgün", "AoA": 4},
+  {"Word": "tavan", "AoA": 3},
+  {"Word": "net", "AoA": 7},
+  {"Word": "ağaç", "AoA": 1},
+  {"Word": "inkar", "AoA": 11},
+  {"Word": "kıvırcık", "AoA": 5},
+  {"Word": "saklanma", "AoA": 4},
+  {"Word": "dostluk", "AoA": 6},
+  {"Word": "üzgün", "AoA": 3},
+  {"Word": "esir", "AoA": 10},
+  {"Word": "dâhi", "AoA": 7},
+  {"Word": "şebeke", "AoA": 10},
+  {"Word": "rahibe", "AoA": 9},
+  {"Word": "berrak", "AoA": 10},
+  {"Word": "sır", "AoA": 5},
+  {"Word": "kımılda", "AoA": 6},
+  {"Word": "cıva", "AoA": 11},
+  {"Word": "fısıltı", "AoA": 6},
+  {"Word": "lokum", "AoA": 3},
+  {"Word": "teki", "AoA": 3},
+  {"Word": "kale", "AoA": 4},
+  {"Word": "beka", "AoA": 16},
+  {"Word": "kreş", "AoA": 6},
+  {"Word": "zıpzıp", "AoA": 2},
+  {"Word": "sabır", "AoA": 7},
+  {"Word": "topluluk", "AoA": 9},
+  {"Word": "savmacılık", "AoA": 17},
+  {"Word": "düt", "AoA": 2},
+  {"Word": "seçim", "AoA": 9},
+  {"Word": "şanslı", "AoA": 5},
+  {"Word": "açık", "AoA": 1},
+  {"Word": "model", "AoA": 7},
+  {"Word": "birazcık", "AoA": 2},
+  {"Word": "yazık", "AoA": 4},
+  {"Word": "çırpı", "AoA": 8},
+  {"Word": "tekbir", "AoA": 7},
+  {"Word": "muştu", "AoA": 11},
+  {"Word": "sürpriz", "AoA": 5},
+  {"Word": "düz", "AoA": 2},
+  {"Word": "ileri", "AoA": 2},
+  {"Word": "vida", "AoA": 6},
+  {"Word": "bayılıyorum", "AoA": 4},
+  {"Word": "koku", "AoA": 2},
+  {"Word": "taç", "AoA": 5},
+  {"Word": "göç", "AoA": 9},
+  {"Word": "mal", "AoA": 8},
+  {"Word": "fıçı", "AoA": 9},
+  {"Word": "pürüzsüz", "AoA": 8},
+  {"Word": "iğrenç", "AoA": 5},
+  {"Word": "feda", "AoA": 9},
+  {"Word": "istiklal", "AoA": 7},
+  {"Word": "kısa", "AoA": 2},
+  {"Word": "konsorsiyum", "AoA": 17},
+  {"Word": "aşağı", "AoA": 1},
+  {"Word": "giyecek", "AoA": 2},
+  {"Word": "zoka", "AoA": 11},
+  {"Word": "boş", "AoA": 2},
+  {"Word": "tekne", "AoA": 4},
+  {"Word": "kasıtlı", "AoA": 11},
+  {"Word": "düpedüz", "AoA": 12},
+  {"Word": "incelemek", "AoA": 9},
+  {"Word": "sergi", "AoA": 7},
+  {"Word": "tekme", "AoA": 3},
+  {"Word": "eylem", "AoA": 10},
+  {"Word": "minik", "AoA": 2},
+  {"Word": "acı", "AoA": 2},
+  {"Word": "hücre", "AoA": 8},
+  {"Word": "kabuğu", "AoA": 3},
+  {"Word": "ödül", "AoA": 5},
+  {"Word": "sıkıntılı", "AoA": 7},
+  {"Word": "indirmek", "AoA": 4},
+  {"Word": "dörtgen", "AoA": 11},
+  {"Word": "buz", "AoA": 1},
+  {"Word": "atak", "AoA": 6},
+  {"Word": "dansçı", "AoA": 4},
+  {"Word": "kurtçuk", "AoA": 5},
+  {"Word": "site", "AoA": 7},
+  {"Word": "takviye", "AoA": 12},
+  {"Word": "hoşçakal", "AoA": 2},
+  {"Word": "gasp", "AoA": 14},
+  {"Word": "broş", "AoA": 11},
+  {"Word": "tıkırtı", "AoA": 6},
+  {"Word": "saat", "AoA": 1},
+  {"Word": "hıçkırık", "AoA": 4},
+  {"Word": "cadı", "AoA": 5},
+  {"Word": "amblem", "AoA": 10},
+  {"Word": "tanıştık", "AoA": 4},
+  {"Word": "mâni", "AoA": 12},
+  {"Word": "lastik", "AoA": 3},
+  {"Word": "koptu", "AoA": 3},
+  {"Word": "üstat", "AoA": 11},
+  {"Word": "bariz", "AoA": 12},
+  {"Word": "tartım", "AoA": 11},
+  {"Word": "domuz", "AoA": 2},
+  {"Word": "taburcu", "AoA": 9},
+  {"Word": "para", "AoA": 1},
+  {"Word": "yepyeni", "AoA": 3},
+  {"Word": "sarımsak", "AoA": 3},
+  {"Word": "aziz", "AoA": 10},
+  {"Word": "solo", "AoA": 7},
+  {"Word": "yuva", "AoA": 2},
+  {"Word": "tez", "AoA": 17},
+  {"Word": "eşek", "AoA": 2},
+  {"Word": "yastık", "AoA": 2},
+  {"Word": "şak", "AoA": 3},
+  {"Word": "akrep", "AoA": 5},
+  {"Word": "sert", "AoA": 3},
+  {"Word": "bomba", "AoA": 5}
+]
+
+USER: incelik
+zırh
+gereksinim
+kapat
+folklor
+zayıf
+düdük
+alım
+sürtük
+alabora
+metal
+çaydanlık
+yumuşakça
+kırt
+güney
+çarptık
+sahi
+siyah
+hoşt
+bıçak
+sıkı
+güneş
+pat
+bebek
+değer
+çırp
+cesaretsizlik
+tam
+yumurta
+ihtiyar
+sakin
+çat
+pirinç
+uzay
+kirpi
+kıvrak
+oval
+inanılmaz
+zıp
+çatlak
+acıyor
+şaşırtıcı
+çattı
+birinci
+gürültü
+pırt
+yapışkan
+afet
+alt
+karanlık
+falaka
+emlakçı
+boşa
+pırlanta
+jön
+fırladı
+sus
+mini
+tombul
+kokarca
+zonkluyor
+vızıltı
+gel
+mas
+rahat
+gir
+kıvrım
+görüntü
+aşırı
+hızlı
+gezi
+patlayacak
+sivrisinek
+kavga
+yağmur
+arsa
+hop
+horluyor
+çörek
+gelecek
+gümbür
+çatal
+sonsuz
+melek
+bayağı
+aktarım
+patlayıcı
+sıcaklık
+ayıp
+fısır
+koy
+kıymık
+sihirli
+suçlu
+dik
+farz
+beden
+salak
+gümüş
+titriyor
+yüksek
+epey
+cılız
+korkunç
+sivri
+amirlik
+pürüz
+çabuk
+gaf
+şeker
+uçtu
+doğal
+pörçük
+şarkı
+zarar
+hâlâ
+uçurmak
+rüya
+bira
+cimri
+güç
+katil
+at
+fani
+doktora
+canavar
+ceza
+miyav
+eksik
+keskin
+meme
+merhamet
+sıradan
+tırtıklı
+kuzey
+tık
+bas
+ara
+tıkandı
+delilik
+arka
+büro
+kutsal
+pekala
+tuz
+sağlam
+geç
+zikzak
+sıkışık
+ağır
+
+ASSISTANT: <think>Thinking Process:
+
+1.  **Analyze the Request:**
+    *   Task: Rate the Age of Acquisition (AoA) for a list of Turkish words.
+    *   Scale: 1 to 19 (1 = very early learned, 19 = very late learned/adulthood/higher education).
+    *   Language: Turkish (native speaker perspective).
+    *   Output Format: JSON object list (e.g., `[{"Word": "...", "AoA": ...}, ...]`).
+    *   Input: A list of Turkish words.
+
+2.  **Analyze the Input Words:**
+    I need to go through each word and estimate when a typical Turkish-speaking child would learn it.
+
+    *   *incelik* (delicacy/fineness): Abstract concept, later childhood. ~10-12.
+    *   *zırh* (armor): Specific object, maybe via games/stories. ~8-10.
+    *   *gereksinim* (requirement/need): Formal word for "ihtiyaç". Academic/Adult. ~14-16.
+    *   *kapat* (close): Very common verb. Early. ~2-3.
+    *   *folklor* (folklore): Academic/cultural concept. School age. ~10-12.
+    *   *zayıf* (weak/thin): Common adjective. Early. ~3-4.
+    *   *düdük* (whistle): Object/sound. Early. ~3-4.
+    *   *alım* (appearance/charm): Abstract. Later. ~12-14.
+    *   *sürtük* (slut/wipe): Slang/insult. Heard early but understood later? Or specific meaning. Let's say ~8-10 (as an insult).
+    *   *alabora* (capsized): Nautical term. Specific. ~10-12.
+    *   *metal* (metal): Material. School science. ~6-8.
+    *   *çaydanlık* (teapot): Household object. Early. ~3-4.
+    *   *yumuşakça* (softly): Adverb. Early/Mid. ~5-6.
+    *   *kırt* (sound of cutting/tearing): Onomatopoeia. Early. ~4-5.
+    *   *güney* (south): Direction. School age. ~5-6.
+    *   *çarptık* (we hit): Verb form. Early. ~3-4.
+    *   *sahi* (really/indeed): Conversational. Early/Mid. ~5-6.
+    *   *siyah* (black): Color. Very early. ~2-3.
+    *   *hoşt* (interjection for animals): Specific. ~5-6.
+    *   *bıçak* (knife): Object. Early. ~3-4.
+    *   *sıkı* (tight): Adjective. Early. ~3-4.
+    *   *güneş* (sun): Nature. Very early. ~2-3.
+    *   *pat* (sound): Onomatopoeia. Very early. ~1-2.
+    *   *bebek* (baby): Very early. ~1-2.
+    *   *değer* (value): Abstract. Mid/Late. ~8-10.
+    *   *çırp* (sound/action): Onomatopoeia/Verb. Early. ~4-5.
+    *   *cesaretsizlik* (cowardice): Abstract noun. Late. ~12-14.
+    *   *tam* (full/exact): Very common. Early. ~2-3.
+    *   *yumurta* (egg): Food. Very early. ~2-3.
+    *   *ihtiyar* (old person): Formal/Old-fashioned. Mid. ~8-10.
+    *   *sakin* (calm): Emotion. Early/Mid. ~4-5.
+    *   *çat* (sound): Onomatopoeia. Early. ~3-4.
+    *   *pirinç* (rice): Food. Early. ~3-4.
+    *   *uzay* (space): Concept. School age. ~6-8.
+    *   *kirpi* (hedgehog): Animal. Early. ~3-4.
+    *   *kıvrak* (agile/nimble): Descriptive. Mid. ~8-10.
+    *   *oval* (oval): Shape. School age. ~5-6.
+    *   *inanılmaz* (incredible): Common adjective. Mid. ~6-8.
+    *   *zıp* (sound): Onomatopoeia. Very early. ~1-2.
+    *   *çatlak* (crack): Object/State. Early/Mid. ~4-5.
+    *   *acıyor* (it hurts): Sensation. Very early. ~2-3.
+    *   *şaşırtıcı* (surprising): Adjective. Mid. ~7-9.
+    *   *çattı* (hit/arrived): Verb. Early. ~3-4.
+    *   *birinci* (first): Number/Order. Early. ~3-4.
+    *   *gürültü* (noise): Common. Early. ~3-4.
+    *   *pırt* (sound): Onomatopoeia. Early. ~3-4.
+    *   *yapışkan* (sticky): Property. Early/Mid. ~4-5.
+    *   *afet* (disaster): Concept. Mid/Late. ~8-10.
+    *   *alt* (bottom): Position. Very early. ~2-3.
+    *   *karanlık* (dark): Concept. Early. ~3-4.
+    *   *falaka* (bastinado/punishment): Cultural/Historical. Mid/Late. ~10-12.
+    *   *emlakçı* (realtor): Profession. Mid. ~8-10.
+    *   *boşa* (in vain): Abstract. Mid. ~9-11.
+    *   *pırlanta* (diamond): Object. Mid. ~6-8.
+    *   *jön* (young actor/lead): Specific term. Late. ~14-16.
+    *   *fırladı* (thrown/jumped): Verb. Early. ~3-4.
+    *   *sus* (quiet): Command. Very early. ~2-3.
+    *   *mini* (mini): Loanword/Common. Early. ~4-5.
+    *   *tombul* (chubby): Adjective. Early. ~3-4.
+    *   *kokarca* (skunk): Animal. Mid. ~6-8.
+    *   *zonkluyor* (throbbing): Specific sensation. Mid/Late. ~10-12.
+    *   *vızıltı* (buzzing): Sound. Mid. ~5-7.
+    *   *gel* (come): Verb. Very early. ~1-2.
+    *   *mas* (fairy): Literary/Folklore. Mid. ~6-8.
+    *   *rahat* (comfortable): State. Early/Mid. ~4-5.
+    *   *gir* (enter): Verb. Early. ~3-4.
+    *   *kıvrım* (curve/fold): Noun. Mid. ~8-10.
+    *   *görüntü* (image/view): Abstract/Technical. Mid. ~7-9.
+    *   *aşırı* (excessive): Adverb/Adj. Mid. ~6-8.
+    *   *hızlı* (fast): Adjective. Early. ~3-4.
+    *   *gezi* (trip): Noun. Early/Mid. ~5-6.
+    *   *patlayacak* (will explode): Verb form. Mid. ~6-8.
+    *   *sivrisinek* (mosquito): Animal. Early. ~3-4.
+    *   *kavga* (fight): Concept. Early. ~4-5.
+    *   *yağmur* (rain): Nature. Very early. ~2-3.
+    *   *arsa* (plot of land): Legal/Real estate. Late. ~12-14.
+    *   *hop* (interjection): Early. ~3-4.
+    *   *horluyor* (snoring): Action. Mid. ~5-7.
+    *   *çörek* (pastry): Food. Early/Mid. ~4-5.
+    *   *gelecek* (future): Concept. Mid. ~6-8.
+    *   *gümbür* (boom sound): Onomatopoeia. Early. ~3-4.
+    *   *çatal* (fork): Object. Very early. ~2-3.
+    *   *sonsuz* (infinite): Math/Abstract. Late. ~10-12.
+    *   *melek* (angel): Concept. Early/Mid. ~4-5.
+    *   *bayağı* (common/vulgar): Adjective. Mid. ~8-10.
+    *   *aktarım* (transfer): Technical. Late. ~14-16.
+    *   *patlayıcı* (explosive): Noun/Adj. Mid. ~8-10.
+    *   *sıcaklık* (temperature): Scientific. Mid. ~7-9.
+    *   *ayıp* (shame): Moral concept. Early/Mid. ~5-6.
+    *   *fısır* (whisper sound): Onomatopoeia. Mid. ~5-6.
+    *   *koy* (put): Verb. Very early. ~2-3.
+    *   *kıymık* (splinter): Object. Mid. ~6-8.
+    *   *sihirli* (magical): Adjective. Early/Mid. ~5-6.
+    *   *suçlu* (guilty): Legal/Moral. Mid. ~7-9.
+    *   *dik* (steep/upright): Adjective. Mid. ~6-8.
+    *   *farz* (obligatory/religious): Religious/Formal. Late. ~12-14.
+    *   *beden* (body): Formal for "vücut". Mid. ~6-8.
+    *   *salak* (idiot): Slang/Insult. Early/Mid. ~5-6.
+    *   *gümüş* (silver): Material. Early/Mid. ~4-5.
+    *   *titriyor* (shivering): Verb. Mid. ~6-8.
+    *   *yüksek* (high): Adjective. Early. ~3-4.
+    *   *epey* (quite/a lot): Adverb. Mid. ~7-9.
+    *   *cılız* (frail): Adjective. Mid. ~8-10.
+    *   *korkunç* (terrible): Adjective. Mid. ~6-8.
+    *   *sivri* (sharp/pointed): Adjective. Early/Mid. ~4-5.
+    *   *amirlik* (commandership): Bureaucratic. Late. ~14-16.
+    *   *pürüz* (roughness/flaw): Abstract/Physical. Late. ~12-14.
+    *   *çabuk* (quick): Adverb. Early. ~3-4.
+    *   *gaf* (blunder): Formal/Idiomatic. Late. ~14-16.
+    *   *şeker* (sugar): Food. Very early. ~2-3.
+    *   *uçtu* (flew): Verb. Early. ~2-3.
+    *   *doğal* (natural): Adjective. Mid. ~7-9.
+    *   *pörçük* (bristle): Specific. Late. ~12-14.
+    *   *şarkı* (song): Very early. ~2-3.
+    *   *zarar* (harm): Concept. Early/Mid. ~5-6.
+    *   *hâlâ* (still): Adverb. Mid. ~6-8.
+    *   *uçurmak* (to fly something): Verb. Early/Mid. ~4-5.
+    *   *rüya* (dream): Concept. Early/Mid. ~4-5.
+    *   *bira* (beer): Object (known but restricted). Early/Mid. ~5-6.
+    *   *cimri* (stingy): Trait. Mid. ~7-9.
+    *   *güç* (power/difficulty): Abstract. Mid. ~7-9.
+    *   *katil* (murderer): Noun. Mid. ~8-10.
+    *   *at* (horse/throw): Verb/Noun. Very early. ~1-2.
+    *   *fani* (mortal): Philosophical/Religious. Late. ~14-16.
+    *   *doktora* (doctorate): Education. Late. ~16-18.
+    *   *canavar* (monster): Concept. Early. ~3-4.
+    *   *ceza* (punishment): Concept. Early/Mid. ~5-6.
+    *   *miyav* (meow): Sound. Very early. ~1-2.
+    *   *eksik* (missing): Adjective. Early. ~3-4.
+    *   *keskin* (sharp): Adjective. Mid. ~6-8.
+    *   *meme* (breast): Body part. Early. ~2-3.
+    *   *merhamet* (mercy): Abstract. Mid/Late. ~10-12.
+    *   *sıradan* (ordinary): Adjective. Mid. ~8-10.
+    *   *tırtıklı* (serrated): Adjective. Mid. ~8-10.
+    *   *kuzey* (north): Direction. School age. ~5-6.
+    *   *tık* (sound): Onomatopoeia. Early. ~3-4.
+    *   *bas* (press): Verb. Early. ~3-4.
+    *   *ara* (search/between): Verb/Prep. Early. ~3-4.
+    *   *tıkandı* (clogged): Verb. Mid. ~6-8.
+    *   *delilik* (madness): Abstract. Mid. ~8-10.
+    *   *arka* (back): Position. Very early. ~2-3.
+    *   *büro* (office): Place. Mid. ~7-9.
+    *   *kutsal* (holy): Religious. Mid. ~8-10.
+    *   *pekala* (okay/very well): Adverb. Mid. ~6-8.
+    *   *tuz* (salt): Food. Very early. ~2-3.
+    *   *sağlam* (solid/healthy): Adjective. Early/Mid. ~4-5.
+    *   *geç* (late/pass): Verb/Adj. Early. ~3-4.
+    *   *zikzak* (zigzag): Shape/Pattern. Mid. ~6-8.
+    *   *sıkışık* (crowded/tight): Adjective. Mid. ~6-8.
+    *   *ağır* (heavy): Adjective. Early. ~3-4.
+
+3.  **Refine Ratings:**
+    I need to ensure consistency with the previous batches (1-19 scale).
+    1-3: Baby/Toddler words (body parts, basic verbs, immediate family, basic foods).
+    4-6: Early Childhood (colors, animals, common objects, basic emotions).
+    7-9: School Age (abstract concepts, specific professions, slightly complex adjectives).
+    10-12: Late Childhood/Early Teen (more abstract, specific cultural terms).
+    13-15: Teen/Young Adult (specialized vocabulary, formal terms).
+    16-19: Adult/Academic (highly specialized, archaic, bureaucratic).
+
+    *   *incelik*: 11 (Abstract quality)
+    *   *zırh*: 9 (Historical/Game)
+    *   *gereksinim*: 15 (Formal synonym for ihtiyaç)
+    *   *kapat*: 2 (Basic verb)
+    *   *folklor*: 12 (School subject)
+    *   *zayıf*: 3 (Common adj)
+    *   *düdük*: 4 (Toy/Object)
+    *   *alım*: 13 (Abstract charm)
+    *   *sürtük*: 10 (Insult, heard early but meaning understood later)
+    *   *alabora*: 14 (Nautical)
+    *   *metal*: 7 (Science)
+    *   *çaydanlık*: 3 (Household)
+    *   *yumuşakça*: 6 (Adverb form)
+    *   *kırt*: 5 (Sound)
+    *   *güney*: 5 (Direction)
+    *   *çarptık*: 3 (Verb)
+    *   *sahi*: 6 (Conversational)
+    *   *siyah*: 2 (Color)
+    *   *hoşt*: 7 (Animal call)
+    *   *bıçak*: 3 (Object)
+    *   *sıkı*: 3 (Adj)
+    *   *güneş*: 2 (Nature)
+    *   *pat*: 1 (Sound)
+    *   *bebek*: 1 (Person)
+    *   *değer*: 9 (Abstract)
+    *   *çırp*: 5 (Sound/Action)
+    *   *cesaretsizlik*: 14 (Abstract noun)
+    *   *tam*: 2 (Adj)
+    *   *yumurta*: 2 (Food)
+    *   *ihtiyar*: 10 (Old fashioned)
+    *   *sakin*: 4 (Emotion)
+    *   *çat*: 4 (Sound)
+    *   *pirinç*: 3 (Food)
+    *   *uzay*: 7 (Science)
+    *   *kirpi*: 3 (Animal)
+    *   *kıvrak*: 11 (Descriptive)
+    *   *oval*: 6 (Shape)
+    *   *inanılmaz*: 7 (Common adj)
+    *   *zıp*: 1 (Sound)
+    *   *çatlak*: 5 (Object state)
+    *   *acıyor*: 2 (Sensation)
+    *   *şaşırtıcı*: 8 (Adj)
+    *   *çattı*: 3 (Verb)
+    *   *birinci*: 3 (Number)
+    *   *gürültü*: 4 (Sound)
+    *   *pırt*: 4 (Sound)
+    *   *yapışkan*: 5 (Property)
+    *   *afet*: 10 (Disaster)
+    *   *alt*: 2 (Position)
+    *   *karanlık*: 4 (Concept)
+    *   *falaka*: 12 (Cultural punishment)
+    *   *emlakçı*: 11 (Profession)
+    *   *boşa*: 10 (Abstract)
+    *   *pırlanta*: 8 (Jewelry)
+    *   *jön*: 15 (Theater/Film term)
+    *   *fırladı*: 3 (Verb)
+    *   *sus*: 2 (Command)
+    *   *mini*: 5 (Loanword)
+    *   *tombul*: 4 (Adj)
+    *   *kokarca*: 8 (Animal)
+    *   *zonkluyor*: 12 (Specific pain)
+    *   *vızıltı*: 7 (Sound)
+    *   *gel*: 1 (Verb)
+    *   *mas*: 8 (Fairy tale)
+    *   *rahat*: 5 (State)
+    *   *gir*: 3 (Verb)
+    *   *kıvrım*: 10 (Shape/Detail)
+    *   *görüntü*: 8 (Image)
+    *   *aşırı*: 7 (Adverb)
+    *   *hızlı*: 3 (Adj)
+    *   *gezi*: 6 (Trip)
+    *   *patlayacak*: 7 (Verb form)
+    *   *sivrisinek*: 3 (Animal)
+    *   *kavga*: 5 (Concept)
+    *   *yağmur*: 2 (Nature)
+    *   *arsa*: 13 (Legal/Real Estate)
+    *   *hop*: 4 (Interjection)
+    *   *horluyor*: 8 (Action)
+    *   *çörek*: 5 (Food)
+    *   *gelecek*: 7 (Time concept)
+    *   *gümbür*: 5 (Sound)
+    *   *çatal*: 2 (Object)
+    *   *sonsuz*: 11 (Math/Abstract)
+    *   *melek*: 5 (Concept)
+    *   *bayağı*: 9 (Adj)
+    *   *aktarım*: 15 (Technical)
+    *   *patlayıcı*: 10 (Object/Adj)
+    *   *sıcaklık*: 8 (Science)
+    *   *ayıp*: 6 (Moral)
+    *   *fısır*: 6 (Sound)
+    *   *koy*: 2 (Verb)
+    *   *kıymık*: 8 (Object)
+    *   *sihirli*: 6 (Adj)
+    *   *suçlu*: 8 (Legal/Moral)
+    *   *dik*: 7 (Adj)
+    *   *farz*: 14 (Religious)
+    *   *beden*: 7 (Formal body)
+    *   *salak*: 6 (Insult)
+    *   *gümüş*: 5 (Material)
+    *   *titriyor*: 8 (Verb)
+    *   *yüksek*: 3 (Adj)
+    *   *epey*: 8 (Adverb)
+    *   *cılız*: 10 (Adj)
+    *   *korkunç*: 7 (Adj)
+    *   *sivri*: 5 (Adj)
+    *   *amirlik*: 16 (Bureaucratic)
+    *   *pürüz*: 13 (Abstract/Physical flaw)
+    *   *çabuk*: 3 (Adverb)
+    *   *gaf*: 15 (Idiomatic/Formal)
+    *   *şeker*: 2 (Food)
+    *   *uçtu*: 2 (Verb)
+    *   *doğal*: 8 (Adj)
+    *   *pörçük*: 14 (Specific)
+    *   *şarkı*: 2 (Concept)
+    *   *zarar*: 6 (Concept)
+    *   *hâlâ*: 7 (Adverb)
+    *   *uçurmak*: 5 (Verb)
+    *   *rüya*: 5 (Concept)
+    *   *bira*: 6 (Object - known early but context later)
+    *   *cimri*: 9 (Trait)
+    *   *güç*: 8 (Abstract)
+    *   *katil*: 10 (Noun)
+    *   *at*: 1 (Verb/Animal)
+    *   *fani*: 16 (Philosophical)
+    *   *doktora*: 17 (Education)
+    *   *canavar*: 4 (Concept)
+    *   *ceza*: 6 (Concept)
+    *   *miyav*: 1 (Sound)
+    *   *eksik*: 3 (Adj)
+    *   *keskin*: 8 (Adj)
+    *   *meme*: 2 (Body)
+    *   *merhamet*: 11 (Abstract)
+    *   *sıradan*: 9 (Adj)
+    *   *tırtıklı*: 10 (Adj)
+    *   *kuzey*: 5 (Direction)
+    *   *tık*: 3 (Sound)
+    *   *bas*: 3 (Verb)
+    *   *ara*: 3 (Verb)
+    *   *tıkandı*: 7 (Verb)
+    *   *delilik*: 9 (Abstract)
+    *   *arka*: 2 (Position)
+    *   *büro*: 9 (Place)
+    *   *kutsal*: 10 (Religious)
+    *   *pekala*: 7 (Adverb)
+    *   *tuz*: 2 (Food)
+    *   *sağlam*: 5 (Adj)
+    *   *geç*: 3 (Verb/Adj)
+    *   *zikzak*: 7 (Shape)
+    *   *sıkışık*: 7 (Adj)
+    *   *ağır*: 3 (Adj)
+
+4.  **Final Review:** Check JSON format and ensure all words are covered.
+    The list is long, need to be careful not to miss any.
+    Count: 176 words approximately.
+    I will construct the JSON carefully.
+
+    One correction: "muck" in the previous batch was rated 19, which is correct as it's English/not Turkish. Here all words seem Turkish.
+    "pörçük" is quite specific (bristle/stubble), likely late.
+    "gereksinim" is definitely later than "ihtiyaç".
+    "doktora" (PhD) is late, "doktor" (doctor) is early.
+    "amirlik" is bureaucratic.
+    "fani" is religious/philosophical.
+
+    Let's assemble the JSON.
+
+    Wait, I need to make sure I don't miss any words from the input list.
+    Input list count:
+    1. incelik
+    2. zırh
+    3. gereksinim
+    4. kapat
+    5. folklor
+    6. zayıf
+    7. düdük
+    8. alım
+    9. sürtük
+    10. alabora
+    11. metal
+    12. çaydanlık
+    13. yumuşakça
+    14. kırt
+    15. güney
+    16. çarptık
+    17. sahi
+    18. siyah
+    19. hoşt
+    20. bıçak
+    21. sıkı
+    22. güneş
+    23. pat
+    24. bebek
+    25. değer
+    26. çırp
+    27. cesaretsizlik
+    28. tam
+    29. yumurta
+    30. ihtiyar
+    31. sakin
+    32. çat
+    33. pirinç
+    34. uzay
+    35. kirpi
+    36. kıvrak
+    37. oval
+    38. inanılmaz
+    39. zıp
+    40. çatlak
+    41. acıyor
+    42. şaşırtıcı
+    43. çattı
+    44. birinci
+    45. gürültü
+    46. pırt
+    47. yapışkan
+    48. afet
+    49. alt
+    50. karanlık
+    51. falaka
+    52. emlakçı
+    53. boşa
+    54. pırlanta
+    55. jön
+    56. fırladı
+    57. sus
+    58. mini
+    59. tombul
+    60. kokarca
+    61. zonkluyor
+    62. vızıltı
+    63. gel
+    64. mas
+    65. rahat
+    66. gir
+    67. kıvrım
+    68. görüntü
+    69. aşırı
+    70. hızlı
+    71. gezi
+    72. patlayacak
+    73. sivrisinek
+    74. kavga
+    75. yağmur
+    76. arsa
+    77. hop
+    78. horluyor
+    79. çörek
+    80. gelecek
+    81. gümbür
+    82. çatal
+    83. sonsuz
+    84. melek
+    85. bayağı
+    86. aktarım
+    87. patlayıcı
+    88. sıcaklık
+    89. ayıp
+    90. fısır
+    91. koy
+    92. kıymık
+    93. sihirli
+    94. suçlu
+    95. dik
+    96. farz
+    97. beden
+    98. salak
+    99. gümüş
+    100. titriyor
+    101. yüksek
+    102. epey
+    103. cılız
+    104. korkunç
+    105. sivri
+    106. amirlik
+    107. pürüz
+    108. çabuk
+    109. gaf
+    110. şeker
+    111. uçtu
+    112. doğal
+    113. pörçük
+    114. şarkı
+    115. zarar
+    116. hâlâ
+    117. uçurmak
+    118. rüya
+    119. bira
+    120. cimri
+    121. güç
+    122. katil
+    123. at
+    124. fani
+    125. doktora
+    126. canavar
+    127. ceza
+    128. miyav
+    129. eksik
+    130. keskin
+    131. meme
+    132. merhamet
+    133. sıradan
+    134. tırtıklı
+    135. kuzey
+    136. tık
+    137. bas
+    138. ara
+    139. tıkandı
+    140. delilik
+    141. arka
+    142. büro
+    143. kutsal
+    144. pekala
+    145. tuz
+    146. sağlam
+    147. geç
+    148. zikzak
+    149. sıkışık
+    150. ağır
+
+    Okay, 150 words. I will generate the JSON now.
+
+    Double Check on some ratings:
+    "sürtük" (AoA 10): It's an insult, kids hear it early but might not understand the full weight until later. 10 seems reasonable for "understood".
+    "jön" (AoA 15): Specific theater/cinema term.
+    "doktora" (AoA 17): PhD degree.
+    "fani" (AoA 16): Religious/Philosophical.
+    "gereksinim" (AoA 15): Formal word.
+    "mas" (AoA 8): Fairy, known through stories.
+    "bira" (AoA 6): Kids know the word even if they don't drink.
+    "meme" (AoA 2): Body part, very early.
+    "at" (AoA 1): Verb (throw) or Horse. Both very early.
+    "gel" (AoA 1): Basic verb.
+    "pat" (AoA 1): Sound.
+
+    Looks consistent.
+
+    Format: JSON list of objects.
+    Keys: "Word", "AoA".
+    AoA: Integer 1-19.
+
+    Let's write it.
+</think>
+
+[
+  {"Word": "incelik", "AoA": 11},
+  {"Word": "zırh", "AoA": 9},
+  {"Word": "gereksinim", "AoA": 15},
+  {"Word": "kapat", "AoA": 2},
+  {"Word": "folklor", "AoA": 12},
+  {"Word": "zayıf", "AoA": 3},
+  {"Word": "düdük", "AoA": 4},
+  {"Word": "alım", "AoA": 13},
+  {"Word": "sürtük", "AoA": 10},
+  {"Word": "alabora", "AoA": 14},
+  {"Word": "metal", "AoA": 7},
+  {"Word": "çaydanlık", "AoA": 3},
+  {"Word": "yumuşakça", "AoA": 6},
+  {"Word": "kırt", "AoA": 5},
+  {"Word": "güney", "AoA": 5},
+  {"Word": "çarptık", "AoA": 3},
+  {"Word": "sahi", "AoA": 6},
+  {"Word": "siyah", "AoA": 2},
+  {"Word": "hoşt", "AoA": 7},
+  {"Word": "bıçak", "AoA": 3},
+  {"Word": "sıkı", "AoA": 3},
+  {"Word": "güneş", "AoA": 2},
+  {"Word": "pat", "AoA": 1},
+  {"Word": "bebek", "AoA": 1},
+  {"Word": "değer", "AoA": 9},
+  {"Word": "çırp", "AoA": 5},
+  {"Word": "cesaretsizlik", "AoA": 14},
+  {"Word": "tam", "AoA": 2},
+  {"Word": "yumurta", "AoA": 2},
+  {"Word": "ihtiyar", "AoA": 10},
+  {"Word": "sakin", "AoA": 4},
+  {"Word": "çat", "AoA": 4},
+  {"Word": "pirinç", "AoA": 3},
+  {"Word": "uzay", "AoA": 7},
+  {"Word": "kirpi", "AoA": 3},
+  {"Word": "kıvrak", "AoA": 11},
+  {"Word": "oval", "AoA": 6},
+  {"Word": "inanılmaz", "AoA": 7},
+  {"Word": "zıp", "AoA": 1},
+  {"Word": "çatlak", "AoA": 5},
+  {"Word": "acıyor", "AoA": 2},
+  {"Word": "şaşırtıcı", "AoA": 8},
+  {"Word": "çattı", "AoA": 3},
+  {"Word": "birinci", "AoA": 3},
+  {"Word": "gürültü", "AoA": 4},
+  {"Word": "pırt", "AoA": 4},
+  {"Word": "yapışkan", "AoA": 5},
+  {"Word": "afet", "AoA": 10},
+  {"Word": "alt", "AoA": 2},
+  {"Word": "karanlık", "AoA": 4},
+  {"Word": "falaka", "AoA": 12},
+  {"Word": "emlakçı", "AoA": 11},
+  {"Word": "boşa", "AoA": 10},
+  {"Word": "pırlanta", "AoA": 8},
+  {"Word": "jön", "AoA": 15},
+  {"Word": "fırladı", "AoA": 3},
+  {"Word": "sus", "AoA": 2},
+  {"Word": "mini", "AoA": 5},
+  {"Word": "tombul", "AoA": 4},
+  {"Word": "kokarca", "AoA": 8},
+  {"Word": "zonkluyor", "AoA": 12},
+  {"Word": "vızıltı", "AoA": 7},
+  {"Word": "gel", "AoA": 1},
+  {"Word": "mas", "AoA": 8},
+  {"Word": "rahat", "AoA": 5},
+  {"Word": "gir", "AoA": 3},
+  {"Word": "kıvrım", "AoA": 10},
+  {"Word": "görüntü", "AoA": 8},
+  {"Word": "aşırı", "AoA": 7},
+  {"Word": "hızlı", "AoA": 3},
+  {"Word": "gezi", "AoA": 6},
+  {"Word": "patlayacak", "AoA": 7},
+  {"Word": "sivrisinek", "AoA": 3},
+  {"Word": "kavga", "AoA": 5},
+  {"Word": "yağmur", "AoA": 2},
+  {"Word": "arsa", "AoA": 13},
+  {"Word": "hop", "AoA": 4},
+  {"Word": "horluyor", "AoA": 8},
+  {"Word": "çörek", "AoA": 5},
+  {"Word": "gelecek", "AoA": 7},
+  {"Word": "gümbür", "AoA": 5},
+  {"Word": "çatal", "AoA": 2},
+  {"Word": "sonsuz", "AoA": 11},
+  {"Word": "melek", "AoA": 5},
+  {"Word": "bayağı", "AoA": 9},
+  {"Word": "aktarım", "AoA": 15},
+  {"Word": "patlayıcı", "AoA": 10},
+  {"Word": "sıcaklık", "AoA": 8},
+  {"Word": "ayıp", "AoA": 6},
+  {"Word": "fısır", "AoA": 6},
+  {"Word": "koy", "AoA": 2},
+  {"Word": "kıymık", "AoA": 8},
+  {"Word": "sihirli", "AoA": 6},
+  {"Word": "suçlu", "AoA": 8},
+  {"Word": "dik", "AoA": 7},
+  {"Word": "farz", "AoA": 14},
+  {"Word": "beden", "AoA": 7},
+  {"Word": "salak", "AoA": 6},
+  {"Word": "gümüş", "AoA": 5},
+  {"Word": "titriyor", "AoA": 8},
+  {"Word": "yüksek", "AoA": 3},
+  {"Word": "epey", "AoA": 8},
+  {"Word": "cılız", "AoA": 10},
+  {"Word": "korkunç", "AoA": 7},
+  {"Word": "sivri", "AoA": 5},
+  {"Word": "amirlik", "AoA": 16},
+  {"Word": "pürüz", "AoA": 13},
+  {"Word": "çabuk", "AoA": 3},
+  {"Word": "gaf", "AoA": 15},
+  {"Word": "şeker", "AoA": 2},
+  {"Word": "uçtu", "AoA": 2},
+  {"Word": "doğal", "AoA": 8},
+  {"Word": "pörçük", "AoA": 14},
+  {"Word": "şarkı", "AoA": 2},
+  {"Word": "zarar", "AoA": 6},
+  {"Word": "hâlâ", "AoA": 7},
+  {"Word": "uçurmak", "AoA": 5},
+  {"Word": "rüya", "AoA": 5},
+  {"Word": "bira", "AoA": 6},
+  {"Word": "cimri", "AoA": 9},
+  {"Word": "güç", "AoA": 8},
+  {"Word": "katil", "AoA": 10},
+  {"Word": "at", "AoA": 1},
+  {"Word": "fani", "AoA": 16},
+  {"Word": "doktora", "AoA": 17},
+  {"Word": "canavar", "AoA": 4},
+  {"Word": "ceza", "AoA": 6},
+  {"Word": "miyav", "AoA": 1},
+  {"Word": "eksik", "AoA": 3},
+  {"Word": "keskin", "AoA": 8},
+  {"Word": "meme", "AoA": 2},
+  {"Word": "merhamet", "AoA": 11},
+  {"Word": "sıradan", "AoA": 9},
+  {"Word": "tırtıklı", "AoA": 10},
+  {"Word": "kuzey", "AoA": 5},
+  {"Word": "tık", "AoA": 3},
+  {"Word": "bas", "AoA": 3},
+  {"Word": "ara", "AoA": 3},
+  {"Word": "tıkandı", "AoA": 7},
+  {"Word": "delilik", "AoA": 9},
+  {"Word": "arka", "AoA": 2},
+  {"Word": "büro", "AoA": 9},
+  {"Word": "kutsal", "AoA": 10},
+  {"Word": "pekala", "AoA": 7},
+  {"Word": "tuz", "AoA": 2},
+  {"Word": "sağlam", "AoA": 5},
+  {"Word": "geç", "AoA": 3},
+  {"Word": "zikzak", "AoA": 7},
+  {"Word": "sıkışık", "AoA": 7},
+  {"Word": "ağır", "AoA": 3}
+]
+
+USER: eşey
+iktiza
+çalışkan
+neşeli
+kiraz
+korsan
+ek
+şükran
+törpü
+kuraklık
+akaç
+fidye
+esrarengiz
+yansıtıcı
+müktesebat
+rom
+şamandıra
+yapay
+olumsuz
+işçi
+tekerleme
+dalga
+sessiz
+haya
+yönetici
+sera
+medyum
+dilek
+lider
+mis
+hektar
+sivil
+talk
+şahıs
+amiral
+doğum
+sığa
+felsefe
+sevinç
+lanet
+mil
+ipek
+yazar
+olağan
+karate
+yolculuklar
+savaş
+zengin
+parite
+muhafaza
+nişanlı
+ast
+beyefendi
+hatun
+kaplan
+toksikolog
+kaya
+karton
+mevzuat
+taka
+ev
+bataklık
+rehber
+eten
+pratik
+zamk
+nitelik
+yaralı
+yaban
+okul
+boyut
+takip
+tokat
+tünel
+naif
+fikir
+saki
+vekil
+yanlış
+yarış
+kuka
+tercüman
+çete
+motosiklet
+niş
+herkes
+marul
+kırıcı
+hit
+kokpit
+hap
+yön
+ait
+sürekli
+seri
+ihya
+ofis
+antrenman
+tahmin
+hoş
+meclis
+bakalit
+kil
+ormancılık
+kaşan
+yaşlı
+suma
+silsile
+doğaüstü
+koltuk
+telefon
+yüksük
+mink
+mezalim
+kahve
+tedirgin
+gurur
+süit
+ala
+nan
+tesadüfen
+arazi
+plaket
+zor
+sunu
+cevap
+dönen
+logo
+kuşku
+velet
+kriminoloji
+düğün
+şerefe
+zürafa
+narin
+üzüm
+rehin
+merdane
+uğraş
+limon
+boya
+mama
+yuna
+elbiseli
+havuz
+şeftali
+saygılı
+lime
+idam
+soluk
+
+ASSISTANT: <think>The user wants me to rate Turkish words on a 1-19 scale for age of acquisition (AoA), where 1 means very early learned (early childhood) and 19 means very late learned (adulthood/higher education). I need to think about when a typical Turkish-speaking child would learn each word.
+
+Let me go through each word and rate it based on when it's typically acquired:
+
+1. eşey - sex/gender (biological term) - late, maybe 14-16
+2. iktiza - necessity/requirement (formal/old Turkish) - very late, 17-19
+3. çalışkan - hardworking - early, around 4-6
+4. neşeli - cheerful/happy - early, around 4-5
+5. kiraz - cherry - very early, 2-3
+6. korsan - pirate - early-mid, 5-7
+7. ek - addition/appendix - mid, 8-10
+8. şükran - gratitude (formal) - mid-late, 10-12
+9. törpü - file (tool) - mid, 8-10
+10. kuraklık - drought - mid, 8-10
+11. akaç - drain - late, 12-14
+12. fidye - ransom - late, 12-14
+13. esrarengiz - mysterious - mid-late, 10-12
+14. yansıtıcı - reflective - late, 14-16
+15. müktesebat - acquisitions/achievements (very formal/Ottoman) - very late, 18-19
+16. rom - rum - mid-late, 14-16
+17. şamandıra - buoy - late, 14-16
+18. yapay - artificial - mid, 8-10
+19. olumsuz - negative - mid, 8-10
+20. işçi - worker - early, 5-7
+
+
+21. tekerleme - tongue twister - mid, 8-10
+22. dalga - wave - early, 4-6
+23. sessiz - quiet/silent - very early, 3-4
+24. haya - shame/modesty (religious/formal) - mid-late, 10-12
+25. yönetici - manager/administrator - mid, 10-12
+26. sera - greenhouse - mid-late, 10-12
+27. medyum - medium (spiritual) - late, 14-16
+28. dilek - wish/petition - mid, 8-10
+29. lider - leader - mid, 8-10
+30. mis - fresh/new scent - mid, 8-10
+31. hektar - hectare - late, 12-14
+32. sivil - civilian - mid-late, 10-12
+33. talk - talc - late, 14-16
+34. şahıs - person (formal) - mid-late, 10-12
+35. amiral - admiral - mid-late, 10-12
+36. doğum - birth - early, 5-7
+37. sığa - shallow/cow (dialect) - late, 14-16
+38. felsefe - philosophy - late, 14-16
+39. sevinç - joy - early, 4-6
+40. lanet - curse - mid, 8-10
+41. mil - millimeter/milestone - mid, 8-10
+42. ipek - silk - mid, 8-10
+43. yazar - writer - early-mid, 6-8
+44. olağan - ordinary/normal - mid, 8-10
+45. karate - karate - mid, 8-10
+46. yolculuklar - journeys (plural) - mid, 8-10
+47. savaş - war - mid, 8-10
+48. zengin - rich - early, 5-7
+49. parite - parity (economic) - very late, 16-18
+50. muhafaza - protection/preservation (formal) - late, 14-16
+51. nişanlı - engaged - mid-late, 12-14
+52. ast - subordinate - late, 14-16
+53. beyefendi - gentleman (formal) - mid, 8-10
+54. hatun - lady (old Turkish) - late, 14-16
+55. kaplan - tiger - early, 4-6
+56. toksikolog - toxicologist - very late, 18-19
+57. kaya - rock - very early, 2-3
+58. karton - cardboard - early, 4-6
+59. mevzuat - legislation (formal) - very late, 16-18
+60. taka - small boat - late, 14-16
+61. ev - house - very early, 1-2
+62. bataklık - swamp - mid, 8-10
+63. rehber - guide - mid, 8-10
+64. eten - ethene (chemistry) - very late, 16-18
+65. pratik - practical - mid, 8-10
+66. zamk - glue - early-mid, 6-8
+67. nitelik - quality/attribute - mid-late, 10-12
+68. yaralı - wounded - mid, 8-10
+69. yaban - wild/foreign - late, 12-14
+70. okul - school - very early, 3-4
+71. boyut - dimension - late, 12-14
+72. takip - follow/track - mid, 8-10
+73. tokat - slap - mid, 8-10
+74. tünel - tunnel - mid, 8-10
+75. naif - naive - late, 14-16
+76. fikir - idea - mid, 8-10
+77. saki - cupbearer (old/poetic) - very late, 16-18
+78. vekil - representative/deputy - late, 14-16
+79. yanlış - wrong - very early, 3-4
+80. yarış - race/competition - early-mid, 6-8
+81. kuka - puppet - mid, 8-10
+82. tercüman - translator - mid-late, 10-12
+83. çete - gang - mid-late, 10-12
+84. motosiklet - motorcycle - mid, 8-10
+85. niş - niche - late, 14-16
+86. herkes - everyone - very early, 3-4
+87. marul - lettuce - early, 4-6
+88. kırıcı - offensive/breaker - mid, 8-10
+89. hit - hit (modern loanword) - mid, 8-10
+90. kokpit - cockpit - mid-late, 10-12
+91. hap - pill - mid, 8-10
+92. yön - direction - early, 5-7
+93. ait - belonging to - mid, 8-10
+94. sürekli - continuous - mid, 8-10
+95. seri - series/serial - mid, 8-10
+96. ihya - revival (religious/formal) - very late, 16-18
+97. ofis - office - mid, 8-10
+98. antrenman - training - mid, 8-10
+99. tahmin - guess/estimate - mid, 8-10
+100. hoş - pleasant - early, 4-6
+101. meclis - parliament/assembly - late, 12-14
+102. bakalit - bakelite - very late, 16-18
+103. kil - clay - mid, 8-10
+104. ormancılık - forestry - late, 14-16
+105. kaşan - Kashan (city) - late, 12-14
+106. yaşlı - old/elderly - early, 4-6
+107. suma - sumac - mid-late, 10-12
+108. silsile - chain/sequence (formal) - late, 14-16
+109. doğaüstü - supernatural - mid-late, 10-12
+110. koltuk - armchair/seat - early, 4-6
+111. telefon - telephone - very early, 3-4
+112. yüksük - thimble - late, 14-16
+113. mink - mink - late, 14-16
+114. mezalim - oppression (very formal/Ottoman) - very late, 18-19
+115. kahve - coffee - early, 4-6
+116. tedirgin - anxious - mid-late, 10-12
+117. gurur - pride - mid, 8-10
+118. süit - suite - late, 14-16
+119. ala - variegated/spotted - late, 14-16
+120. nan - nan (bread in some dialects) - mid, 8-10
+121. tesadüfen - coincidentally - late, 12-14
+122. arazi - land/terrain - mid-late, 10-12
+123. plaket - plaque - late, 14-16
+124. zor - difficult - very early, 3-4
+125. sunu - presentation - mid-late, 10-12
+126. cevap - answer - very early, 3-4
+127. dönen - rotating/returning - mid, 8-10
+128. logo - logo - mid, 8-10
+129. kuşku - doubt - mid-late, 10-12
+130. velet - kid/child (colloquial) - mid, 8-10
+131. kriminoloji - criminology - very late, 18-19
+132. düğün - wedding - early-mid, 6-8
+133. şerefe - cheers - mid, 8-10
+134. zürafa - giraffe - early, 4-6
+135. narin - delicate - mid-late, 10-12
+136. üzüm - grape - very early, 2-3
+137. rehin - hostage/pledge - late, 14-16
+138. merdane - roller - late, 14-16
+139. uğraş - occupation/hobby - mid-late, 10-12
+140. limon - lemon - very early, 2-3
+141. boya - paint - early, 4-6
+142. mama - baby food - very early, 1-2
+143. yuna - (unclear, possibly dialect) - late, 14-16
+144. elbiseli - dressed - mid, 8-10
+145. havuz - pool - early, 4-6
+146. şeftali - peach - early, 4-6
+147. saygılı - respectful - mid, 8-10
+148. lime - lime (fruit) - mid, 8-10
+149. idam - execution - late, 14-16
+150. soluk - breath/pale - mid-late, 10-12
+
+I should organize these ratings into a structured JSON format for clarity.
+</think>
+
+```json
+[
+  {"Word": "eşey", "AoA": 15},
+  {"Word": "iktiza", "AoA": 18},
+  {"Word": "çalışkan", "AoA": 5},
+  {"Word": "neşeli", "AoA": 5},
+  {"Word": "kiraz", "AoA": 3},
+  {"Word": "korsan", "AoA": 6},
+  {"Word": "ek", "AoA": 9},
+  {"Word": "şükran", "AoA": 11},
+  {"Word": "törpü", "AoA": 9},
+  {"Word": "kuraklık", "AoA": 9},
+  {"Word": "akaç", "AoA": 13},
+  {"Word": "fidye", "AoA": 13},
+  {"Word": "esrarengiz", "AoA": 11},
+  {"Word": "yansıtıcı", "AoA": 14},
+  {"Word": "müktesebat", "AoA": 19},
+  {"Word": "rom", "AoA": 15},
+  {"Word": "şamandıra", "AoA": 14},
+  {"Word": "yapay", "AoA": 9},
+  {"Word": "olumsuz", "AoA": 9},
+  {"Word": "işçi", "AoA": 6},
+  {"Word": "tekerleme", "AoA": 9},
+  {"Word": "dalga", "AoA": 5},
+  {"Word": "sessiz", "AoA": 4},
+  {"Word": "haya", "AoA": 11},
+  {"Word": "yönetici", "AoA": 10},
+  {"Word": "sera", "AoA": 11},
+  {"Word": "medyum", "AoA": 14},
+  {"Word": "dilek", "AoA": 9},
+  {"Word": "lider", "AoA": 9},
+  {"Word": "mis", "AoA": 9},
+  {"Word": "hektar", "AoA": 13},
+  {"Word": "sivil", "AoA": 11},
+  {"Word": "talk", "AoA": 14},
+  {"Word": "şahıs", "AoA": 11},
+  {"Word": "amiral", "AoA": 10},
+  {"Word": "doğum", "AoA": 6},
+  {"Word": "sığa", "AoA": 14},
+  {"Word": "felsefe", "AoA": 14},
+  {"Word": "sevinç", "AoA": 5},
+  {"Word": "lanet", "AoA": 9},
+  {"Word": "mil", "AoA": 9},
+  {"Word": "ipek", "AoA": 9},
+  {"Word": "yazar", "AoA": 7},
+  {"Word": "olağan", "AoA": 9},
+  {"Word": "karate", "AoA": 9},
+  {"Word": "yolculuklar", "AoA": 9},
+  {"Word": "savaş", "AoA": 9},
+  {"Word": "zengin", "AoA": 6},
+  {"Word": "parite", "AoA": 17},
+  {"Word": "muhafaza", "AoA": 14},
+  {"Word": "nişanlı", "AoA": 12},
+  {"Word": "ast", "AoA": 14},
+  {"Word": "beyefendi", "AoA": 9},
+  {"Word": "hatun", "AoA": 14},
+  {"Word": "kaplan", "AoA": 5},
+  {"Word": "toksikolog", "AoA": 18},
+  {"Word": "kaya", "AoA": 3},
+  {"Word": "karton", "AoA": 5},
+  {"Word": "mevzuat", "AoA": 17},
+  {"Word": "taka", "AoA": 14},
+  {"Word": "ev", "AoA": 2},
+  {"Word": "bataklık", "AoA": 9},
+  {"Word": "rehber", "AoA": 9},
+  {"Word": "eten", "AoA": 17},
+  {"Word": "pratik", "AoA": 9},
+  {"Word": "zamk", "AoA": 7},
+  {"Word": "nitelik", "AoA": 11},
+  {"Word": "yaralı", "AoA": 9},
+  {"Word": "yaban", "AoA": 12},
+  {"Word": "okul", "AoA": 4},
+  {"Word": "boyut", "AoA": 13},
+  {"Word": "takip", "AoA": 9},
+  {"Word": "tokat", "AoA": 9},
+  {"Word": "tünel", "AoA": 9},
+  {"Word": "naif", "AoA": 14},
+  {"Word": "fikir", "AoA": 9},
+  {"Word": "saki", "AoA": 17},
+  {"Word": "vekil", "AoA": 14},
+  {"Word": "yanlış", "AoA": 4},
+  {"Word": "yarış", "AoA": 7},
+  {"Word": "kuka", "AoA": 9},
+  {"Word": "tercüman", "AoA": 11},
+  {"Word": "çete", "AoA": 11},
+  {"Word": "motosiklet", "AoA": 9},
+  {"Word": "niş", "AoA": 14},
+  {"Word": "herkes", "AoA": 4},
+  {"Word": "marul", "AoA": 5},
+  {"Word": "kırıcı", "AoA": 9},
+  {"Word": "hit", "AoA": 9},
+  {"Word": "kokpit", "AoA": 11},
+  {"Word": "hap", "AoA": 9},
+  {"Word": "yön", "AoA": 6},
+  {"Word": "ait", "AoA": 9},
+  {"Word": "sürekli", "AoA": 9},
+  {"Word": "seri", "AoA": 9},
+  {"Word": "ihya", "AoA": 17},
+  {"Word": "ofis", "AoA": 9},
+  {"Word": "antrenman", "AoA": 9},
+  {"Word": "tahmin", "AoA": 9},
+  {"Word": "hoş", "AoA": 5},
+  {"Word": "meclis", "AoA": 12},
+  {"Word": "bakalit", "AoA": 17},
+  {"Word": "kil", "AoA": 9},
+  {"Word": "ormancılık", "AoA": 14},
+  {"Word": "kaşan", "AoA": 12},
+  {"Word": "yaşlı", "AoA": 5},
+  {"Word": "suma", "AoA": 11},
+  {"Word": "silsile", "AoA": 14},
+  {"Word": "doğaüstü", "AoA": 11},
+  {"Word": "koltuk", "AoA": 5},
+  {"Word": "telefon", "AoA": 4},
+  {"Word": "yüksük", "AoA": 14},
+  {"Word": "mink", "AoA": 14},
+  {"Word": "mezalim", "AoA": 19},
+  {"Word": "kahve", "AoA": 5},
+  {"Word": "tedirgin", "AoA": 11},
+  {"Word": "gurur", "AoA": 9},
+  {"Word": "süit", "AoA": 14},
+  {"Word": "ala", "AoA": 14},
+  {"Word": "nan", "AoA": 9},
+  {"Word": "tesadüfen", "AoA": 12},
+  {"Word": "arazi", "AoA": 11},
+  {"Word": "plaket", "AoA": 14},
+  {"Word": "zor", "AoA": 4},
+  {"Word": "sunu", "AoA": 11},
+  {"Word": "cevap", "AoA": 4},
+  {"Word": "dönen", "AoA": 9},
+  {"Word": "logo", "AoA": 9},
+  {"Word": "kuşku", "AoA": 11},
+  {"Word": "velet", "AoA": 9},
+  {"Word": "kriminoloji", "AoA": 18},
+  {"Word": "düğün", "AoA": 7},
+  {"Word": "şerefe", "AoA": 9},
+  {"Word": "zürafa", "AoA": 5},
+  {"Word": "narin", "AoA": 11},
+  {"Word": "üzüm", "AoA": 3},
+  {"Word": "rehin", "AoA": 14},
+  {"Word": "merdane", "AoA": 14},
+  {"Word": "uğraş", "AoA": 11},
+  {"Word": "limon", "AoA": 3},
+  {"Word": "boya", "AoA": 5},
+  {"Word": "mama", "AoA": 2},
+  {"Word": "yuna", "AoA": 14},
+  {"Word": "elbiseli", "AoA": 9},
+  {"Word": "havuz", "AoA": 5},
+  {"Word": "şeftali", "AoA": 5},
+  {"Word": "saygılı", "AoA": 9},
+  {"Word": "lime", "AoA": 9},
+  {"Word": "idam", "AoA": 14},
+  {"Word": "soluk", "AoA": 11}
+]
+USER: renk
+eyvah
+hendek
+sıcak
+sessizlik
+vahşice
+parıltısı
+blok
+tükürük
+pofuduk
+yüce
+parça
+evrak
+kıvrılıp
+cıvıl
+güçlü
+cik
+çiçek
+biri
+çırpınan
+allah
+çın
+uçak
+zil
+ajan
+dua
+buçuk
+ayı
+basımcılık
+fiş
+tıkmak
+zıkkım
+burun
+bariyer
+tıklım
+zıpkın
+dolaşım
+boşaltım
+usul
+çağlar
+sıfır
+gıcır
+anahtar
+pembe
+baharat
+pır
+patladı
+dede
+çatışma
+kırık
+zirve
+görkem
+korku
+yumuşak
+müthiş
+nefes
+biricik
+ayna
+pırıl
+annemin
+dem
+hal
+geriye
+gözlük
+kabarcık
+patlak
+patlatmak
+balon
+ön
+ilginç
+komik
+gezmek
+güzelsin
+toz
+yanak
+dikkatsizlik
+parlak
+dalgınlık
+çağlayan
+karşıya
+gaddarlık
+çırpıda
+burç
+pis
+kurt
+tıkılıp
+tuzak
+temiz
+çınlıyor
+boyunca
+topu
+çarpışmaya
+uçurumdan
+amaç
+bağırma
+cici
+vahim
+uçuşu
+geçen
+pırıltı
+gevşeklik
+tırnak
+tıkır
+bacak
+bir
+enkaz
+aç
+dram
+yukarı
+yavaş
+gen
+eğitmenlik
+ses
+dışı
+dondurucu
+bangır
+geçmiş
+fener
+tehlikeli
+çığlık
+hain
+vahşet
+göl
+kelime
+çirkin
+sahte
+sık
+patlama
+kılıç
+hav
+vız
+gümbürtü
+çeşme
+boncuk
+uzam
+muhteşem
+şişman
+dadı
+makas
+cam
+çilek
+cüce
+hart
+adaptasyon
+ince
+zıpla
+tomurcuk
+arada
+kapalı
+darı
+
+ASSISTANT: <think>Thinking Process:
+
+1.  **Analyze the Request:**
+    *   Task: Rate a list of Turkish words based on their Age of Acquisition (AoA).
+    *   Scale: 1 to 19 (1 = very early learned, 19 = very late learned/adulthood/higher education).
+    *   Language: Turkish (native speaker perspective).
+    *   Output Format: JSON object list (e.g., `[{"Word": "...", "AoA": ...}, ...]`).
+    *   Input: A list of Turkish words.
+
+2.  **Analyze the Input Words:**
+    *   I need to go through each word and estimate when a typical Turkish-speaking child/person would learn it.
+    *   *Early (1-5):* Basic body parts, family, common objects, simple verbs, colors, numbers, basic emotions.
+    *   *Middle (6-10):* School-related, abstract concepts, less common objects, specific actions, compound words.
+    *   *Late (11-19):* Academic, technical, archaic, specific professional terms, complex abstract nouns, literary words.
+
+3.  **Evaluate Each Word (Mental Draft):**
+
+    *   renk: 2 (Color)
+    *   eyvah: 5 (Oh no/Alas, common exclamation)
+    *   hendek: 10 (Trench, historical/military)
+    *   sıcak: 2 (Hot)
+    *   sessizlik: 5 (Silence)
+    *   vahşice: 14 (Savagely, literary/intense)
+    *   parıltısı: 9 (Its glitter/shine)
+    *   blok: 7 (Block/Building block)
+    *   tükürük: 6 (Saliva, bodily function)
+    *   pofuduk: 4 (Chubby/Fluffy, cute word for kids)
+    *   yüce: 11 (Sublime/High, often religious/formal)
+    *   parça: 5 (Piece)
+    *   evrak: 12 (Documents, bureaucratic)
+    *   kıvrılıp: 8 (Curling up, verb form)
+    *   cıvıl: 7 (Chirping, sound word)
+    *   güçlü: 4 (Strong)
+    *   cik: 3 (Peep sound, chick)
+    *   çiçek: 1 (Flower)
+    *   biri: 2 (Someone/One)
+    *   çırpınan: 9 (Writhing/Struggling, participle)
+    *   allah: 3 (God, very common early)
+    *   çın: 12 (Ring/Resonance, poetic)
+    *   uçak: 2 (Airplane)
+    *   zil: 4 (Bell)
+    *   ajan: 9 (Agent/Spy)
+    *   dua: 5 (Prayer)
+    *   buçuk: 4 (Half, numbers)
+    *   ayı: 2 (Bear)
+    *   basımcılık: 13 (Printing profession)
+    *   fiş: 6 (Plug/Receipt)
+    *   tıkmak: 5 (To stuff/cram)
+    *   zıkkım: 10 (Poisonous plant/Junk, colloquial)
+    *   burun: 1 (Nose)
+    *   bariyer: 11 (Barrier, technical/traffic)
+    *   tıklım: 8 (Packed/Crowded, colloquial)
+    *   zıpkın: 9 (Harpoon/Spear)
+    *   dolaşım: 12 (Circulation, biology)
+    *   boşaltım: 12 (Excretion/Discharge, biology/formal)
+    *   usul: 10 (Method/Style, formal)
+    *   çağlar: 8 (Ages/Eras or Calls)
+    *   sıfır: 3 (Zero)
+    *   gıcır: 6 (Squeaky/Clean, colloquial)
+    *   anahtar: 4 (Key)
+    *   pembe: 2 (Pink)
+    *   baharat: 5 (Spice)
+    *   pır: 7 (Flutter sound)
+    *   patladı: 4 (Exploded/Popped)
+    *   dede: 1 (Grandpa)
+    *   çatışma: 9 (Conflict/Clash)
+    *   kırık: 4 (Broken)
+    *   zirve: 10 (Peak/Summit)
+    *   görkem: 11 (Splendor, literary)
+    *   korku: 4 (Fear)
+    *   yumuşak: 3 (Soft)
+    *   müthiş: 7 (Awesome/Terrible)
+    *   nefes: 4 (Breath)
+    *   biricik: 6 (Unique/Only one)
+    *   ayna: 2 (Mirror)
+    *   pırıl: 7 (Bright/Shiny)
+    *   annemin: 1 (My mother's)
+    *   dem: 11 (Time/Steep, poetic)
+    *   hal: 6 (State/Condition or Carpet)
+    *   geriye: 3 (Backwards)
+    *   gözlük: 3 (Glasses)
+    *   kabarcık: 5 (Bubble/Blister)
+    *   patlak: 6 (Burst/Leaky)
+    *   patlatmak: 5 (To explode/pop)
+    *   balon: 2 (Balloon)
+    *   ön: 2 (Front)
+    *   ilginç: 6 (Interesting)
+    *   komik: 4 (Funny)
+    *   gezmek: 3 (To walk/travel)
+    *   güzelsin: 3 (You are beautiful)
+    *   toz: 3 (Dust)
+    *   yanak: 2 (Cheek)
+    *   dikkatsizlik: 8 (Carelessness)
+    *   parlak: 5 (Bright/Shiny)
+    *   dalgınlık: 10 (Absent-mindedness)
+    *   çağlayan: 9 (Waterfall/Flowing)
+    *   karşıya: 4 (To the opposite side)
+    *   gaddarlık: 11 (Cruelty)
+    *   çırpıda: 12 (In a jiffy/While whisking, idiomatic)
+    *   burç: 10 (Zodiac sign/Tower)
+    *   pis: 3 (Dirty)
+    *   kurt: 4 (Wolf)
+    *   tıkılıp: 8 (Getting stuck)
+    *   tuzak: 7 (Trap)
+    *   temiz: 2 (Clean)
+    *   çınlıyor: 8 (Resonating/Ringing)
+    *   boyunca: 6 (Along)
+    *   topu: 3 (The ball/All of it)
+    *   çarpışmaya: 9 (To collide)
+    *   uçurumdan: 8 (From the cliff)
+    *   amaç: 7 (Purpose)
+    *   bağırma: 4 (Don't shout/Shouting)
+    *   cici: 2 (Nice/Cute)
+    *   vahim: 14 (Grave/Serious, formal)
+    *   uçuşu: 7 (Its flight)
+    *   geçen: 5 (Passing/Last)
+    *   pırıltı: 9 (Glimmer)
+    *   gevşeklik: 10 (Looseness/Relaxation)
+    *   tırnak: 3 (Nail/Claw)
+    *   tıkır: 6 (Click sound/Working order)
+    *   bacak: 2 (Leg)
+    *   bir: 1 (One)
+    *   enkaz: 10 (Rubble/Wreckage, news/disaster)
+    *   aç: 2 (Hungry/Open)
+    *   dram: 9 (Drama)
+    *   yukarı: 2 (Up)
+    *   yavaş: 3 (Slow)
+    *   gen: 11 (Gene, biology)
+    *   eğitmenlik: 12 (Instructorship, profession)
+    *   ses: 2 (Sound/Voice)
+    *   dışı: 5 (Its outside)
+    *   dondurucu: 8 (Freezing)
+    *   bangır: 7 (Loudly, colloquial)
+    *   geçmiş: 5 (Past)
+    *   fener: 5 (Lantern/Headlight)
+    *   tehlikeli: 6 (Dangerous)
+    *   çığlık: 6 (Scream)
+    *   hain: 8 (Traitor)
+    *   vahşet: 12 (Savagery/Atrocity)
+    *   göl: 3 (Lake)
+    *   kelime: 4 (Word)
+    *   çirkin: 3 (Ugly)
+    *   sahte: 8 (Fake/Counterfeit)
+    *   sık: 4 (Tight/Frequent)
+    *   patlama: 6 (Explosion)
+    *   kılıç: 7 (Sword)
+    *   hav: 3 (Woof)
+    *   vız: 5 (Buzz/Whatever sound)
+    *   gümbürtü: 7 (Boom noise)
+    *   çeşme: 4 (Fountain)
+    *   boncuk: 4 (Bead)
+    *   uzam: 15 (Elongation, technical/physics)
+    *   muhteşem: 8 (Magnificent)
+    *   şişman: 4 (Fat)
+    *   dadı: 6 (Nanny)
+    *   makas: 3 (Scissors)
+    *   cam: 2 (Glass/Window)
+    *   çilek: 2 (Strawberry)
+    *   cüce: 5 (Dwarf)
+    *   hart: 6 (Crash sound, colloquial)
+    *   adaptasyon: 13 (Adaptation, academic)
+    *   ince: 3 (Thin)
+    *   zıpla: 3 (Jump)
+    *   tomurcuk: 6 (Bud)
+    *   arada: 3 (In between)
+    *   kapalı: 3 (Closed)
+    *   darı: 9 (Millet grain, specific food)
+
+4.  **Refine Ratings:**
+    *   Check for consistency.
+    *   Ensure JSON format.
+    *   Ensure all words are covered.
+
+    *   *Re-evaluations:*
+        *   "evrak" is definitely bureaucratic (12-13).
+        *   "vahşice", "vahim", "vahşet" are late (14+).
+        *   "gen" (gene) is biology (11-12).
+        *   "uzam" is very technical (15+).
+        *   "darı" is specific food, might be known early in some contexts but generally less common than wheat/rice (8-9).
+        *   "basımcılık" is a profession (13).
+        *   "eğitmenlik" is a profession (12).
+        *   "kriminoloji" was in previous list, not here.
+        *   "allah" is very early culturally (3).
+        *   "pofuduk" is child-directed speech (4).
+        *   "zıkkım" is colloquial/insult (9-10).
+        *   "çırpıda" (idiom "çırpıda olmak" or "bir çırpıda") is idiomatic (11-12).
+        *   "dem" (poetic time) is late (12).
+        *   "gaddarlık" is abstract moral (11).
+        *   "dikkatsizlik" is abstract noun (8).
+        *   "dalgınlık" is abstract noun (10).
+        *   "gevşeklik" is abstract/physical state (10).
+        *   "enkaz" is news/disaster related (10).
+        *   "adaptasyon" is academic (13).
+        *   "uzam" is physics/math (15).
+        *   "müktesebat" was in previous list, not here.
+        *   "iktiza" was in previous list, not here.
+
+5.  **Final JSON Construction:**
+    *   Create the list.
+    *   Verify syntax.
+
+    *   *Self-Correction on "Allah":* While religious, it's often one of the first words heard in a Muslim-majority culture context. Rating 3 seems appropriate.
+    *   *Self-Correction on "Uzam":* Very technical. 15 or 16.
+    *   *Self-Correction on "Darı":* Specific grain. 9.
+    *   *Self-Correction on "Vahşice":* Adverb form of savagery. 14.
+    *   *Self-Correction on "Evrak":* Office word. 12.
+
+    Let's assemble the JSON.
+
+    *   renk: 2
+    *   eyvah: 5
+    *   hendek: 10
+    *   sıcak: 2
+    *   sessizlik: 5
+    *   vahşice: 14
+    *   parıltısı: 9
+    *   blok: 7
+    *   tükürük: 6
+    *   pofuduk: 4
+    *   yüce: 11
+    *   parça: 5
+    *   evrak: 12
+    *   kıvrılıp: 8
+    *   cıvıl: 7
+    *   güçlü: 4
+    *   cik: 3
+    *   çiçek: 1
+    *   biri: 2
+    *   çırpınan: 9
+    *   allah: 3
+    *   çın: 12
+    *   uçak: 2
+    *   zil: 4
+    *   ajan: 9
+    *   dua: 5
+    *   buçuk: 4
+    *   ayı: 2
+    *   basımcılık: 13
+    *   fiş: 6
+    *   tıkmak: 5
+    *   zıkkım: 10
+    *   burun: 1
+    *   bariyer: 11
+    *   tıklım: 8
+    *   zıpkın: 9
+    *   dolaşım: 12
+    *   boşaltım: 12
+    *   usul: 10
+    *   çağlar: 8
+    *   sıfır: 3
+    *   gıcır: 6
+    *   anahtar: 4
+    *   pembe: 2
+    *   baharat: 5
+    *   pır: 7
+    *   patladı: 4
+    *   dede: 1
+    *   çatışma: 9
+    *   kırık: 4
+    *   zirve: 10
+    *   görkem: 11
+    *   korku: 4
+    *   yumuşak: 3
+    *   müthiş: 7
+    *   nefes: 4
+    *   biricik: 6
+    *   ayna: 2
+    *   pırıl: 7
+    *   annemin: 1
+    *   dem: 11
+    *   hal: 6
+    *   geriye: 3
+    *   gözlük: 3
+    *   kabarcık: 5
+    *   patlak: 6
+    *   patlatmak: 5
+    *   balon: 2
+    *   ön: 2
+    *   ilginç: 6
+    *   komik: 4
+    *   gezmek: 3
+    *   güzelsin: 3
+    *   toz: 3
+    *   yanak: 2
+    *   dikkatsizlik: 8
+    *   parlak: 5
+    *   dalgınlık: 10
+    *   çağlayan: 9
+    *   karşıya: 4
+    *   gaddarlık: 11
+    *   çırpıda: 12
+    *   burç: 10
+    *   pis: 3
+    *   kurt: 4
+    *   tıkılıp: 8
+    *   tuzak: 7
+    *   temiz: 2
+    *   çınlıyor: 8
+    *   boyunca: 6
+    *   topu: 3
+    *   çarpışmaya: 9
+    *   uçurumdan: 8
+    *   amaç: 7
+    *   bağırma: 4
+    *   cici: 2
+    *   vahim: 14
+    *   uçuşu: 7
+    *   geçen: 5
+    *   pırıltı: 9
+    *   gevşeklik: 10
+    *   tırnak: 3
+    *   tıkır: 6
+    *   bacak: 2
+    *   bir: 1
+    *   enkaz: 10
+    *   aç: 2
+    *   dram: 9
+    *   yukarı: 2
+    *   yavaş: 3
+    *   gen: 11
+    *   eğitmenlik: 12
+    *   ses: 2
+    *   dışı: 5
+    *   dondurucu: 8
+    *   bangır: 7
+    *   geçmiş: 5
+    *   fener: 5
+    *   tehlikeli: 6
+    *   çığlık: 6
+    *   hain: 8
+    *   vahşet: 12
+    *   göl: 3
+    *   kelime: 4
+    *   çirkin: 3
+    *   sahte: 8
+    *   sık: 4
+    *   patlama: 6
+    *   kılıç: 7
+    *   hav: 3
+    *   vız: 5
+    *   gümbürtü: 7
+    *   çeşme: 4
+    *   boncuk: 4
+    *   uzam: 15
+    *   muhteşem: 8
+    *   şişman: 4
+    *   dadı: 6
+    *   makas: 3
+    *   cam: 2
+    *   çilek: 2
+    *   cüce: 5
+    *   hart: 6
+    *   adaptasyon: 13
+    *   ince: 3
+    *   zıpla: 3
+    *   tomurcuk: 6
+    *   arada: 3
+    *   kapalı: 3
+    *   darı: 9
+
+    Looks consistent. I will format this into JSON.
+    One check: "çırpıda" usually appears in "bir çırpıda" (in one go). It's idiomatic. 12 seems fair.
+    "uzam" is definitely late (physics/engineering).
+    "basımcılık" is occupational.
+    "evrak" is bureaucratic.
+    "vahşice/vahim/vahşet" are literary/intense.
+
+    Ready to generate output.ct.
+</think>
+
+[
+  {"Word": "renk", "AoA": 2},
+  {"Word": "eyvah", "AoA": 5},
+  {"Word": "hendek", "AoA": 10},
+  {"Word": "sıcak", "AoA": 2},
+  {"Word": "sessizlik", "AoA": 5},
+  {"Word": "vahşice", "AoA": 14},
+  {"Word": "parıltısı", "AoA": 9},
+  {"Word": "blok", "AoA": 7},
+  {"Word": "tükürük", "AoA": 6},
+  {"Word": "pofuduk", "AoA": 4},
+  {"Word": "yüce", "AoA": 11},
+  {"Word": "parça", "AoA": 5},
+  {"Word": "evrak", "AoA": 12},
+  {"Word": "kıvrılıp", "AoA": 8},
+  {"Word": "cıvıl", "AoA": 7},
+  {"Word": "güçlü", "AoA": 4},
+  {"Word": "cik", "AoA": 3},
+  {"Word": "çiçek", "AoA": 1},
+  {"Word": "biri", "AoA": 2},
+  {"Word": "çırpınan", "AoA": 9},
+  {"Word": "allah", "AoA": 3},
+  {"Word": "çın", "AoA": 12},
+  {"Word": "uçak", "AoA": 2},
+  {"Word": "zil", "AoA": 4},
+  {"Word": "ajan", "AoA": 9},
+  {"Word": "dua", "AoA": 5},
+  {"Word": "buçuk", "AoA": 4},
+  {"Word": "ayı", "AoA": 2},
+  {"Word": "basımcılık", "AoA": 13},
+  {"Word": "fiş", "AoA": 6},
+  {"Word": "tıkmak", "AoA": 5},
+  {"Word": "zıkkım", "AoA": 10},
+  {"Word": "burun", "AoA": 1},
+  {"Word": "bariyer", "AoA": 11},
+  {"Word": "tıklım", "AoA": 8},
+  {"Word": "zıpkın", "AoA": 9},
+  {"Word": "dolaşım", "AoA": 12},
+  {"Word": "boşaltım", "AoA": 12},
+  {"Word": "usul", "AoA": 10},
+  {"Word": "çağlar", "AoA": 8},
+  {"Word": "sıfır", "AoA": 3},
+  {"Word": "gıcır", "AoA": 6},
+  {"Word": "anahtar", "AoA": 4},
+  {"Word": "pembe", "AoA": 2},
+  {"Word": "baharat", "AoA": 5},
+  {"Word": "pır", "AoA": 7},
+  {"Word": "patladı", "AoA": 4},
+  {"Word": "dede", "AoA": 1},
+  {"Word": "çatışma", "AoA": 9},
+  {"Word": "kırık", "AoA": 4},
+  {"Word": "zirve", "AoA": 10},
+  {"Word": "görkem", "AoA": 11},
+  {"Word": "korku", "AoA": 4},
+  {"Word": "yumuşak", "AoA": 3},
+  {"Word": "müthiş", "AoA": 7},
+  {"Word": "nefes", "AoA": 4},
+  {"Word": "biricik", "AoA": 6},
+  {"Word": "ayna", "AoA": 2},
+  {"Word": "pırıl", "AoA": 7},
+  {"Word": "annemin", "AoA": 1},
+  {"Word": "dem", "AoA": 11},
+  {"Word": "hal", "AoA": 6},
+  {"Word": "geriye", "AoA": 3},
+  {"Word": "gözlük", "AoA": 3},
+  {"Word": "kabarcık", "AoA": 5},
+  {"Word": "patlak", "AoA": 6},
+  {"Word": "patlatmak", "AoA": 5},
+  {"Word": "balon", "AoA": 2},
+  {"Word": "ön", "AoA": 2},
+  {"Word": "ilginç", "AoA": 6},
+  {"Word": "komik", "AoA": 4},
+  {"Word": "gezmek", "AoA": 3},
+  {"Word": "güzelsin", "AoA": 3},
+  {"Word": "toz", "AoA": 3},
+  {"Word": "yanak", "AoA": 2},
+  {"Word": "dikkatsizlik", "AoA": 8},
+  {"Word": "parlak", "AoA": 5},
+  {"Word": "dalgınlık", "AoA": 10},
+  {"Word": "çağlayan", "AoA": 9},
+  {"Word": "karşıya", "AoA": 4},
+  {"Word": "gaddarlık", "AoA": 11},
+  {"Word": "çırpıda", "AoA": 12},
+  {"Word": "burç", "AoA": 10},
+  {"Word": "pis", "AoA": 3},
+  {"Word": "kurt", "AoA": 4},
+  {"Word": "tıkılıp", "AoA": 8},
+  {"Word": "tuzak", "AoA": 7},
+  {"Word": "temiz", "AoA": 2},
+  {"Word": "çınlıyor", "AoA": 8},
+  {"Word": "boyunca", "AoA": 6},
+  {"Word": "topu", "AoA": 3},
+  {"Word": "çarpışmaya", "AoA": 9},
+  {"Word": "uçurumdan", "AoA": 8},
+  {"Word": "amaç", "AoA": 7},
+  {"Word": "bağırma", "AoA": 4},
+  {"Word": "cici", "AoA": 2},
+  {"Word": "vahim", "AoA": 14},
+  {"Word": "uçuşu", "AoA": 7},
+  {"Word": "geçen", "AoA": 5},
+  {"Word": "pırıltı", "AoA": 9},
+  {"Word": "gevşeklik", "AoA": 10},
+  {"Word": "tırnak", "AoA": 3},
+  {"Word": "tıkır", "AoA": 6},
+  {"Word": "bacak", "AoA": 2},
+  {"Word": "bir", "AoA": 1},
+  {"Word": "enkaz", "AoA": 10},
+  {"Word": "aç", "AoA": 2},
+  {"Word": "dram", "AoA": 9},
+  {"Word": "yukarı", "AoA": 2},
+  {"Word": "yavaş", "AoA": 3},
+  {"Word": "gen", "AoA": 11},
+  {"Word": "eğitmenlik", "AoA": 12},
+  {"Word": "ses", "AoA": 2},
+  {"Word": "dışı", "AoA": 5},
+  {"Word": "dondurucu", "AoA": 8},
+  {"Word": "bangır", "AoA": 7},
+  {"Word": "geçmiş", "AoA": 5},
+  {"Word": "fener", "AoA": 5},
+  {"Word": "tehlikeli", "AoA": 6},
+  {"Word": "çığlık", "AoA": 6},
+  {"Word": "hain", "AoA": 8},
+  {"Word": "vahşet", "AoA": 12},
+  {"Word": "göl", "AoA": 3},
+  {"Word": "kelime", "AoA": 4},
+  {"Word": "çirkin", "AoA": 3},
+  {"Word": "sahte", "AoA": 8},
+  {"Word": "sık", "AoA": 4},
+  {"Word": "patlama", "AoA": 6},
+  {"Word": "kılıç", "AoA": 7},
+  {"Word": "hav", "AoA": 3},
+  {"Word": "vız", "AoA": 5},
+  {"Word": "gümbürtü", "AoA": 7},
+  {"Word": "çeşme", "AoA": 4},
+  {"Word": "boncuk", "AoA": 4},
+  {"Word": "uzam", "AoA": 15},
+  {"Word": "muhteşem", "AoA": 8},
+  {"Word": "şişman", "AoA": 4},
+  {"Word": "dadı", "AoA": 6},
+  {"Word": "makas", "AoA": 3},
+  {"Word": "cam", "AoA": 2},
+  {"Word": "çilek", "AoA": 2},
+  {"Word": "cüce", "AoA": 5},
+  {"Word": "hart", "AoA": 6},
+  {"Word": "adaptasyon", "AoA": 13},
+  {"Word": "ince", "AoA": 3},
+  {"Word": "zıpla", "AoA": 3},
+  {"Word": "tomurcuk", "AoA": 6},
+  {"Word": "arada", "AoA": 3},
+  {"Word": "kapalı", "AoA": 3},
+  {"Word": "darı", "AoA": 9}
+]
+
+USER: ısı
+takoz
+izin
+altı
+davul
+mandıra
+konuşan
+çiftlik
+ölümcül
+imparator
+çöl
+sel
+reklam
+siper
+aşık
+mikrofon
+adres
+tipik
+güvence
+şaheser
+açlık
+zebra
+bisküvi
+tur
+çapraz
+sözcük
+yolcu
+karşılık
+merdiven
+meşrubat
+masumiyet
+tuzluk
+post
+belki
+muhtaç
+sahtekar
+gazete
+kıyak
+insanım
+sözlü
+depo
+vücut
+vazo
+dizi
+rutin
+palyaço
+tabu
+dedikodu
+beslenme
+cumhuriyet
+olmak
+zevk
+kabile
+yaklaş
+topaç
+kuğu
+kazak
+hasır
+ilaç
+tatlı
+nota
+tıkaç
+şike
+giysi
+sosyal
+mantar
+maden
+sohbet
+yakıt
+abaküs
+görevin
+denizci
+şive
+mum
+mantıksız
+kıskaç
+iris
+heykel
+motor
+madenci
+tiyatro
+tavuk
+zararsız
+ağız
+tilki
+yüzyıl
+koşum
+büyükelçi
+sığır
+alçak
+keşif
+bulgur
+sıpa
+mutsuz
+vaşak
+un
+kilit
+tane
+önerge
+iletişim
+otobüs
+hatalı
+sefa
+deli
+pencere
+tütün
+devlet
+parmak
+sarkaçlı
+sulamak
+sucu
+şair
+mayın
+yelek
+tüfek
+ruhsal
+dağ
+küresel
+ıstakoz
+uçuk
+silah
+eğil
+filo
+hamilelik
+köşk
+hassas
+tanı
+kapitalizm
+dinlen
+gençlik
+ülkü
+başa
+sirk
+sağlıklı
+uyuz
+şapka
+kütüphane
+yalı
+şaka
+sıhhat
+homojenlik
+yakın
+şehir
+hayran
+olanak
+takas
+armağan
+isim
+kıl
+tere
+
+ASSISTANT: <think>Thinking Process:
+
+1.  **Analyze the Request:**
+    *   Task: Rate a list of Turkish words based on their Age of Acquisition (AoA).
+    *   Scale: 1 to 19 (1 = very early learned, 19 = very late learned/adulthood/higher education).
+    *   Language: Turkish (native speaker perspective).
+    *   Output Format: JSON object list (e.g., `[{"Word": "...", "AoA": ...}, ...]`).
+    *   Input: A list of Turkish words.
+
+2.  **Analyze the Input Words & Estimate AoA:**
+    *   I need to go through each word and estimate when a typical Turkish-speaking child/person would learn it.
+    *   *Early (1-5):* Basic body parts, family, common objects, simple verbs, colors, numbers, basic emotions.
+    *   *Middle (6-10):* School-related, abstract concepts, less common objects, specific actions, social concepts.
+    *   *Late (11-19):* Academic, technical, archaic, specific professional terms, complex abstract nouns, loanwords used in specific contexts, political/economic terms.
+
+    *   *Word List Evaluation:*
+        *   ısı: 5 (Heat, physics/basic sense)
+        *   takoz: 10 (Wedge, technical/car)
+        *   izin: 7 (Permission)
+        *   altı: 1 (Six, number)
+        *   davul: 4 (Drum)
+        *   mandıra: 11 (Dairy farm, rural/specific)
+        *   konuşan: 3 (Speaking)
+        *   çiftlik: 5 (Farm)
+        *   ölümcül: 10 (Deadly, serious)
+        *   imparator: 8 (Emperor, history/stories)
+        *   çöl: 5 (Desert)
+        *   sel: 6 (Flood, news/nature)
+        *   reklam: 6 (Advertisement)
+        *   siper: 9 (Trench, military/history)
+        *   aşık: 7 (In love/Minstrel)
+        *   mikrofon: 6 (Microphone)
+        *   adres: 6 (Address)
+        *   tipik: 11 (Typical, formal)
+        *   güvence: 12 (Assurance/Guarantee, formal)
+        *   şaheser: 13 (Masterpiece, literary)
+        *   açlık: 4 (Hunger)
+        *   zebra: 3 (Zebra, animal)
+        *   bisküvi: 3 (Biscuit)
+        *   tur: 6 (Tour)
+        *   çapraz: 8 (Diagonal/Cross, school/math)
+        *   sözcük: 5 (Word, school)
+        *   yolcu: 5 (Passenger)
+        *   karşılık: 8 (Response/Equivalent)
+        *   merdiven: 3 (Stairs)
+        *   meşrubat: 12 (Beverages, formal/old)
+        *   masumiyet: 13 (Innocence, legal/abstract)
+        *   tuzluk: 5 (Salt shaker)
+        *   post: 9 (Mail/Post, also skin)
+        *   belki: 3 (Maybe)
+        *   muhtaç: 11 (Needy, formal)
+        *   sahtekar: 9 (Fraud/Fake)
+        *   gazete: 4 (Newspaper)
+        *   kıyak: 12 (Cool/Favor, slang/colloquial)
+        *   insanım: 4 (I am human)
+        *   sözlü: 6 (Oral/Exam)
+        *   depo: 7 (Warehouse)
+        *   vücut: 5 (Body, slightly formal than 'beden')
+        *   vazo: 6 (Vase)
+        *   dizi: 6 (Series/TV)
+        *   rutin: 10 (Routine)
+        *   palyaço: 5 (Clown)
+        *   tabu: 12 (Taboo, social science)
+        *   dedikodu: 7 (Gossip)
+        *   beslenme: 7 (Nutrition)
+        *   cumhuriyet: 8 (Republic, civics)
+        *   olmak: 2 (To be)
+        *   zevk: 8 (Pleasure)
+        *   kabile: 9 (Tribe, history)
+        *   yaklaş: 4 (Approach)
+        *   topaç: 7 (Spinning top, toy)
+        *   kuğu: 6 (Swan)
+        *   kazak: 3 (Sweater)
+        *   hasır: 9 (Mat/Straw)
+        *   ilaç: 4 (Medicine)
+        *   tatlı: 2 (Sweet/Dessert)
+        *   nota: 8 (Note/Music)
+        *   tıkaç: 9 (Cork/Stopper)
+        *   şike: 11 (Match-fixing, sports news)
+        *   giysi: 5 (Clothing)
+        *   sosyal: 8 (Social)
+        *   mantar: 4 (Mushroom/Cork)
+        *   maden: 9 (Mine/Mineral)
+        *   sohbet: 7 (Conversation)
+        *   yakıt: 9 (Fuel)
+        *   abaküs: 12 (Abacus, math tool)
+        *   görevin: 7 (Your duty)
+        *   denizci: 7 (Sailor)
+        *   şive: 11 (Accent/Dialect)
+        *   mum: 4 (Candle)
+        *   mantıksız: 8 (Illogical)
+        *   kıskaç: 10 (Clip/Clamp)
+        *   iris: 14 (Iris, anatomy/botany)
+        *   heykel: 7 (Statue)
+        *   motor: 5 (Engine/Motor)
+        *   madenci: 8 (Miner)
+        *   tiyatro: 6 (Theater)
+        *   tavuk: 2 (Chicken)
+        *   zararsız: 8 (Harmless)
+        *   ağız: 2 (Mouth)
+        *   tilki: 4 (Fox)
+        *   yüzyıl: 9 (Century)
+        *   koşum: 14 (Harness, archaic/specific)
+        *   büyükelçi: 10 (Ambassador)
+        *   sığır: 10 (Cattle, formal/agri)
+        *   alçak: 6 (Low/Base)
+        *   keşif: 9 (Discovery)
+        *   bulgur: 4 (Bulgur, food)
+        *   sıpa: 12 (Foal, specific animal term)
+        *   mutsuz: 4 (Unhappy)
+        *   vaşak: 8 (Lynx, animal)
+        *   un: 3 (Flour)
+        *   kilit: 5 (Lock)
+        *   tane: 4 (Piece/Grain)
+        *   önerge: 13 (Motion/Proposal, parliament)
+        *   iletişim: 8 (Communication)
+        *   otobüs: 3 (Bus)
+        *   hatalı: 6 (Faulty/Wrong)
+        *   sefa: 13 (Pleasure/Welcome, formal/archaic "Sefa geldiniz")
+        *   deli: 3 (Crazy)
+        *   pencere: 2 (Window)
+        *   tütün: 9 (Tobacco)
+        *   devlet: 7 (State)
+        *   parmak: 2 (Finger)
+        *   sarkaçlı: 13 (Pendulum, physics)
+        *   sulamak: 5 (To water)
+        *   sucu: 8 (Water seller)
+        *   şair: 7 (Poet)
+        *   mayın: 9 (Mine/Explosive)
+        *   yelek: 5 (Vest)
+        *   tüfek: 8 (Rifle)
+        *   ruhsal: 11 (Spiritual/Psychic)
+        *   dağ: 2 (Mountain)
+        *   küresel: 10 (Global)
+        *   ıstakoz: 7 (Lobster)
+        *   uçuk: 8 (Pale/Mild/Blister)
+        *   silah: 7 (Weapon)
+        *   eğil: 5 (Bend)
+        *   filo: 10 (Fleet)
+        *   hamilelik: 6 (Pregnancy)
+        *   köşk: 9 (Mansion)
+        *   hassas: 9 (Sensitive)
+        *   tanı: 8 (Diagnosis/Acquaintance)
+        *   kapitalizm: 14 (Capitalism, economics/politics)
+        *   dinlen: 5 (Rest)
+        *   gençlik: 7 (Youth)
+        *   ülkü: 12 (Ideal/Ideology, political)
+        *   başa: 4 (To the head)
+        *   sirk: 5 (Circus)
+        *   sağlıklı: 5 (Healthy)
+        *   uyuz: 7 (Mange/Scabies, also insult)
+        *   şapka: 3 (Hat)
+        *   kütüphane: 4 (Library)
+        *   yalı: 10 (Mansion by sea, specific cultural)
+        *   şaka: 4 (Joke)
+        *   sıhhat: 11 (Health, formal/Ottoman)
+        *   homojenlik: 16 (Homogeneity, academic)
+        *   yakın: 3 (Close)
+        *   şehir: 3 (City)
+        *   hayran: 7 (Admirer/Fan)
+        *   olanak: 9 (Opportunity/Facility, formal)
+        *   takas: 11 (Barter/Exchange, economics)
+        *   armağan: 8 (Gift, literary)
+        *   isim: 3 (Name)
+        *   kıl: 5 (Hair/Fiber)
+        *   tere: 6 (Watercress)
+
+3.  **Construct JSON:**
+    *   Format each entry as `{"Word": "...", "AoA": ...}`.
+    *   Ensure valid JSON syntax.
+
+4.  **Review:**
+    *   Check for any obvious outliers (e.g., "altı" should be 1, "kapitalizm" should be high).
+    *   Ensure all words from the input list are covered.
+
+5.  **Final Output Generation:** (Proceed to generate JSON)
+    *   Note: "ısı" can be early (heat) or physics (temperature). I'll rate it around 5 as a concept.
+    *   "homojenlik" is definitely academic (16+).
+    *   "kapitalizm" is high school/university (14+).
+    *   "altı" is very early (1).
+    *   "pencere", "dağ", "isim" are very early (1-3).
+    *   "şaheser", "masumiyet" are literary/legal (13+).
+
+    Let's refine specific ratings:
+    *   ısı: 5
+    *   takoz: 10
+    *   izin: 7
+    *   altı: 1
+    *   davul: 4
+    *   mandıra: 11
+    *   konuşan: 3
+    *   çiftlik: 5
+    *   ölümcül: 10
+    *   imparator: 8
+    *   çöl: 5
+    *   sel: 6
+    *   reklam: 6
+    *   siper: 9
+    *   aşık: 7
+    *   mikrofon: 6
+    *   adres: 6
+    *   tipik: 11
+    *   güvence: 12
+    *   şaheser: 13
+    *   açlık: 4
+    *   zebra: 3
+    *   bisküvi: 3
+    *   tur: 6
+    *   çapraz: 8
+    *   sözcük: 5
+    *   yolcu: 5
+    *   karşılık: 8
+    *   merdiven: 3
+    *   meşrubat: 12
+    *   masumiyet: 13
+    *   tuzluk: 5
+    *   post: 9
+    *   belki: 3
+    *   muhtaç: 11
+    *   sahtekar: 9
+    *   gazete: 4
+    *   kıyak: 12
+    *   insanım: 4
+    *   sözlü: 6
+    *   depo: 7
+    *   vücut: 5
+    *   vazo: 6
+    *   dizi: 6
+    *   rutin: 10
+    *   palyaço: 5
+    *   tabu: 12
+    *   dedikodu: 7
+    *   beslenme: 7
+    *   cumhuriyet: 8
+    *   olmak: 2
+    *   zevk: 8
+    *   kabile: 9
+    *   yaklaş: 4
+    *   topaç: 7
+    *   kuğu: 6
+    *   kazak: 3
+    *   hasır: 9
+    *   ilaç: 4
+    *   tatlı: 2
+    *   nota: 8
+    *   tıkaç: 9
+    *   şike: 11
+    *   giysi: 5
+    *   sosyal: 8
+    *   mantar: 4
+    *   maden: 9
+    *   sohbet: 7
+    *   yakıt: 9
+    *   abaküs: 12
+    *   görevin: 7
+    *   denizci: 7
+    *   şive: 11
+    *   mum: 4
+    *   mantıksız: 8
+    *   kıskaç: 10
+    *   iris: 14
+    *   heykel: 7
+    *   motor: 5
+    *   madenci: 8
+    *   tiyatro: 6
+    *   tavuk: 2
+    *   zararsız: 8
+    *   ağız: 2
+    *   tilki: 4
+    *   yüzyıl: 9
+    *   koşum: 14
+    *   büyükelçi: 10
+    *   sığır: 10
+    *   alçak: 6
+    *   keşif: 9
+    *   bulgur: 4
+    *   sıpa: 12
+    *   mutsuz: 4
+    *   vaşak: 8
+    *   un: 3
+    *   kilit: 5
+    *   tane: 4
+    *   önerge: 13
+    *   iletişim: 8
+    *   otobüs: 3
+    *   hatalı: 6
+    *   sefa: 13
+    *   deli: 3
+    *   pencere: 2
+    *   tütün: 9
+    *   devlet: 7
+    *   parmak: 2
+    *   sarkaçlı: 13
+    *   sulamak: 5
+    *   sucu: 8
+    *   şair: 7
+    *   mayın: 9
+    *   yelek: 5
+    *   tüfek: 8
+    *   ruhsal: 11
+    *   dağ: 2
+    *   küresel: 10
+    *   ıstakoz: 7
+    *   uçuk: 8
+    *   silah: 7
+    *   eğil: 5
+    *   filo: 10
+    *   hamilelik: 6
+    *   köşk: 9
+    *   hassas: 9
+    *   tanı: 8
+    *   kapitalizm: 14
+    *   dinlen: 5
+    *   gençlik: 7
+    *   ülkü: 12
+    *   başa: 4
+    *   sirk: 5
+    *   sağlıklı: 5
+    *   uyuz: 7
+    *   şapka: 3
+    *   kütüphane: 4
+    *   yalı: 10
+    *   şaka: 4
+    *   sıhhat: 11
+    *   homojenlik: 16
+    *   yakın: 3
+    *   şehir: 3
+    *   hayran: 7
+    *   olanak: 9
+    *   takas: 11
+    *   armağan: 8
+    *   isim: 3
+    *   kıl: 5
+    *   tere: 6
+
+    Looks consistent. I will format this into JSON.
+    One check: "altı" (number 6) is definitely 1. "pencere" is 2. "kapitalizm" is 14+. "homojenlik" is 16.
+    "ısı" (heat) is basic, but "temperature" is physics. I'll keep 5.
+    "vücut" vs "beden": "vücut" is slightly more formal/Arabic origin, but still common. 5 is okay.
+    "meşrubat" is old-fashioned formal for drinks. 12 is good.
+    "kıyak" is slang/colloquial, might be learned later or regionally. 12 is safe.
+    "sıpa" (foal) is specific animal term. 12 is good.
+    "koşum" (harness) is very specific/archaic. 14 is good.
+    "iris" (eye part or flower) is specific. 14 is good.
+
+    Ready to write.
+</think>
+
+[
+  {"Word": "ısı", "AoA": 5},
+  {"Word": "takoz", "AoA": 10},
+  {"Word": "izin", "AoA": 7},
+  {"Word": "altı", "AoA": 1},
+  {"Word": "davul", "AoA": 4},
+  {"Word": "mandıra", "AoA": 11},
+  {"Word": "konuşan", "AoA": 3},
+  {"Word": "çiftlik", "AoA": 5},
+  {"Word": "ölümcül", "AoA": 10},
+  {"Word": "imparator", "AoA": 8},
+  {"Word": "çöl", "AoA": 5},
+  {"Word": "sel", "AoA": 6},
+  {"Word": "reklam", "AoA": 6},
+  {"Word": "siper", "AoA": 9},
+  {"Word": "aşık", "AoA": 7},
+  {"Word": "mikrofon", "AoA": 6},
+  {"Word": "adres", "AoA": 6},
+  {"Word": "tipik", "AoA": 11},
+  {"Word": "güvence", "AoA": 12},
+  {"Word": "şaheser", "AoA": 13},
+  {"Word": "açlık", "AoA": 4},
+  {"Word": "zebra", "AoA": 3},
+  {"Word": "bisküvi", "AoA": 3},
+  {"Word": "tur", "AoA": 6},
+  {"Word": "çapraz", "AoA": 8},
+  {"Word": "sözcük", "AoA": 5},
+  {"Word": "yolcu", "AoA": 5},
+  {"Word": "karşılık", "AoA": 8},
+  {"Word": "merdiven", "AoA": 3},
+  {"Word": "meşrubat", "AoA": 12},
+  {"Word": "masumiyet", "AoA": 13},
+  {"Word": "tuzluk", "AoA": 5},
+  {"Word": "post", "AoA": 9},
+  {"Word": "belki", "AoA": 3},
+  {"Word": "muhtaç", "AoA": 11},
+  {"Word": "sahtekar", "AoA": 9},
+  {"Word": "gazete", "AoA": 4},
+  {"Word": "kıyak", "AoA": 12},
+  {"Word": "insanım", "AoA": 4},
+  {"Word": "sözlü", "AoA": 6},
+  {"Word": "depo", "AoA": 7},
+  {"Word": "vücut", "AoA": 5},
+  {"Word": "vazo", "AoA": 6},
+  {"Word": "dizi", "AoA": 6},
+  {"Word": "rutin", "AoA": 10},
+  {"Word": "palyaço", "AoA": 5},
+  {"Word": "tabu", "AoA": 12},
+  {"Word": "dedikodu", "AoA": 7},
+  {"Word": "beslenme", "AoA": 7},
+  {"Word": "cumhuriyet", "AoA": 8},
+  {"Word": "olmak", "AoA": 2},
+  {"Word": "zevk", "AoA": 8},
+  {"Word": "kabile", "AoA": 9},
+  {"Word": "yaklaş", "AoA": 4},
+  {"Word": "topaç", "AoA": 7},
+  {"Word": "kuğu", "AoA": 6},
+  {"Word": "kazak", "AoA": 3},
+  {"Word": "hasır", "AoA": 9},
+  {"Word": "ilaç", "AoA": 4},
+  {"Word": "tatlı", "AoA": 2},
+  {"Word": "nota", "AoA": 8},
+  {"Word": "tıkaç", "AoA": 9},
+  {"Word": "şike", "AoA": 11},
+  {"Word": "giysi", "AoA": 5},
+  {"Word": "sosyal", "AoA": 8},
+  {"Word": "mantar", "AoA": 4},
+  {"Word": "maden", "AoA": 9},
+  {"Word": "sohbet", "AoA": 7},
+  {"Word": "yakıt", "AoA": 9},
+  {"Word": "abaküs", "AoA": 12},
+  {"Word": "görevin", "AoA": 7},
+  {"Word": "denizci", "AoA": 7},
+  {"Word": "şive", "AoA": 11},
+  {"Word": "mum", "AoA": 4},
+  {"Word": "mantıksız", "AoA": 8},
+  {"Word": "kıskaç", "AoA": 10},
+  {"Word": "iris", "AoA": 14},
+  {"Word": "heykel", "AoA": 7},
+  {"Word": "motor", "AoA": 5},
+  {"Word": "madenci", "AoA": 8},
+  {"Word": "tiyatro", "AoA": 6},
+  {"Word": "tavuk", "AoA": 2},
+  {"Word": "zararsız", "AoA": 8},
+  {"Word": "ağız", "AoA": 2},
+  {"Word": "tilki", "AoA": 4},
+  {"Word": "yüzyıl", "AoA": 9},
+  {"Word": "koşum", "AoA": 14},
+  {"Word": "büyükelçi", "AoA": 10},
+  {"Word": "sığır", "AoA": 10},
+  {"Word": "alçak", "AoA": 6},
+  {"Word": "keşif", "AoA": 9},
+  {"Word": "bulgur", "AoA": 4},
+  {"Word": "sıpa", "AoA": 12},
+  {"Word": "mutsuz", "AoA": 4},
+  {"Word": "vaşak", "AoA": 8},
+  {"Word": "un", "AoA": 3},
+  {"Word": "kilit", "AoA": 5},
+  {"Word": "tane", "AoA": 4},
+  {"Word": "önerge", "AoA": 13},
+  {"Word": "iletişim", "AoA": 8},
+  {"Word": "otobüs", "AoA": 3},
+  {"Word": "hatalı", "AoA": 6},
+  {"Word": "sefa", "AoA": 13},
+  {"Word": "deli", "AoA": 3},
+  {"Word": "pencere", "AoA": 2},
+  {"Word": "tütün", "AoA": 9},
+  {"Word": "devlet", "AoA": 7},
+  {"Word": "parmak", "AoA": 2},
+  {"Word": "sarkaçlı", "AoA": 13},
+  {"Word": "sulamak", "AoA": 5},
+  {"Word": "sucu", "AoA": 8},
+  {"Word": "şair", "AoA": 7},
+  {"Word": "mayın", "AoA": 9},
+  {"Word": "yelek", "AoA": 5},
+  {"Word": "tüfek", "AoA": 8},
+  {"Word": "ruhsal", "AoA": 11},
+  {"Word": "dağ", "AoA": 2},
+  {"Word": "küresel", "AoA": 10},
+  {"Word": "ıstakoz", "AoA": 7},
+  {"Word": "uçuk", "AoA": 8},
+  {"Word": "silah", "AoA": 7},
+  {"Word": "eğil", "AoA": 5},
+  {"Word": "filo", "AoA": 10},
+  {"Word": "hamilelik", "AoA": 6},
+  {"Word": "köşk", "AoA": 9},
+  {"Word": "hassas", "AoA": 9},
+  {"Word": "tanı", "AoA": 8},
+  {"Word": "kapitalizm", "AoA": 14},
+  {"Word": "dinlen", "AoA": 5},
+  {"Word": "gençlik", "AoA": 7},
+  {"Word": "ülkü", "AoA": 12},
+  {"Word": "başa", "AoA": 4},
+  {"Word": "sirk", "AoA": 5},
+  {"Word": "sağlıklı", "AoA": 5},
+  {"Word": "uyuz", "AoA": 7},
+  {"Word": "şapka", "AoA": 3},
+  {"Word": "kütüphane", "AoA": 4},
+  {"Word": "yalı", "AoA": 10},
+  {"Word": "şaka", "AoA": 4},
+  {"Word": "sıhhat", "AoA": 11},
+  {"Word": "homojenlik", "AoA": 16},
+  {"Word": "yakın", "AoA": 3},
+  {"Word": "şehir", "AoA": 3},
+  {"Word": "hayran", "AoA": 7},
+  {"Word": "olanak", "AoA": 9},
+  {"Word": "takas", "AoA": 11},
+  {"Word": "armağan", "AoA": 8},
+  {"Word": "isim", "AoA": 3},
+  {"Word": "kıl", "AoA": 5},
+  {"Word": "tere", "AoA": 6}
+]
+
+Conversation settings
+title: Turkish Word Age of Acquisition
+model-name: Qwen 3.5 397B A17B
+model: qwen3.5-397b-a17b
+temperature: 0
+top_p: 1

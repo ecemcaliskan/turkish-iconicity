@@ -1,0 +1,1815 @@
+SYSTEM: You are a helpful assistant.
+
+USER: “Complete the following task as a native speaker of Turkish. Words differ in their capacity to arouse mental images of things or events. Some words arouse a sensory experience, such as a mental picture or sound, very quickly and easily whereas other words may do so only with difficulty (i.e., after a long delay) or not at all. The purpose of this experiment is to rate a list of Turkish words as to the ease or difficulty with which they arouse mental images. Any word that arouses a mental image very quickly and easily should be given a high imagery rating (7). Any word that arouses a mental image with difficulty or not at all should be given a low rating (1). For example, think of the word “ EAGLE .” “ EAGLE ” would probably arouse an image (e.g., of the Morehead State University mascot) relatively easily and would be rated as high. “ RELEVANT ” would probably do so with difficulty and be rated as low imagery. Ratings between 2 and 6 indicate intermediate values. The output format must be a JSON object. For example: {"Word": "{Word}", "Imageability": // Imageability of the word expressed as a number from 1 to 7.” 
+koca
+yakarım
+pisi
+diken
+başarılı
+bezelye
+onay
+azamet
+kare
+bayrak
+baloncuk
+homurdanıyor
+kel
+zımbırtı
+kahkaha
+kalın
+şipşak
+örgü
+köprüye
+umut
+sünger
+çorba
+zeki
+yıldız
+nöbet
+karpuz
+kurmak
+amir
+devrim
+kilo
+alay
+diploma
+güm
+bulut
+vızır
+esna
+eko
+paramparça
+gök
+ışık
+çizgi
+cazip
+muamele
+şişko
+kalabalık
+göz
+bar
+buhar
+öksürük
+akışkan
+küçük
+çıkış
+suni
+bölme
+duymak
+modül
+derin
+sinsice
+kask
+yönetmelik
+kalp 
+sevk
+deney
+şeytan
+yarı
+baba
+havza
+medya
+saygın
+çatlamış
+kıtır
+kumru
+hemen
+yendi
+şaman
+uzak
+çoban
+deve
+yaramaz
+sos
+hayal
+beğendin
+gündüz
+haşır
+ağa
+öpücük
+altın
+aptalca
+repo
+içten
+zurnacı
+berbat
+merhametli
+inanılmazlı
+şikayet 
+kova
+şimşek
+hin
+kafesi
+enayi
+iki
+resmî
+istifa
+boru
+bor
+kıvrık
+tahsisat
+bakla
+kes
+suç
+klan
+cilt
+ayak
+sema
+olumlu
+kesik
+taş
+argo
+cila
+zihin
+vur
+ebat
+santral
+guru
+ada
+telaffuz
+kaktüs
+kasa
+koruyucu
+müzik
+kül
+umursamaz
+üst
+ilk
+soğuk
+muck
+zencefil
+göbek
+kafa
+kütle
+bant
+biçilmiş
+ısrar
+sol
+çıngırak
+pek
+kıtlık
+ideal
+koştum
+dikkatli
+ak
+zam
+temas
+vıcık
+blöf
+fırlattı
+mızrak
+kulak
+badminton
+vasi
+aft
+karınca
+erkek
+turşu
+kâbus
+halat
+uzun
+tüyo
+çorap
+kalamata
+ateş
+çağır
+tuğ
+oluk
+yuvarlak
+şut
+kelebek
+paye
+ak
+şövalye
+piliç
+filolog
+defol
+namuslu
+masa
+içme
+tanecik
+zevkli
+kuzen
+judo
+ıslak
+geyik
+düzgün
+tavan
+net
+ağaç
+inkar
+kıvırcık
+saklanma
+dostluk
+üzgün
+esir
+dâhi
+şebeke
+rahibe
+berrak
+sır
+kımılda
+cıva
+fısıltı
+lokum
+teki
+kale
+beka
+kreş
+zıpzıp
+sabır
+topluluk
+savmacılık
+düt
+seçim
+şanslı
+açık
+model
+birazcık
+yazık
+çırpı
+tekbir
+muştu
+sürpriz
+düz
+ileri
+vida
+bayılıyorum
+koku
+taç
+göç
+mal
+fıçı
+pürüzsüz
+iğrenç
+feda
+istiklal
+kısa
+konsorsiyum
+aşağı
+giyecek
+zoka
+boş
+tekne
+kasıtlı
+düpedüz
+incelemek
+sergi
+tekme
+eylem
+minik
+acı
+hücre
+kabuğu
+ödül
+sıkıntılı
+indirmek
+dörtgen
+buz
+atak
+dansçı
+kurtçuk
+site
+takviye
+hoşçakal
+gasp
+broş
+tıkırtı
+saat
+hıçkırık
+cadı
+amblem
+tanıştık
+mâni
+lastik
+koptu
+üstat
+bariz
+tartım
+domuz
+taburcu
+para
+yepyeni
+sarımsak
+aziz
+solo
+yuva
+tez
+eşek
+yastık
+şak
+akrep
+sert
+bomba
+incelik
+zırh
+gereksinim
+kapat
+folklor
+zayıf
+düdük
+alım
+sürtük
+alabora
+metal
+çaydanlık
+yumuşakça
+kırt
+güney
+çarptık
+sahi
+siyah
+hoşt
+bıçak
+sıkı
+güneş
+pat
+bebek
+değer
+çırp
+cesaretsizlik
+tam
+yumurta
+ihtiyar
+sakin
+çat
+pirinç
+uzay
+kirpi
+kıvrak
+oval
+inanılmaz
+zıp
+çatlak
+acıyor
+şaşırtıcı
+çattı
+birinci
+gürültü
+pırt
+yapışkan
+afet
+alt
+karanlık
+falaka
+emlakçı
+boşa
+pırlanta
+jön
+fırladı
+sus
+mini
+tombul
+kokarca
+zonkluyor
+vızıltı
+gel
+mas
+rahat
+gir
+kıvrım
+görüntü
+aşırı
+hızlı
+gezi
+patlayacak
+sivrisinek
+kavga
+yağmur
+arsa
+hop
+horluyor
+çörek
+gelecek
+gümbür
+çatal
+sonsuz
+melek
+bayağı
+aktarım
+patlayıcı
+sıcaklık
+ayıp
+fısır
+koy
+kıymık
+sihirli
+suçlu
+dik
+farz
+beden
+salak
+gümüş
+titriyor
+yüksek
+epey
+cılız
+korkunç
+sivri
+amirlik
+pürüz
+çabuk
+gaf
+şeker
+uçtu
+doğal
+pörçük
+şarkı
+zarar
+hâlâ
+uçurmak
+rüya
+bira
+cimri
+güç
+katil
+at
+fani
+doktora
+canavar
+ceza
+miyav
+eksik
+keskin
+meme
+merhamet
+sıradan
+tırtıklı
+kuzey
+tık
+bas
+ara
+tıkandı
+delilik
+arka
+büro
+kutsal
+pekala
+tuz
+sağlam
+geç
+zikzak
+sıkışık
+ağır
+eşey
+iktiza
+çalışkan
+neşeli
+kiraz
+korsan
+ek
+şükran
+törpü
+kuraklık
+akaç
+fidye
+esrarengiz
+yansıtıcı
+müktesebat
+rom
+şamandıra
+yapay
+olumsuz
+işçi
+tekerleme
+dalga
+sessiz
+haya
+yönetici
+sera
+medyum
+dilek
+lider
+mis
+hektar
+sivil
+talk
+şahıs
+amiral
+doğum
+sığa
+felsefe
+sevinç
+lanet
+mil
+ipek
+yazar
+olağan
+karate
+yolculuklar
+savaş
+zengin
+parite
+muhafaza
+nişanlı
+ast
+beyefendi
+hatun
+kaplan
+toksikolog
+kaya
+karton
+mevzuat
+taka
+ev
+bataklık
+rehber
+eten
+pratik
+zamk
+nitelik
+yaralı
+yaban
+okul
+boyut
+takip
+tokat
+tünel
+naif
+fikir
+saki
+vekil
+yanlış
+yarış
+kuka
+tercüman
+çete
+motosiklet
+niş
+herkes
+marul
+kırıcı
+hit
+kokpit
+hap
+yön
+ait
+sürekli
+seri
+ihya
+ofis
+antrenman
+tahmin
+hoş
+meclis
+bakalit
+kil
+ormancılık
+kaşan
+yaşlı
+suma
+silsile
+doğaüstü
+koltuk
+telefon
+yüksük
+mink
+mezalim
+kahve
+tedirgin
+gurur
+süit
+ala
+nan
+tesadüfen
+arazi
+plaket
+zor
+sunu
+cevap
+dönen
+logo
+kuşku
+velet
+kriminoloji
+düğün
+şerefe
+zürafa
+narin
+üzüm
+rehin
+merdane
+uğraş
+limon
+boya
+mama
+yuna
+elbiseli
+havuz
+şeftali
+saygılı
+lime
+idam
+soluk
+renk
+eyvah
+hendek
+sıcak
+sessizlik
+vahşice
+parıltısı
+blok
+tükürük
+pofuduk
+yüce
+parça
+evrak
+kıvrılıp
+cıvıl
+güçlü
+cik
+çiçek
+biri
+çırpınan
+allah
+çın
+uçak
+zil
+ajan
+dua
+buçuk
+ayı
+basımcılık
+fiş
+tıkmak
+zıkkım
+burun
+bariyer
+tıklım
+zıpkın
+dolaşım
+boşaltım
+usul
+çağlar
+sıfır
+gıcır
+anahtar
+pembe
+baharat
+pır
+patladı
+dede
+çatışma
+kırık
+zirve
+görkem
+korku
+yumuşak
+müthiş
+nefes
+biricik
+ayna
+pırıl
+annemin
+dem
+hal
+geriye
+gözlük
+kabarcık
+patlak
+patlatmak
+balon
+ön
+ilginç
+komik
+gezmek
+güzelsin
+toz
+yanak
+dikkatsizlik
+parlak
+dalgınlık
+çağlayan
+karşıya
+gaddarlık
+çırpıda
+burç
+pis
+kurt
+tıkılıp
+tuzak
+temiz
+çınlıyor
+boyunca
+topu
+çarpışmaya
+uçurumdan
+amaç
+bağırma
+cici
+vahim
+uçuşu
+geçen
+pırıltı
+gevşeklik
+tırnak
+tıkır
+bacak
+bir
+enkaz
+aç
+dram
+yukarı
+yavaş
+gen
+eğitmenlik
+ses
+dışı
+dondurucu
+bangır
+geçmiş
+fener
+tehlikeli
+çığlık
+hain
+vahşet
+göl
+kelime
+çirkin
+sahte
+sık
+patlama
+kılıç
+hav
+vız
+gümbürtü
+çeşme
+boncuk
+uzam
+muhteşem
+şişman
+dadı
+makas
+cam
+çilek
+cüce
+hart
+adaptasyon
+ince
+zıpla
+tomurcuk
+arada
+kapalı
+darı
+ısı
+takoz
+izin
+altı
+davul
+mandıra
+konuşan
+çiftlik
+ölümcül
+imparator
+çöl
+sel
+reklam
+siper
+aşık
+mikrofon
+adres
+tipik
+güvence
+şaheser
+açlık
+zebra
+bisküvi
+tur
+çapraz
+sözcük
+yolcu
+karşılık
+merdiven
+meşrubat
+masumiyet
+tuzluk
+post
+belki
+muhtaç
+sahtekar
+gazete
+kıyak
+insanım
+sözlü
+depo
+vücut
+vazo
+dizi
+rutin
+palyaço
+tabu
+dedikodu
+beslenme
+cumhuriyet
+olmak
+zevk
+kabile
+yaklaş
+topaç
+kuğu
+kazak
+hasır
+??laç
+tatlı
+nota
+tıkaç
+şike
+giysi
+sosyal
+mantar
+maden
+sohbet
+yakıt
+abaküs
+görevin
+denizci
+şive
+mum
+mantıksız
+kıskaç
+iris
+heykel
+motor
+madenci
+tiyatro
+tavuk
+zararsız
+ağız
+tilki
+yüzyıl
+koşum
+büyükelçi
+sığır
+alçak
+keşif
+bulgur
+sıpa
+mutsuz
+vaşak
+un
+kilit
+tane
+önerge
+iletişim
+otobüs
+hatalı
+sefa
+deli
+pencere
+tütün
+devlet
+parmak
+sarkaçlı
+sulamak
+sucu
+şair
+mayın
+yelek
+tüfek
+ruhsal
+dağ
+küresel
+ıstakoz
+uçuk
+silah
+eğil
+filo
+hamilelik
+köşk
+hassas
+tanı
+kapitalizm
+dinlen
+gençlik
+ülkü
+başa
+sirk
+sağlıklı
+uyuz
+şapka
+kütüphane
+yalı
+şaka
+sıhhat
+homojenlik
+yakın
+şehir
+hayran
+olanak
+takas
+armağan
+isim
+kıl
+tere
+
+ASSISTANT: ```json
+[
+  {"Word": "koca", "Imageability": 6},
+  {"Word": "yakarım", "Imageability": 5},
+  {"Word": "pisi", "Imageability": 4},
+  {"Word": "diken", "Imageability": 6},
+  {"Word": "başarılı", "Imageability": 3},
+  {"Word": "bezelye", "Imageability": 6},
+  {"Word": "onay", "Imageability": 3},
+  {"Word": "azamet", "Imageability": 4},
+  {"Word": "kare", "Imageability": 6},
+  {"Word": "bayrak", "Imageability": 7},
+  {"Word": "baloncuk", "Imageability": 6},
+  {"Word": "homurdanıyor", "Imageability": 4},
+  {"Word": "kel", "Imageability": 5},
+  {"Word": "zımbırtı", "Imageability": 2},
+  {"Word": "kahkaha", "Imageability": 6},
+  {"Word": "kalın", "Imageability": 5},
+  {"Word": "şipşak", "Imageability": 4},
+  {"Word": "örgü", "Imageability": 6},
+  {"Word": "köprüye", "Imageability": 6},
+  {"Word": "umut", "Imageability": 5},
+  {"Word": "sünger", "Imageability": 6},
+  {"Word": "çorba", "Imageability": 6},
+  {"Word": "zeki", "Imageability": 4},
+  {"Word": "yıldız", "Imageability": 7},
+  {"Word": "nöbet", "Imageability": 5},
+  {"Word": "karpuz", "Imageability": 7},
+  {"Word": "kurmak", "Imageability": 3},
+  {"Word": "amir", "Imageability": 5},
+  {"Word": "devrim", "Imageability": 4},
+  {"Word": "kilo", "Imageability": 5},
+  {"Word": "alay", "Imageability": 4},
+  {"Word": "diploma", "Imageability": 5},
+  {"Word": "güm", "Imageability": 2},
+  {"Word": "bulut", "Imageability": 7},
+  {"Word": "vızır", "Imageability": 2},
+  {"Word": "esna", "Imageability": 3},
+  {"Word": "eko", "Imageability": 3},
+  {"Word": "paramparça", "Imageability": 5},
+  {"Word": "gök", "Imageability": 7},
+  {"Word": "ışık", "Imageability": 7},
+  {"Word": "çizgi", "Imageability": 6},
+  {"Word": "cazip", "Imageability": 4},
+  {"Word": "muamele", "Imageability": 3},
+  {"Word": "şişko", "Imageability": 6},
+  {"Word": "kalabalık", "Imageability": 5},
+  {"Word": "göz", "Imageability": 7},
+  {"Word": "bar", "Imageability": 6},
+  {"Word": "buhar", "Imageability": 6},
+  {"Word": "öksürük", "Imageability": 5},
+  {"Word": "akışkan", "Imageability": 4},
+  {"Word": "küçük", "Imageability": 6},
+  {"Word": "çıkış", "Imageability": 5},
+  {"Word": "suni", "Imageability": 3},
+  {"Word": "bölme", "Imageability": 4},
+  {"Word": "duymak", "Imageability": 3},
+  {"Word": "modül", "Imageability": 2},
+  {"Word": "derin", "Imageability": 5},
+  {"Word": "sinsice", "Imageability": 4},
+  {"Word": "kask", "Imageability": 6},
+  {"Word": "yönetmelik", "Imageability": 2},
+  {"Word": "kalp", "Imageability": 7},
+  {"Word": "sevk", "Imageability": 3},
+  {"Word": "deney", "Imageability": 5},
+  {"Word": "şeytan", "Imageability": 6},
+  {"Word": "yarı", "Imageability": 5},
+  {"Word": "baba", "Imageability": 7},
+  {"Word": "havza", "Imageability": 5},
+  {"Word": "medya", "Imageability": 4},
+  {"Word": "saygın", "Imageability": 3},
+  {"Word": "çatlamış", "Imageability": 5},
+  {"Word": "kıtır", "Imageability": 4},
+  {"Word": "kumru", "Imageability": 6},
+  {"Word": "hemen", "Imageability": 3},
+  {"Word": "yendi", "Imageability": 3},
+  {"Word": "şaman", "Imageability": 4},
+  {"Word": "uzak", "Imageability": 5},
+  {"Word": "çoban", "Imageability": 6},
+  {"Word": "deve", "Imageability": 7},
+  {"Word": "yaramaz", "Imageability": 5},
+  {"Word": "sos", "Imageability": 6},
+  {"Word": "hayal", "Imageability": 6},
+  {"Word": "beğendin", "Imageability": 3},
+  {"Word": "gündüz", "Imageability": 7},
+  {"Word": "haşır", "Imageability": 2},
+  {"Word": "ağa", "Imageability": 5},
+  {"Word": "öpücük", "Imageability": 6},
+  {"Word": "altın", "Imageability": 7},
+  {"Word": "aptalca", "Imageability": 3},
+  {"Word": "repo", "Imageability": 2},
+  {"Word": "içten", "Imageability": 4},
+  {"Word": "zurnacı", "Imageability": 6},
+  {"Word": "berbat", "Imageability": 3},
+  {"Word": "merhametli", "Imageability": 3},
+  {"Word": "inanılmazlı", "Imageability": 2},
+  {"Word": "şikayet", "Imageability": 3},
+  {"Word": "kova", "Imageability": 6},
+  {"Word": "şimşek", "Imageability": 7},
+  {"Word": "hin", "Imageability": 3},
+  {"Word": "kafesi", "Imageability": 6},
+  {"Word": "enayi", "Imageability": 5},
+  {"Word": "iki", "Imageability": 1},
+  {"Word": "resmî", "Imageability": 3},
+  {"Word": "istifa", "Imageability": 3},
+  {"Word": "boru", "Imageability": 6},
+  {"Word": "bor", "Imageability": 3},
+  {"Word": "kıvrık", "Imageability": 5},
+  {"Word": "tahsisat", "Imageability": 2},
+  {"Word": "bakla", "Imageability": 6},
+  {"Word": "kes", "Imageability": 5},
+  {"Word": "suç", "Imageability": 4},
+  {"Word": "klan", "Imageability": 3},
+  {"Word": "cilt", "Imageability": 6},
+  {"Word": "ayak", "Imageability": 7},
+  {"Word": "sema", "Imageability": 5},
+  {"Word": "olumlu", "Imageability": 3},
+  {"Word": "kesik", "Imageability": 5},
+  {"Word": "taş", "Imageability": 7},
+  {"Word": "argo", "Imageability": 3},
+  {"Word": "cila", "Imageability": 5},
+  {"Word": "zihin", "Imageability": 5},
+  {"Word": "vur", "Imageability": 5},
+  {"Word": "ebat", "Imageability": 4},
+  {"Word": "santral", "Imageability": 5},
+  {"Word": "guru", "Imageability": 3},
+  {"Word": "ada", "Imageability": 6},
+  {"Word": "telaffuz", "Imageability": 2},
+  {"Word": "kaktüs", "Imageability": 7},
+  {"Word": "kasa", "Imageability": 6},
+  {"Word": "koruyucu", "Imageability": 4},
+  {"Word": "müzik", "Imageability": 7},
+  {"Word": "kül", "Imageability": 6},
+  {"Word": "umursamaz", "Imageability": 3},
+  {"Word": "üst", "Imageability": 5},
+  {"Word": "ilk", "Imageability": 5},
+  {"Word": "soğuk", "Imageability": 6},
+  {"Word": "muck", "Imageability": 2},
+  {"Word": "zencefil", "Imageability": 6},
+  {"Word": "göbek", "Imageability": 6},
+  {"Word": "kafa", "Imageability": 7},
+  {"Word": "kütle", "Imageability": 5},
+  {"Word": "bant", "Imageability": 6},
+  {"Word": "biçilmiş", "Imageability": 4},
+  {"Word": "ısrar", "Imageability": 3},
+  {"Word": "sol", "Imageability": 5},
+  {"Word": "çıngırak", "Imageability": 6},
+  {"Word": "pek", "Imageability": 3},
+  {"Word": "kıtlık", "Imageability": 4},
+  {"Word": "ideal", "Imageability": 3},
+  {"Word": "koştum", "Imageability": 3},
+  {"Word": "dikkatli", "Imageability": 4},
+  {"Word": "ak", "Imageability": 6},
+  {"Word": "zam", "Imageability": 3},
+  {"Word": "temas", "Imageability": 5},
+  {"Word": "vıcık", "Imageability": 6},
+  {"Word": "blöf", "Imageability": 4},
+  {"Word": "fırlattı", "Imageability": 6},
+  {"Word": "mızrak", "Imageability": 7},
+  {"Word": "kulak", "Imageability": 7},
+  {"Word": "badminton", "Imageability": 6},
+  {"Word": "vasi", "Imageability": 3},
+  {"Word": "aft", "Imageability": 4},
+  {"Word": "karınca", "Imageability": 7},
+  {"Word": "erkek", "Imageability": 7},
+  {"Word": "turşu", "Imageability": 6},
+  {"Word": "kâbus", "Imageability": 6},
+  {"Word": "halat", "Imageability": 7},
+  {"Word": "uzun", "Imageability": 3},
+  {"Word": "tüyo", "Imageability": 4},
+  {"Word": "çorap", "Imageability": 7},
+  {"Word": "kalamata", "Imageability": 5},
+  {"Word": "ateş", "Imageability": 7},
+  {"Word": "çağır", "Imageability": 5},
+  {"Word": "tuğ", "Imageability": 5},
+  {"Word": "oluk", "Imageability": 5},
+  {"Word": "yuvarlak", "Imageability": 7},
+  {"Word": "şut", "Imageability": 6},
+  {"Word": "kelebek", "Imageability": 7},
+  {"Word": "paye", "Imageability": 3},
+  {"Word": "ak", "Imageability": 6},
+  {"Word": "şövalye", "Imageability": 6},
+  {"Word": "piliç", "Imageability": 7},
+  {"Word": "filolog", "Imageability": 2},
+  {"Word": "defol", "Imageability": 5},
+  {"Word": "namuslu", "Imageability": 3},
+  {"Word": "masa", "Imageability": 7},
+  {"Word": "içme", "Imageability": 5},
+  {"Word": "tanecik", "Imageability": 5},
+  {"Word": "zevkli", "Imageability": 4},
+  {"Word": "kuzen", "Imageability": 7},
+  {"Word": "judo", "Imageability": 6},
+  {"Word": "ıslak", "Imageability": 6},
+  {"Word": "geyik", "Imageability": 7},
+  {"Word": "düzgün", "Imageability": 4},
+  {"Word": "tavan", "Imageability": 7},
+  {"Word": "net", "Imageability": 4},
+  {"Word": "ağaç", "Imageability": 7},
+  {"Word": "inkar", "Imageability": 3},
+  {"Word": "kıvırcık", "Imageability": 6},
+  {"Word": "saklanma", "Imageability": 5},
+  {"Word": "dostluk", "Imageability": 4},
+  {"Word": "üzgün", "Imageability": 4},
+  {"Word": "esir", "Imageability": 6},
+  {"Word": "dâhi", "Imageability": 3},
+  {"Word": "şebeke", "Imageability": 5},
+  {"Word": "rahibe", "Imageability": 6},
+  {"Word": "berrak", "Imageability": 5},
+  {"Word": "sır", "Imageability": 3},
+  {"Word": "kımılda", "Imageability": 5},
+  {"Word": "cıva", "Imageability": 6},
+  {"Word": "fısıltı", "Imageability": 6},
+  {"Word": "lokum", "Imageability": 7},
+  {"Word": "teki", "Imageability": 3},
+  {"Word": "kale", "Imageability": 7},
+  {"Word": "beka", "Imageability": 3},
+  {"Word": "kreş", "Imageability": 6},
+  {"Word": "zıpzıp", "Imageability": 6},
+  {"Word": "sabır", "Imageability": 3},
+  {"Word": "topluluk", "Imageability": 4},
+  {"Word": "savmacılık", "Imageability": 2},
+  {"Word": "düt", "Imageability": 3},
+  {"Word": "seçim", "Imageability": 5},
+  {"Word": "şanslı", "Imageability": 4},
+  {"Word": "açık", "Imageability": 4},
+  {"Word": "model", "Imageability": 4},
+  {"Word": "birazcık", "Imageability": 2},
+  {"Word": "yazık", "Imageability": 3},
+  {"Word": "çırpı", "Imageability": 4},
+  {"Word": "tekbir", "Imageability": 3},
+  {"Word": "muştu", "Imageability": 3},
+  {"Word": "sürpriz", "Imageability": 6},
+  {"Word": "düz", "Imageability": 3},
+  {"Word": "ileri", "Imageability": 3},
+  {"Word": "vida", "Imageability": 7},
+  {"Word": "bayılıyorum", "Imageability": 4},
+  {"Word": "koku", "Imageability": 7},
+  {"Word": "taç", "Imageability": 6},
+  {"Word": "göç", "Imageability": 5},
+  {"Word": "mal", "Imageability": 7},
+  {"Word": "fıçı", "Imageability": 6},
+  {"Word": "pürüzsüz", "Imageability": 4},
+  {"Word": "iğrenç", "Imageability": 5},
+  {"Word": "feda", "Imageability": 3},
+  {"Word": "istiklal", "Imageability": 3},
+  {"Word": "kısa", "Imageability": 3},
+  {"Word": "konsorsiyum", "Imageability": 2},
+  {"Word": "aşağı", "Imageability": 3},
+  {"Word": "giyecek", "Imageability": 7},
+  {"Word": "zoka", "Imageability": 3},
+  {"Word": "boş", "Imageability": 3},
+  {"Word": "tekne", "Imageability": 7},
+  {"Word": "kasıtlı", "Imageability": 3},
+  {"Word": "düpedüz", "Imageability": 3},
+  {"Word": "incelemek", "Imageability": 4},
+  {"Word": "sergi", "Imageability": 6},
+  {"Word": "tekme", "Imageability": 7},
+  {"Word": "eylem", "Imageability": 3},
+  {"Word": "minik", "Imageability": 6},
+  {"Word": "acı", "Imageability": 7},
+  {"Word": "hücre", "Imageability": 6},
+  {"Word": "kabuğu", "Imageability": 6},
+  {"Word": "ödül", "Imageability": 7},
+  {"Word": "sıkıntılı", "Imageability": 4},
+  {"Word": "indirmek", "Imageability": 5},
+  {"Word": "dörtgen", "Imageability": 5},
+  {"Word": "buz", "Imageability": 7},
+  {"Word": "atak", "Imageability": 6},
+  {"Word": "dansçı", "Imageability": 6},
+  {"Word": "kurtçuk", "Imageability": 6},
+  {"Word": "site", "Imageability": 5},
+  {"Word": "takviye", "Imageability": 3},
+  {"Word": "hoşçakal", "Imageability": 4},
+  {"Word": "gasp", "Imageability": 5},
+  {"Word": "broş", "Imageability": 6},
+  {"Word": "tıkırtı", "Imageability": 6},
+  {"Word": "saat", "Imageability": 7},
+  {"Word": "hıçkırık", "Imageability": 6},
+  {"Word": "cadı", "Imageability": 6},
+  {"Word": "amblem", "Imageability": 6},
+  {"Word": "tanıştık", "Imageability": 5},
+  {"Word": "mâni", "Imageability": 3},
+  {"Word": "lastik", "Imageability": 7},
+  {"Word": "koptu", "Imageability": 6},
+  {"Word": "üstat", "Imageability": 3},
+  {"Word": "bariz", "Imageability": 3},
+  {"Word": "tartım", "Imageability": 4},
+  {"Word": "domuz", "Imageability": 7},
+  {"Word": "taburcu", "Imageability": 3},
+  {"Word": "para", "Imageability": 7},
+  {"Word": "yepyeni", "Imageability": 4},
+  {"Word": "sarımsak", "Imageability": 7},
+  {"Word": "aziz", "Imageability": 3},
+  {"Word": "solo", "Imageability": 3},
+  {"Word": "yuva", "Imageability": 7},
+  {"Word": "tez", "Imageability": 3},
+  {"Word": "eşek", "Imageability": 7},
+  {"Word": "yastık", "Imageability": 7},
+  {"Word": "şak", "Imageability": 3},
+  {"Word": "akrep", "Imageability": 7},
+  {"Word": "sert", "Imageability": 4},
+  {"Word": "bomba", "Imageability": 7},
+  {"Word": "incelik", "Imageability": 3},
+  {"Word": "zırh", "Imageability": 6},
+  {"Word": "gereksinim", "Imageability": 2},
+  {"Word": "kapat", "Imageability": 5},
+  {"Word": "folklor", "Imageability": 4},
+  {"Word": "zayıf", "Imageability": 3},
+  {"Word": "düdük", "Imageability": 6},
+  {"Word": "alım", "Imageability": 3},
+  {"Word": "sürtük", "Imageability": 5},
+  {"Word": "alabora", "Imageability": 6},
+  {"Word": "metal", "Imageability": 6},
+  {"Word": "çaydanlık", "Imageability": 7},
+  {"Word": "yumuşakça", "Imageability": 4},
+  {"Word": "kırt", "Imageability": 4},
+  {"Word": "güney", "Imageability": 5},
+  {"Word": "çarptık", "Imageability": 6},
+  {"Word": "sahi", "Imageability": 2},
+  {"Word": "siyah", "Imageability": 7},
+  {"Word": "hoşt", "Imageability": 3},
+  {"Word": "bıçak", "Imageability": 7},
+  {"Word": "sıkı", "Imageability": 4},
+  {"Word": "güneş", "Imageability": 7},
+  {"Word": "pat", "Imageability": 6},
+  {"Word": "bebek", "Imageability": 7},
+  {"Word": "değer", "Imageability": 3},
+  {"Word": "çırp", "Imageability": 5},
+  {"Word": "cesaretsizlik", "Imageability": 2},
+  {"Word": "tam", "Imageability": 3},
+  {"Word": "yumurta", "Imageability": 7},
+  {"Word": "ihtiyar", "Imageability": 5},
+  {"Word": "sakin", "Imageability": 4},
+  {"Word": "çat", "Imageability": 5},
+  {"Word": "pirinç", "Imageability": 6},
+  {"Word": "uzay", "Imageability": 6},
+  {"Word": "kirpi", "Imageability": 7},
+  {"Word": "kıvrak", "Imageability": 4},
+  {"Word": "oval", "Imageability": 5},
+  {"Word": "inanılmaz", "Imageability": 2},
+  {"Word": "zıp", "Imageability": 4},
+  {"Word": "çatlak", "Imageability": 5},
+  {"Word": "acıyor", "Imageability": 3},
+  {"Word": "şaşırtıcı", "Imageability": 2},
+  {"Word": "çattı", "Imageability": 5},
+  {"Word": "birinci", "Imageability": 3},
+  {"Word": "gürültü", "Imageability": 6},
+  {"Word": "pırt", "Imageability": 4},
+  {"Word": "yapışkan", "Imageability": 5},
+  {"Word": "afet", "Imageability": 4},
+  {"Word": "alt", "Imageability": 3},
+  {"Word": "karanlık", "Imageability": 5},
+  {"Word": "falaka", "Imageability": 5},
+  {"Word": "emlakçı", "Imageability": 3},
+  {"Word": "boşa", "Imageability": 2},
+  {"Word": "pırlanta", "Imageability": 7},
+  {"Word": "jön", "Imageability": 3},
+  {"Word": "fırladı", "Imageability": 6},
+  {"Word": "sus", "Imageability": 3},
+  {"Word": "mini", "Imageability": 4},
+  {"Word": "tombul", "Imageability": 5},
+  {"Word": "kokarca", "Imageability": 6},
+  {"Word": "zonkluyor", "Imageability": 4},
+  {"Word": "vızıltı", "Imageability": 6},
+  {"Word": "gel", "Imageability": 3},
+  {"Word": "mas", "Imageability": 3},
+  {"Word": "rahat", "Imageability": 4},
+  {"Word": "gir", "Imageability": 5},
+  {"Word": "kıvrım", "Imageability": 4},
+  {"Word": "görüntü", "Imageability": 7},
+  {"Word": "aşırı", "Imageability": 2},
+  {"Word": "hızlı", "Imageability": 4},
+  {"Word": "gezi", "Imageability": 5},
+  {"Word": "patlayacak", "Imageability": 5},
+  {"Word": "sivrisinek", "Imageability": 7},
+  {"Word": "kavga", "Imageability": 5},
+  {"Word": "yağmur", "Imageability": 7},
+  {"Word": "arsa", "Imageability": 4},
+  {"Word": "hop", "Imageability": 4},
+  {"Word": "horluyor", "Imageability": 5},
+  {"Word": "çörek", "Imageability": 7},
+  {"Word": "gelecek", "Imageability": 3},
+  {"Word": "gümbür", "Imageability": 5},
+  {"Word": "çatal", "Imageability": 7},
+  {"Word": "sonsuz", "Imageability": 2},
+  {"Word": "melek", "Imageability": 6},
+  {"Word": "bayağı", "Imageability": 2},
+  {"Word": "aktarım", "Imageability": 2},
+  {"Word": "patlayıcı", "Imageability": 6},
+  {"Word": "sıcaklık", "Imageability": 5},
+  {"Word": "ayıp", "Imageability": 2},
+  {"Word": "fısır", "Imageability": 5},
+  {"Word": "koy", "Imageability": 5},
+  {"Word": "kıymık", "Imageability": 5},
+  {"Word": "sihirli", "Imageability": 5},
+  {"Word": "suçlu", "Imageability": 3},
+  {"Word": "dik", "Imageability": 4},
+  {"Word": "farz", "Imageability": 2},
+  {"Word": "beden", "Imageability": 4},
+  {"Word": "salak", "Imageability": 3},
+  {"Word": "gümüş", "Imageability": 6},
+  {"Word": "titriyor", "Imageability": 4},
+  {"Word": "yüksek", "Imageability": 5},
+  {"Word": "epey", "Imageability": 2},
+  {"Word": "cılız", "Imageability": 3},
+  {"Word": "korkunç", "Imageability": 5},
+  {"Word": "sivri", "Imageability": 6},
+  {"Word": "amirlik", "Imageability": 2},
+  {"Word": "pürüz", "Imageability": 4},
+  {"Word": "çabuk", "Imageability": 4},
+  {"Word": "gaf", "Imageability": 2},
+  {"Word": "şeker", "Imageability": 7},
+  {"Word": "uçtu", "Imageability": 6},
+  {"Word": "doğal", "Imageability": 4},
+  {"Word": "pörçük", "Imageability": 3},
+  {"Word": "şarkı", "Imageability": 7},
+  {"Word": "zarar", "Imageability": 3},
+  {"Word": "hâlâ", "Imageability": 2},
+  {"Word": "uçurmak", "Imageability": 5},
+  {"Word": "rüya", "Imageability": 6},
+  {"Word": "bira", "Imageability": 7},
+  {"Word": "cimri", "Imageability": 3},
+  {"Word": "güç", "Imageability": 4},
+  {"Word": "katil", "Imageability": 5},
+  {"Word": "at", "Imageability": 7},
+  {"Word": "fani", "Imageability": 2},
+  {"Word": "doktora", "Imageability": 3},
+  {"Word": "canavar", "Imageability": 6},
+  {"Word": "ceza", "Imageability": 3},
+  {"Word": "miyav", "Imageability": 6},
+  {"Word": "eksik", "Imageability": 3},
+  {"Word": "keskin", "Imageability": 6},
+  {"Word": "meme", "Imageability": 6},
+  {"Word": "merhamet", "Imageability": 2},
+  {"Word": "sıradan", "Imageability": 2},
+  {"Word": "tırtıklı", "Imageability": 5},
+  {"Word": "kuzey", "Imageability": 5},
+  {"Word": "tık", "Imageability": 5},
+  {"Word": "bas", "Imageability": 4},
+  {"Word": "ara", "Imageability": 3},
+  {"Word": "tıkandı", "Imageability": 5},
+  {"Word": "delilik", "Imageability": 2},
+  {"Word": "arka", "Imageability": 4},
+  {"Word": "büro", "Imageability": 5},
+  {"Word": "kutsal", "Imageability": 3},
+  {"Word": "pekala", "Imageability": 2},
+  {"Word": "tuz", "Imageability": 7},
+  {"Word": "sağlam", "Imageability": 5},
+  {"Word": "geç", "Imageability": 3},
+  {"Word": "zikzak", "Imageability": 5},
+  {"Word": "sıkışık", "Imageability": 4},
+  {"Word": "ağır", "Imageability": 5},
+  {"Word": "eşey", "Imageability": 3},
+  {"Word": "iktiza", "Imageability": 2},
+  {"Word": "çalışkan", "Imageability": 5},
+  {"Word": "neşeli", "Imageability": 6},
+  {"Word": "kiraz", "Imageability": 7},
+  {"Word": "korsan", "Imageability": 6},
+  {"Word": "ek", "Imageability": 1},
+  {"Word": "şükran", "Imageability": 3},
+  {"Word": "törpü", "Imageability": 5},
+  {"Word": "kuraklık", "Imageability": 6},
+  {"Word": "akaç", "Imageability": 1},
+  {"Word": "fidye", "Imageability": 4},
+  {"Word": "esrarengiz", "Imageability": 3},
+  {"Word": "yansıtıcı", "Imageability": 4},
+  {"Word": "müktesebat", "Imageability": 1},
+  {"Word": "rom", "Imageability": 3},
+  {"Word": "şamandıra", "Imageability": 6},
+  {"Word": "yapay", "Imageability": 4},
+  {"Word": "olumsuz", "Imageability": 3},
+  {"Word": "işçi", "Imageability": 6},
+  {"Word": "tekerleme", "Imageability": 5},
+  {"Word": "dalga", "Imageability": 7},
+  {"Word": "sessiz", "Imageability": 5},
+  {"Word": "haya", "Imageability": 3},
+  {"Word": "yönetici", "Imageability": 5},
+  {"Word": "sera", "Imageability": 6},
+  {"Word": "medyum", "Imageability": 4},
+  {"Word": "dilek", "Imageability": 6},
+  {"Word": "lider", "Imageability": 6},
+  {"Word": "mis", "Imageability": 1},
+  {"Word": "hektar", "Imageability": 3},
+  {"Word": "sivil", "Imageability": 5},
+  {"Word": "talk", "Imageability": 1},
+  {"Word": "şahıs", "Imageability": 5},
+  {"Word": "amiral", "Imageability": 6},
+  {"Word": "doğum", "Imageability": 7},
+  {"Word": "sığa", "Imageability": 1},
+  {"Word": "felsefe", "Imageability": 3},
+  {"Word": "sevinç", "Imageability": 6},
+  {"Word": "lanet", "Imageability": 3},
+  {"Word": "mil", "Imageability": 3},
+  {"Word": "ipek", "Imageability": 7},
+  {"Word": "yazar", "Imageability": 6},
+  {"Word": "olağan", "Imageability": 4},
+  {"Word": "karate", "Imageability": 6},
+  {"Word": "yolculuklar", "Imageability": 6},
+  {"Word": "savaş", "Imageability": 6},
+  {"Word": "zengin", "Imageability": 5},
+  {"Word": "parite", "Imageability": 2},
+  {"Word": "muhafaza", "Imageability": 4},
+  {"Word": "nişanlı", "Imageability": 6},
+  {"Word": "ast", "Imageability": 3},
+  {"Word": "beyefendi", "Imageability": 5},
+  {"Word": "hatun", "Imageability": 4},
+  {"Word": "kaplan", "Imageability": 7},
+  {"Word": "toksikolog", "Imageability": 2},
+  {"Word": "kaya", "Imageability": 7},
+  {"Word": "karton", "Imageability": 6},
+  {"Word": "mevzuat", "Imageability": 2},
+  {"Word": "taka", "Imageability": 1},
+  {"Word": "ev", "Imageability": 7},
+  {"Word": "bataklık", "Imageability": 6},
+  {"Word": "rehber", "Imageability": 5},
+  {"Word": "eten", "Imageability": 1},
+  {"Word": "pratik", "Imageability": 4},
+  {"Word": "zamk", "Imageability": 5},
+  {"Word": "nitelik", "Imageability": 3},
+  {"Word": "yaralı", "Imageability": 6},
+  {"Word": "yaban", "Imageability": 6},
+  {"Word": "okul", "Imageability": 7},
+  {"Word": "boyut", "Imageability": 4},
+  {"Word": "takip", "Imageability": 5},
+  {"Word": "tokat", "Imageability": 6},
+  {"Word": "tünel", "Imageability": 6},
+  {"Word": "naif", "Imageability": 4},
+  {"Word": "fikir", "Imageability": 5},
+  {"Word": "saki", "Imageability": 1},
+  {"Word": "vekil", "Imageability": 5},
+  {"Word": "yanlış", "Imageability": 4},
+  {"Word": "yarış", "Imageability": 6},
+  {"Word": "kuka", "Imageability": 1},
+  {"Word": "tercüman", "Imageability": 5},
+  {"Word": "çete", "Imageability": 5},
+  {"Word": "motosiklet", "Imageability": 7},
+  {"Word": "niş", "Imageability": 3},
+  {"Word": "herkes", "Imageability": 5},
+  {"Word": "marul", "Imageability": 6},
+  {"Word": "kırıcı", "Imageability": 4},
+  {"Word": "hit", "Imageability": 1},
+  {"Word": "kokpit", "Imageability": 6},
+  {"Word": "hap", "Imageability": 5},
+  {"Word": "yön", "Imageability": 5},
+  {"Word": "ait", "Imageability": 2},
+  {"Word": "sürekli", "Imageability": 4},
+  {"Word": "seri", "Imageability": 4},
+  {"Word": "ihya", "Imageability": 3},
+  {"Word": "ofis", "Imageability": 6},
+  {"Word": "antrenman", "Imageability": 6},
+  {"Word": "tahmin", "Imageability": 5},
+  {"Word": "hoş", "Imageability": 6},
+  {"Word": "meclis", "Imageability": 5},
+  {"Word": "bakalit", "Imageability": 1},
+  {"Word": "kil", "Imageability": 6},
+  {"Word": "ormancılık", "Imageability": 3},
+  {"Word": "kaşan", "Imageability": 1},
+  {"Word": "yaşlı", "Imageability": 5},
+  {"Word": "suma", "Imageability": 1},
+  {"Word": "silsile", "Imageability": 3},
+  {"Word": "doğaüstü", "Imageability": 4},
+  {"Word": "koltuk", "Imageability": 7},
+  {"Word": "telefon", "Imageability": 7},
+  {"Word": "yüksük", "Imageability": 4},
+  {"Word": "mink", "Imageability": 1},
+  {"Word": "mezalim", "Imageability": 2},
+  {"Word": "kahve", "Imageability": 7},
+  {"Word": "tedirgin", "Imageability": 5},
+  {"Word": "gurur", "Imageability": 5},
+  {"Word": "süit", "Imageability": 3},
+  {"Word": "ala", "Imageability": 1},
+  {"Word": "nan", "Imageability": 1},
+  {"Word": "tesadüfen", "Imageability": 3},
+  {"Word": "arazi", "Imageability": 6},
+  {"Word": "plaket", "Imageability": 5},
+  {"Word": "zor", "Imageability": 4},
+  {"Word": "sunu", "Imageability": 3},
+  {"Word": "cevap", "Imageability": 5},
+  {"Word": "dönen", "Imageability": 5},
+  {"Word": "logo", "Imageability": 4},
+  {"Word": "kuşku", "Imageability": 4},
+  {"Word": "velet", "Imageability": 4},
+  {"Word": "kriminoloji", "Imageability": 2},
+  {"Word": "düğün", "Imageability": 7},
+  {"Word": "şerefe", "Imageability": 4},
+  {"Word": "zürafa", "Imageability": 7},
+  {"Word": "narin", "Imageability": 5},
+  {"Word": "üzüm", "Imageability": 7},
+  {"Word": "rehin", "Imageability": 4},
+  {"Word": "merdane", "Imageability": 6},
+  {"Word": "uğraş", "Imageability": 4},
+  {"Word": "limon", "Imageability": 7},
+  {"Word": "boya", "Imageability": 6},
+  {"Word": "mama", "Imageability": 6},
+  {"Word": "yuna", "Imageability": 1},
+  {"Word": "elbiseli", "Imageability": 5},
+  {"Word": "havuz", "Imageability": 7},
+  {"Word": "şeftali", "Imageability": 7},
+  {"Word": "saygılı", "Imageability": 5},
+  {"Word": "lime", "Imageability": 1},
+  {"Word": "idam", "Imageability": 4},
+  {"Word": "soluk", "Imageability": 5},
+  {"Word": "renk", "Imageability": 7},
+  {"Word": "eyvah", "Imageability": 4},
+  {"Word": "hendek", "Imageability": 6},
+  {"Word": "sıcak", "Imageability": 7},
+  {"Word": "sessizlik", "Imageability": 5},
+  {"Word": "vahşice", "Imageability": 5},
+  {"Word": "parıltısı", "Imageability": 6},
+  {"Word": "blok", "Imageability": 4},
+  {"Word": "tükürük", "Imageability": 6},
+  {"Word": "pofuduk", "Imageability": 7},
+  {"Word": "yüce", "Imageability": 6},
+  {"Word": "parça", "Imageability": 6},
+  {"Word": "evrak", "Imageability": 3},
+  {"Word": "kıvrılıp", "Imageability": 5},
+  {"Word": "cıvıl", "Imageability": 7},
+  {"Word": "güçlü", "Imageability": 6},
+  {"Word": "cik", "Imageability": 3},
+  {"Word": "çiçek", "Imageability": 7},
+  {"Word": "biri", "Imageability": 2},
+  {"Word": "çırpınan", "Imageability": 6},
+  {"Word": "allah", "Imageability": 5},
+  {"Word": "çın", "Imageability": 6},
+  {"Word": "uçak", "Imageability": 7},
+  {"Word": "zil", "Imageability": 7},
+  {"Word": "ajan", "Imageability": 5},
+  {"Word": "dua", "Imageability": 5},
+  {"Word": "buçuk", "Imageability": 3},
+  {"Word": "ayı", "Imageability": 7},
+  {"Word": "basımcılık", "Imageability": 2},
+  {"Word": "fiş", "Imageability": 5},
+  {"Word": "tıkmak", "Imageability": 4},
+  {"Word": "zıkkım", "Imageability": 3},
+  {"Word": "burun", "Imageability": 7},
+  {"Word": "bariyer", "Imageability": 5},
+  {"Word": "tıklım", "Imageability": 5},
+  {"Word": "zıpkın", "Imageability": 6},
+  {"Word": "dolaşım", "Imageability": 4},
+  {"Word": "boşaltım", "Imageability": 3},
+  {"Word": "usul", "Imageability": 4},
+  {"Word": "çağlar", "Imageability": 5},
+  {"Word": "sıfır", "Imageability": 6},
+  {"Word": "gıcır", "Imageability": 6},
+  {"Word": "anahtar", "Imageability": 7},
+  {"Word": "pembe", "Imageability": 7},
+  {"Word": "baharat", "Imageability": 6},
+  {"Word": "pır", "Imageability": 3},
+  {"Word": "patladı", "Imageability": 6},
+  {"Word": "dede", "Imageability": 7},
+  {"Word": "çatışma", "Imageability": 5},
+  {"Word": "kırık", "Imageability": 6},
+  {"Word": "zirve", "Imageability": 6},
+  {"Word": "görkem", "Imageability": 6},
+  {"Word": "korku", "Imageability": 6},
+  {"Word": "yumuşak", "Imageability": 7},
+  {"Word": "müthiş", "Imageability": 6},
+  {"Word": "nefes", "Imageability": 6},
+  {"Word": "biricik", "Imageability": 4},
+  {"Word": "ayna", "Imageability": 7},
+  {"Word": "pırıl", "Imageability": 6},
+  {"Word": "annemin", "Imageability": 4},
+  {"Word": "dem", "Imageability": 4},
+  {"Word": "hal", "Imageability": 4},
+  {"Word": "geriye", "Imageability": 3},
+  {"Word": "gözlük", "Imageability": 7},
+  {"Word": "kabarcık", "Imageability": 6},
+  {"Word": "patlak", "Imageability": 6},
+  {"Word": "patlatmak", "Imageability": 5},
+  {"Word": "balon", "Imageability": 7},
+  {"Word": "ön", "Imageability": 3},
+  {"Word": "ilginç", "Imageability": 4},
+  {"Word": "komik", "Imageability": 6},
+  {"Word": "gezmek", "Imageability": 6},
+  {"Word": "güzelsin", "Imageability": 4},
+  {"Word": "toz", "Imageability": 6},
+  {"Word": "yanak", "Imageability": 7},
+  {"Word": "dikkatsizlik", "Imageability": 3},
+  {"Word": "parlak", "Imageability": 7},
+  {"Word": "dalgınlık", "Imageability": 4},
+  {"Word": "çağlayan", "Imageability": 6},
+  {"Word": "karşıya", "Imageability": 3},
+  {"Word": "gaddarlık", "Imageability": 5},
+  {"Word": "çırpıda", "Imageability": 5},
+  {"Word": "burç", "Imageability": 5},
+  {"Word": "pis", "Imageability": 5},
+  {"Word": "kurt", "Imageability": 7},
+  {"Word": "tıkılıp", "Imageability": 4},
+  {"Word": "tuzak", "Imageability": 6},
+  {"Word": "temiz", "Imageability": 7},
+  {"Word": "çınlıyor", "Imageability": 6},
+  {"Word": "boyunca", "Imageability": 3},
+  {"Word": "topu", "Imageability": 7},
+  {"Word": "çarpışmaya", "Imageability": 5},
+  {"Word": "uçurumdan", "Imageability": 6},
+  {"Word": "amaç", "Imageability": 3},
+  {"Word": "bağırma", "Imageability": 6},
+  {"Word": "cici", "Imageability": 4},
+  {"Word": "vahim", "Imageability": 5},
+  {"Word": "uçuşu", "Imageability": 6},
+  {"Word": "geçen", "Imageability": 3},
+  {"Word": "pırıltı", "Imageability": 6},
+  {"Word": "gevşeklik", "Imageability": 3},
+  {"Word": "tırnak", "Imageability": 7},
+  {"Word": "tıkır", "Imageability": 4},
+  {"Word": "bacak", "Imageability": 7},
+  {"Word": "bir", "Imageability": 2},
+  {"Word": "enkaz", "Imageability": 6},
+  {"Word": "aç", "Imageability": 6},
+  {"Word": "dram", "Imageability": 4},
+  {"Word": "yukarı", "Imageability": 3},
+  {"Word": "yavaş", "Imageability": 5},
+  {"Word": "gen", "Imageability": 2},
+  {"Word": "eğitmenlik", "Imageability": 2},
+  {"Word": "ses", "Imageability": 7},
+  {"Word": "dışı", "Imageability": 5},
+  {"Word": "dondurucu", "Imageability": 6},
+  {"Word": "bangır", "Imageability": 6},
+  {"Word": "geçmiş", "Imageability": 5},
+  {"Word": "fener", "Imageability": 7},
+  {"Word": "tehlikeli", "Imageability": 6},
+  {"Word": "çığlık", "Imageability": 7},
+  {"Word": "hain", "Imageability": 5},
+  {"Word": "vahşet", "Imageability": 6},
+  {"Word": "göl", "Imageability": 7},
+  {"Word": "kelime", "Imageability": 3},
+  {"Word": "çirkin", "Imageability": 5},
+  {"Word": "sahte", "Imageability": 5},
+  {"Word": "sık", "Imageability": 5},
+  {"Word": "patlama", "Imageability": 7},
+  {"Word": "kılıç", "Imageability": 7},
+  {"Word": "hav", "Imageability": 5},
+  {"Word": "vız", "Imageability": 3},
+  {"Word": "gümbürtü", "Imageability": 6},
+  {"Word": "çeşme", "Imageability": 7},
+  {"Word": "boncuk", "Imageability": 7},
+  {"Word": "uzam", "Imageability": 4},
+  {"Word": "muhteşem", "Imageability": 6},
+  {"Word": "şişman", "Imageability": 7},
+  {"Word": "dadı", "Imageability": 5},
+  {"Word": "makas", "Imageability": 7},
+  {"Word": "cam", "Imageability": 7},
+  {"Word": "çilek", "Imageability": 7},
+  {"Word": "cüce", "Imageability": 7},
+  {"Word": "hart", "Imageability": 2},
+  {"Word": "adaptasyon", "Imageability": 2},
+  {"Word": "ince", "Imageability": 6},
+  {"Word": "zıpla", "Imageability": 6},
+  {"Word": "tomurcuk", "Imageability": 6},
+  {"Word": "arada", "Imageability": 3},
+  {"Word": "kapalı", "Imageability": 5},
+  {"Word": "darı", "Imageability": 4},
+  {"Word": "ısı", "Imageability": 6},
+  {"Word": "takoz", "Imageability": 6},
+  {"Word": "izin", "Imageability": 3},
+  {"Word": "altı", "Imageability": 2},
+  {"Word": "davul", "Imageability": 7},
+  {"Word": "mandıra", "Imageability": 6},
+  {"Word": "konuşan", "Imageability": 5},
+  {"Word": "çiftlik", "Imageability": 7},
+  {"Word": "ölümcül", "Imageability": 4},
+  {"Word": "imparator", "Imageability": 5},
+  {"Word": "çöl", "Imageability": 7},
+  {"Word": "sel", "Imageability": 7},
+  {"Word": "reklam", "Imageability": 5},
+  {"Word": "siper", "Imageability": 6},
+  {"Word": "aşık", "Imageability": 6},
+  {"Word": "mikrofon", "Imageability": 7},
+  {"Word": "adres", "Imageability": 3},
+  {"Word": "tipik", "Imageability": 3},
+  {"Word": "güvence", "Imageability": 3},
+  {"Word": "şaheser", "Imageability": 5},
+  {"Word": "açlık", "Imageability": 6},
+  {"Word": "zebra", "Imageability": 7},
+  {"Word": "bisküvi", "Imageability": 7},
+  {"Word": "tur", "Imageability": 4},
+  {"Word": "çapraz", "Imageability": 4},
+  {"Word": "sözcük", "Imageability": 3},
+  {"Word": "yolcu", "Imageability": 6},
+  {"Word": "karşılık", "Imageability": 3},
+  {"Word": "merdiven", "Imageability": 7},
+  {"Word": "meşrubat", "Imageability": 6},
+  {"Word": "masumiyet", "Imageability": 4},
+  {"Word": "tuzluk", "Imageability": 6},
+  {"Word": "post", "Imageability": 3},
+  {"Word": "belki", "Imageability": 1},
+  {"Word": "muhtaç", "Imageability": 4},
+  {"Word": "sahtekar", "Imageability": 5},
+  {"Word": "gazete", "Imageability": 6},
+  {"Word": "kıyak", "Imageability": 3},
+  {"Word": "insanım", "Imageability": 5},
+  {"Word": "sözlü", "Imageability": 4},
+  {"Word": "depo", "Imageability": 6},
+  {"Word": "vücut", "Imageability": 6},
+  {"Word": "vazo", "Imageability": 7},
+  {"Word": "dizi", "Imageability": 5},
+  {"Word": "rutin", "Imageability": 3},
+  {"Word": "palyaço", "Imageability": 7},
+  {"Word": "tabu", "Imageability": 3},
+  {"Word": "dedikodu", "Imageability": 4},
+  {"Word": "beslenme", "Imageability": 5},
+  {"Word": "cumhuriyet", "Imageability": 4},
+  {"Word": "olmak", "Imageability": 1},
+  {"Word": "zevk", "Imageability": 5},
+  {"Word": "kabile", "Imageability": 6},
+  {"Word": "yaklaş", "Imageability": 5},
+  {"Word": "topaç", "Imageability": 7},
+  {"Word": "kuğu", "Imageability": 7},
+  {"Word": "kazak", "Imageability": 7},
+  {"Word": "hasır", "Imageability": 6},
+  {"Word": "ilaç", "Imageability": 6},
+  {"Word": "tatlı", "Imageability": 7},
+  {"Word": "nota", "Imageability": 5},
+  {"Word": "tıkaç", "Imageability": 6},
+  {"Word": "şike", "Imageability": 3},
+  {"Word": "giysi", "Imageability": 7},
+  {"Word": "sosyal", "Imageability": 3},
+  {"Word": "mantar", "Imageability": 7},
+  {"Word": "maden", "Imageability": 6},
+  {"Word": "sohbet", "Imageability": 5},
+  {"Word": "yakıt", "Imageability": 6},
+  {"Word": "abaküs", "Imageability": 4},
+  {"Word": "görevin", "Imageability": 4},
+  {"Word": "denizci", "Imageability": 6},
+  {"Word": "şive", "Imageability": 4},
+  {"Word": "mum", "Imageability": 7},
+  {"Word": "mantıksız", "Imageability": 3},
+  {"Word": "kıskaç", "Imageability": 6},
+  {"Word": "iris", "Imageability": 6},
+  {"Word": "heykel", "Imageability": 7},
+  {"Word": "motor", "Imageability": 7},
+  {"Word": "madenci", "Imageability": 6},
+  {"Word": "tiyatro", "Imageability": 6},
+  {"Word": "tavuk", "Imageability": 7},
+  {"Word": "zararsız", "Imageability": 4},
+  {"Word": "ağız", "Imageability": 7},
+  {"Word": "tilki", "Imageability": 7},
+  {"Word": "yüzyıl", "Imageability": 5},
+  {"Word": "koşum", "Imageability": 5},
+  {"Word": "büyükelçi", "Imageability": 5},
+  {"Word": "sığır", "Imageability": 7},
+  {"Word": "alçak", "Imageability": 4},
+  {"Word": "keşif", "Imageability": 5},
+  {"Word": "bulgur", "Imageability": 6},
+  {"Word": "sıpa", "Imageability": 3},
+  {"Word": "mutsuz", "Imageability": 4},
+  {"Word": "vaşak", "Imageability": 6},
+  {"Word": "un", "Imageability": 6},
+  {"Word": "kilit", "Imageability": 6},
+  {"Word": "tane", "Imageability": 3},
+  {"Word": "önerge", "Imageability": 3},
+  {"Word": "iletişim", "Imageability": 4},
+  {"Word": "otobüs", "Imageability": 7},
+  {"Word": "hatalı", "Imageability": 4},
+  {"Word": "sefa", "Imageability": 4},
+  {"Word": "deli", "Imageability": 5},
+  {"Word": "pencere", "Imageability": 7},
+  {"Word": "tütün", "Imageability": 6},
+  {"Word": "devlet", "Imageability": 4},
+  {"Word": "parmak", "Imageability": 7},
+  {"Word": "sarkaçlı", "Imageability": 5},
+  {"Word": "sulamak", "Imageability": 6},
+  {"Word": "sucu", "Imageability": 6},
+  {"Word": "şair", "Imageability": 6},
+  {"Word": "mayın", "Imageability": 6},
+  {"Word": "yelek", "Imageability": 7},
+  {"Word": "tüfek", "Imageability": 7},
+  {"Word": "ruhsal", "Imageability": 3},
+  {"Word": "dağ", "Imageability": 7},
+  {"Word": "küresel", "Imageability": 4},
+  {"Word": "ıstakoz", "Imageability": 6},
+  {"Word": "uçuk", "Imageability": 4},
+  {"Word": "silah", "Imageability": 7},
+  {"Word": "eğil", "Imageability": 5},
+  {"Word": "filo", "Imageability": 6},
+  {"Word": "hamilelik", "Imageability": 5},
+  {"Word": "köşk", "Imageability": 6},
+  {"Word": "hassas", "Imageability": 4},
+  {"Word": "tanı", "Imageability": 4},
+  {"Word": "kapitalizm", "Imageability": 3},
+  {"Word": "dinlen", "Imageability": 5},
+  {"Word": "gençlik", "Imageability": 5},
+  {"Word": "ülkü", "Imageability": 3},
+  {"Word": "başa", "Imageability": 3},
+  {"Word": "sirk", "Imageability": 6},
+  {"Word": "sağlıklı", "Imageability": 4},
+  {"Word": "uyuz", "Imageability": 3},
+  {"Word": "şapka", "Imageability": 7},
+  {"Word": "kütüphane", "Imageability": 6},
+  {"Word": "yalı", "Imageability": 6},
+  {"Word": "şaka", "Imageability": 6},
+  {"Word": "sıhhat", "Imageability": 4},
+  {"Word": "homojenlik", "Imageability": 3},
+  {"Word": "yakın", "Imageability": 3},
+  {"Word": "şehir", "Imageability": 7},
+  {"Word": "hayran", "Imageability": 5},
+  {"Word": "olanak", "Imageability": 3},
+  {"Word": "takas", "Imageability": 4},
+  {"Word": "armağan", "Imageability": 6},
+  {"Word": "isim", "Imageability": 3},
+  {"Word": "kıl", "Imageability": 6},
+  {"Word": "tere", "Imageability": 5}
+]
+```
+
+Conversation settings
+title: Turkish Word Imageability Ratings
+model-name: Gemma 3 27B Instruct
+model: gemma-3-27b-it
+temperature: 0
+top_p: 1

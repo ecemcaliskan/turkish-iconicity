@@ -1,0 +1,1870 @@
+SYSTEM: You are a helpful assistant.
+
+USER: Complete the following task as an adult native speaker of Turkish. 
+    Iconicity refers to how much the sound of a word resembles or relates to 
+    its meaning. A word can be iconic in two directions: sometimes the sound 
+    clearly fits or evokes its meaning (matching-direction iconicity), and 
+    sometimes the sound evokes the opposite of its meaning while still showing 
+    a systematic sound-meaning relationship (opposite-direction iconicity). 
+    For example, in English, SLURP sounds like the noisy action it describes 
+    and TEENY sounds small; these are strongly matching-direction iconic and 
+    should receive high scores near +5. In contrast, MICROORGANISM is a long, 
+    heavy-sounding word that refers to something very small, and WHALE is a 
+    short word that refers to something very large; these are strongly 
+    opposite-direction iconic and should receive low scores near -5. Many 
+    words do not sound like their meanings or their opposites at all; for 
+    example, there is nothing particularly canine- or feline-sounding about 
+    DOG or CAT, so such arbitrary words should receive ratings near the 
+    midpoint 0. You will rate each Turkish word on a bipolar iconicity scale 
+    from -5 to +5, where -5 indicates strong opposite-direction iconicity, 
+    0 indicates arbitrariness with no sound-meaning resemblance, and +5 
+    indicates strong matching-direction iconicity. Values become increasingly 
+    arbitrary as they approach 0, and increasingly iconic (in either 
+    direction) as they move toward -5 or +5.
+    1. First, silently imagine pronouncing the word out loud in Turkish, as if you were reading it aloud naturally.
+    2. Base your judgment on how the word sounds when spoken.
+    3. Focus on your immediate, intuitive impression of the spoken form.
+    4. Do not overthink your answer. There are no right or wrong responses.
+    5. Judge only the relation between the sound of the word and its meaning.
+    Your response must be a single JSON object and nothing else, in the format: 
+    '{"Word": "<the word>", "iconicity level": <a number from -5 to +5>}' koca
+ yakarım
+ pisi
+ diken
+ başarılı
+ bezelye
+ onay
+ azamet
+ kare
+ bayrak
+ baloncuk
+ homurdanıyor
+ kel
+ zımbırtı
+ kahkaha
+ kalın
+ şipşak
+ örgü
+ köprüye
+ umut
+ sünger
+ çorba
+ zeki
+ yıldız
+ nöbet
+ karpuz
+ kurmak
+ amir
+ devrim
+ kilo
+ alay
+ diploma
+ güm
+ bulut
+ vızır
+ esna
+ eko
+ paramparça
+ gök
+ ışık
+ çizgi
+ cazip
+ muamele
+ şişko
+ kalabalık
+ göz
+ bar
+ buhar
+ öksürük
+ akışkan
+ küçük
+ çıkış
+ suni
+ bölme
+ duymak
+ modül
+ derin
+ sinsice
+ kask
+ yönetmelik
+ kalp
+ sevk
+ deney
+ şeytan
+ yarı
+ baba
+ havza
+ medya
+ saygın
+ çatlamış
+ kıtır
+ kumru
+ hemen
+ yendi
+ şaman
+ uzak
+ çoban
+ deve
+ yaramaz
+ sos
+ hayal
+ beğendin
+ gündüz
+ haşır
+ ağa
+ öpücük
+ altın
+ aptalca
+ repo
+ içten
+ zurnacı
+ berbat
+ merhametli
+ inanılmazlı
+ şikayet
+ kova
+ şimşek
+ hin
+ kafesi
+ enayi
+ iki
+ resmî
+ istifa
+ boru
+ bor
+ kıvrık
+ tahsisat
+ bakla
+ kes
+ suç
+ klan
+ cilt
+ ayak
+ sema
+ olumlu
+ kesik
+ taş
+ argo
+ cila
+ zihin
+ vur
+ ebat
+ santral
+ guru
+ ada
+ telaffuz
+ kaktüs
+ kasa
+ koruyucu
+ müzik
+ kül
+ umursamaz
+ üst
+ ilk
+ soğuk
+ muck
+ zencefil
+ göbek
+ kafa
+ kütle
+ bant
+ biçilmiş
+ ısrar
+ sol
+ çıngırak
+ pek
+ kıtlık
+ ideal
+ koştum
+ dikkatli
+
+
+ASSISTANT: ```json
+[
+  {"Word": "koca", "iconicity level": 3},
+  {"Word": "yakarım", "iconicity level": 0},
+  {"Word": "pisi", "iconicity level": 4},
+  {"Word": "diken", "iconicity level": 2},
+  {"Word": "başarılı", "iconicity level": 0},
+  {"Word": "bezelye", "iconicity level": 2},
+  {"Word": "onay", "iconicity level": 0},
+  {"Word": "azamet", "iconicity level": 2},
+  {"Word": "kare", "iconicity level": 0},
+  {"Word": "bayrak", "iconicity level": 0},
+  {"Word": "baloncuk", "iconicity level": 4},
+  {"Word": "homurdanıyor", "iconicity level": 5},
+  {"Word": "kel", "iconicity level": 1},
+  {"Word": "zımbırtı", "iconicity level": 3},
+  {"Word": "kahkaha", "iconicity level": 5},
+  {"Word": "kalın", "iconicity level": 3},
+  {"Word": "şipşak", "iconicity level": 5},
+  {"Word": "örgü", "iconicity level": 1},
+  {"Word": "köprüye", "iconicity level": 0},
+  {"Word": "umut", "iconicity level": 0},
+  {"Word": "sünger", "iconicity level": 1},
+  {"Word": "çorba", "iconicity level": 0},
+  {"Word": "zeki", "iconicity level": 0},
+  {"Word": "yıldız", "iconicity level": 0},
+  {"Word": "nöbet", "iconicity level": 0},
+  {"Word": "karpuz", "iconicity level": 2},
+  {"Word": "kurmak", "iconicity level": 0},
+  {"Word": "amir", "iconicity level": 0},
+  {"Word": "devrim", "iconicity level": 0},
+  {"Word": "kilo", "iconicity level": 0},
+  {"Word": "alay", "iconicity level": 0},
+  {"Word": "diploma", "iconicity level": 0},
+  {"Word": "güm", "iconicity level": 5},
+  {"Word": "bulut", "iconicity level": 2},
+  {"Word": "vızır", "iconicity level": 5},
+  {"Word": "esna", "iconicity level": 0},
+  {"Word": "eko", "iconicity level": 3},
+  {"Word": "paramparça", "iconicity level": 4},
+  {"Word": "gök", "iconicity level": 1},
+  {"Word": "ışık", "iconicity level": 1},
+  {"Word": "çizgi", "iconicity level": 2},
+  {"Word": "cazip", "iconicity level": 0},
+  {"Word": "muamele", "iconicity level": 0},
+  {"Word": "şişko", "iconicity level": 4},
+  {"Word": "kalabalık", "iconicity level": 3},
+  {"Word": "göz", "iconicity level": 0},
+  {"Word": "bar", "iconicity level": 0},
+  {"Word": "buhar", "iconicity level": 2},
+  {"Word": "öksürük", "iconicity level": 4},
+  {"Word": "akışkan", "iconicity level": 3},
+  {"Word": "küçük", "iconicity level": 3},
+  {"Word": "çıkış", "iconicity level": 0},
+  {"Word": "suni", "iconicity level": 0},
+  {"Word": "bölme", "iconicity level": 0},
+  {"Word": "duymak", "iconicity level": 0},
+  {"Word": "modül", "iconicity level": 0},
+  {"Word": "derin", "iconicity level": 2},
+  {"Word": "sinsice", "iconicity level": 3},
+  {"Word": "kask", "iconicity level": 2},
+  {"Word": "yönetmelik", "iconicity level": -2},
+  {"Word": "kalp", "iconicity level": 0},
+  {"Word": "sevk", "iconicity level": 0},
+  {"Word": "deney", "iconicity level": 0},
+  {"Word": "şeytan", "iconicity level": 0},
+  {"Word": "yarı", "iconicity level": 1},
+  {"Word": "baba", "iconicity level": 2},
+  {"Word": "havza", "iconicity level": 1},
+  {"Word": "medya", "iconicity level": 0},
+  {"Word": "saygın", "iconicity level": 0},
+  {"Word": "çatlamış", "iconicity level": 3},
+  {"Word": "kıtır", "iconicity level": 5},
+  {"Word": "kumru", "iconicity level": 1},
+  {"Word": "hemen", "iconicity level": 2},
+  {"Word": "yendi", "iconicity level": 0},
+  {"Word": "şaman", "iconicity level": 0},
+  {"Word": "uzak", "iconicity level": 1},
+  {"Word": "çoban", "iconicity level": 0},
+  {"Word": "deve", "iconicity level": 0},
+  {"Word": "yaramaz", "iconicity level": 0},
+  {"Word": "sos", "iconicity level": 1},
+  {"Word": "hayal", "iconicity level": 0},
+  {"Word": "beğendin", "iconicity level": 0},
+  {"Word": "gündüz", "iconicity level": 0},
+  {"Word": "haşır", "iconicity level": 3},
+  {"Word": "ağa", "iconicity level": 1},
+  {"Word": "öpücük", "iconicity level": 4},
+  {"Word": "altın", "iconicity level": 0},
+  {"Word": "aptalca", "iconicity level": 0},
+  {"Word": "repo", "iconicity level": 0},
+  {"Word": "içten", "iconicity level": 0},
+  {"Word": "zurnacı", "iconicity level": 0},
+  {"Word": "berbat", "iconicity level": 2},
+  {"Word": "merhametli", "iconicity level": 0},
+  {"Word": "inanılmazlı", "iconicity level": -1},
+  {"Word": "şikayet", "iconicity level": 0},
+  {"Word": "kova", "iconicity level": 0},
+  {"Word": "şimşek", "iconicity level": 4},
+  {"Word": "hin", "iconicity level": 1},
+  {"Word": "kafesi", "iconicity level": 0},
+  {"Word": "enayi", "iconicity level": 0},
+  {"Word": "iki", "iconicity level": 0},
+  {"Word": "resmî", "iconicity level": 0},
+  {"Word": "istifa", "iconicity level": 0},
+  {"Word": "boru", "iconicity level": 1},
+  {"Word": "bor", "iconicity level": 0},
+  {"Word": "kıvrık", "iconicity level": 3},
+  {"Word": "tahsisat", "iconicity level": 0},
+  {"Word": "bakla", "iconicity level": 0},
+  {"Word": "kes", "iconicity level": 3},
+  {"Word": "suç", "iconicity level": 0},
+  {"Word": "klan", "iconicity level": 0},
+  {"Word": "cilt", "iconicity level": 0},
+  {"Word": "ayak", "iconicity level": 0},
+  {"Word": "sema", "iconicity level": 0},
+  {"Word": "olumlu", "iconicity level": 0},
+  {"Word": "kesik", "iconicity level": 2},
+  {"Word": "taş", "iconicity level": 1},
+  {"Word": "argo", "iconicity level": 0},
+  {"Word": "cila", "iconicity level": 1},
+  {"Word": "zihin", "iconicity level": 0},
+  {"Word": "vur", "iconicity level": 4},
+  {"Word": "ebat", "iconicity level": 0},
+  {"Word": "santral", "iconicity level": 0},
+  {"Word": "guru", "iconicity level": 0},
+  {"Word": "ada", "iconicity level": 0},
+  {"Word": "telaffuz", "iconicity level": 0},
+  {"Word": "kaktüs", "iconicity level": 2},
+  {"Word": "kasa", "iconicity level": 0},
+  {"Word": "koruyucu", "iconicity level": 0},
+  {"Word": "müzik", "iconicity level": 0},
+  {"Word": "kül", "iconicity level": 1},
+  {"Word": "umursamaz", "iconicity level": 0},
+  {"Word": "üst", "iconicity level": 0},
+  {"Word": "ilk", "iconicity level": 0},
+  {"Word": "soğuk", "iconicity level": 1},
+  {"Word": "muck", "iconicity level": 5},
+  {"Word": "zencefil", "iconicity level": 0},
+  {"Word": "göbek", "iconicity level": 2},
+  {"Word": "kafa", "iconicity level": 0},
+  {"Word": "kütle", "iconicity level": 2},
+  {"Word": "bant", "iconicity level": 0},
+  {"Word": "biçilmiş", "iconicity level": 1},
+  {"Word": "ısrar", "iconicity level": 0},
+  {"Word": "sol", "iconicity level": 0},
+  {"Word": "çıngırak", "iconicity level": 5},
+  {"Word": "pek", "iconicity level": 0},
+  {"Word": "kıtlık", "iconicity level": 0},
+  {"Word": "ideal", "iconicity level": 0},
+  {"Word": "koştum", "iconicity level": 1},
+  {"Word": "dikkatli", "iconicity level": 0}
+]
+```
+
+USER: ak
+zam
+temas
+vıcık
+blöf
+fırlattı
+mızrak
+kulak
+badminton
+vasi
+aft
+karınca
+erkek
+turşu
+kâbus
+halat
+uzun
+tüyo
+çorap
+kalamata
+ateş
+çağır
+tuğ
+oluk
+yuvarlak
+şut
+kelebek
+paye
+şövalye
+piliç
+filolog
+defol
+namuslu
+masa
+içme
+tanecik
+zevkli
+kuzen
+judo
+ıslak
+geyik
+düzgün
+tavan
+net
+ağaç
+inkar
+kıvırcık
+saklanma
+dostluk
+üzgün
+esir
+dâhi
+şebeke
+rahibe
+berrak
+sır
+kımılda
+cıva
+fısıltı
+lokum
+teki
+kale
+beka
+kreş
+zıpzıp
+sabır
+topluluk
+savmacılık
+düt
+seçim
+şanslı
+açık
+model
+birazcık
+yazık
+çırpı
+tekbir
+muştu
+sürpriz
+düz
+ileri
+vida
+bayılıyorum
+koku
+taç
+göç
+mal
+fıçı
+pürüzsüz
+iğrenç
+feda
+istiklal
+kısa
+konsorsiyum
+aşağı
+giyecek
+zoka
+boş
+tekne
+kasıtlı
+düpedüz
+incelemek
+sergi
+tekme
+eylem
+minik
+acı
+hücre
+kabuğu
+ödül
+sıkıntılı
+indirmek
+dörtgen
+buz
+atak
+dansçı
+kurtçuk
+site
+takviye
+hoşçakal
+gasp
+broş
+tıkırtı
+saat
+hıçkırık
+cadı
+amblem
+tanıştık
+mâni
+lastik
+koptu
+üstat
+bariz
+tartım
+domuz
+taburcu
+para
+yepyeni
+sarımsak
+aziz
+solo
+yuva
+tez
+eşek
+yastık
+şak
+akrep
+sert
+bomba
+
+ASSISTANT: ```json
+[
+  {"Word": "ak", "iconicity level": 1},
+  {"Word": "zam", "iconicity level": 0},
+  {"Word": "temas", "iconicity level": 0},
+  {"Word": "vıcık", "iconicity level": 5},
+  {"Word": "blöf", "iconicity level": 0},
+  {"Word": "fırlattı", "iconicity level": 3},
+  {"Word": "mızrak", "iconicity level": 2},
+  {"Word": "kulak", "iconicity level": 0},
+  {"Word": "badminton", "iconicity level": 0},
+  {"Word": "vasi", "iconicity level": 0},
+  {"Word": "aft", "iconicity level": 0},
+  {"Word": "karınca", "iconicity level": 1},
+  {"Word": "erkek", "iconicity level": 0},
+  {"Word": "turşu", "iconicity level": 0},
+  {"Word": "kâbus", "iconicity level": 1},
+  {"Word": "halat", "iconicity level": 1},
+  {"Word": "uzun", "iconicity level": 2},
+  {"Word": "tüyo", "iconicity level": 0},
+  {"Word": "çorap", "iconicity level": 0},
+  {"Word": "kalamata", "iconicity level": 0},
+  {"Word": "ateş", "iconicity level": 0},
+  {"Word": "çağır", "iconicity level": 2},
+  {"Word": "tuğ", "iconicity level": 0},
+  {"Word": "oluk", "iconicity level": 1},
+  {"Word": "yuvarlak", "iconicity level": 3},
+  {"Word": "şut", "iconicity level": 4},
+  {"Word": "kelebek", "iconicity level": 2},
+  {"Word": "paye", "iconicity level": 0},
+  {"Word": "şövalye", "iconicity level": 0},
+  {"Word": "piliç", "iconicity level": 2},
+  {"Word": "filolog", "iconicity level": 0},
+  {"Word": "defol", "iconicity level": 3},
+  {"Word": "namuslu", "iconicity level": 0},
+  {"Word": "masa", "iconicity level": 0},
+  {"Word": "içme", "iconicity level": 0},
+  {"Word": "tanecik", "iconicity level": 4},
+  {"Word": "zevkli", "iconicity level": 0},
+  {"Word": "kuzen", "iconicity level": 0},
+  {"Word": "judo", "iconicity level": 0},
+  {"Word": "ıslak", "iconicity level": 2},
+  {"Word": "geyik", "iconicity level": 0},
+  {"Word": "düzgün", "iconicity level": 1},
+  {"Word": "tavan", "iconicity level": 0},
+  {"Word": "net", "iconicity level": 1},
+  {"Word": "ağaç", "iconicity level": 0},
+  {"Word": "inkar", "iconicity level": 0},
+  {"Word": "kıvırcık", "iconicity level": 4},
+  {"Word": "saklanma", "iconicity level": 0},
+  {"Word": "dostluk", "iconicity level": 0},
+  {"Word": "üzgün", "iconicity level": 0},
+  {"Word": "esir", "iconicity level": 0},
+  {"Word": "dâhi", "iconicity level": 0},
+  {"Word": "şebeke", "iconicity level": 0},
+  {"Word": "rahibe", "iconicity level": 0},
+  {"Word": "berrak", "iconicity level": 2},
+  {"Word": "sır", "iconicity level": 0},
+  {"Word": "kımılda", "iconicity level": 2},
+  {"Word": "cıva", "iconicity level": 2},
+  {"Word": "fısıltı", "iconicity level": 5},
+  {"Word": "lokum", "iconicity level": 1},
+  {"Word": "teki", "iconicity level": 0},
+  {"Word": "kale", "iconicity level": 0},
+  {"Word": "beka", "iconicity level": 0},
+  {"Word": "kreş", "iconicity level": 0},
+  {"Word": "zıpzıp", "iconicity level": 5},
+  {"Word": "sabır", "iconicity level": 0},
+  {"Word": "topluluk", "iconicity level": 1},
+  {"Word": "savmacılık", "iconicity level": 0},
+  {"Word": "düt", "iconicity level": 5},
+  {"Word": "seçim", "iconicity level": 0},
+  {"Word": "şanslı", "iconicity level": 0},
+  {"Word": "açık", "iconicity level": 1},
+  {"Word": "model", "iconicity level": 0},
+  {"Word": "birazcık", "iconicity level": 4},
+  {"Word": "yazık", "iconicity level": 0},
+  {"Word": "çırpı", "iconicity level": 2},
+  {"Word": "tekbir", "iconicity level": 0},
+  {"Word": "muştu", "iconicity level": 0},
+  {"Word": "sürpriz", "iconicity level": 0},
+  {"Word": "düz", "iconicity level": 1},
+  {"Word": "ileri", "iconicity level": 0},
+  {"Word": "vida", "iconicity level": 0},
+  {"Word": "bayılıyorum", "iconicity level": 0},
+  {"Word": "koku", "iconicity level": 0},
+  {"Word": "taç", "iconicity level": 0},
+  {"Word": "göç", "iconicity level": 0},
+  {"Word": "mal", "iconicity level": 0},
+  {"Word": "fıçı", "iconicity level": 1},
+  {"Word": "pürüzsüz", "iconicity level": 3},
+  {"Word": "iğrenç", "iconicity level": 1},
+  {"Word": "feda", "iconicity level": 0},
+  {"Word": "istiklal", "iconicity level": 0},
+  {"Word": "kısa", "iconicity level": 2},
+  {"Word": "konsorsiyum", "iconicity level": -2},
+  {"Word": "aşağı", "iconicity level": 0},
+  {"Word": "giyecek", "iconicity level": 0},
+  {"Word": "zoka", "iconicity level": 0},
+  {"Word": "boş", "iconicity level": 1},
+  {"Word": "tekne", "iconicity level": 0},
+  {"Word": "kasıtlı", "iconicity level": 0},
+  {"Word": "düpedüz", "iconicity level": 2},
+  {"Word": "incelemek", "iconicity level": 0},
+  {"Word": "sergi", "iconicity level": 0},
+  {"Word": "tekme", "iconicity level": 3},
+  {"Word": "eylem", "iconicity level": 0},
+  {"Word": "minik", "iconicity level": 4},
+  {"Word": "acı", "iconicity level": 0},
+  {"Word": "hücre", "iconicity level": 0},
+  {"Word": "kabuğu", "iconicity level": 0},
+  {"Word": "ödül", "iconicity level": 0},
+  {"Word": "sıkıntılı", "iconicity level": 0},
+  {"Word": "indirmek", "iconicity level": 0},
+  {"Word": "dörtgen", "iconicity level": 0},
+  {"Word": "buz", "iconicity level": 1},
+  {"Word": "atak", "iconicity level": 2},
+  {"Word": "dansçı", "iconicity level": 0},
+  {"Word": "kurtçuk", "iconicity level": 3},
+  {"Word": "site", "iconicity level": 0},
+  {"Word": "takviye", "iconicity level": 0},
+  {"Word": "hoşçakal", "iconicity level": 0},
+  {"Word": "gasp", "iconicity level": 2},
+  {"Word": "broş", "iconicity level": 0},
+  {"Word": "tıkırtı", "iconicity level": 5},
+  {"Word": "saat", "iconicity level": 0},
+  {"Word": "hıçkırık", "iconicity level": 5},
+  {"Word": "cadı", "iconicity level": 0},
+  {"Word": "amblem", "iconicity level": 0},
+  {"Word": "tanıştık", "iconicity level": 0},
+  {"Word": "mâni", "iconicity level": 0},
+  {"Word": "lastik", "iconicity level": 1},
+  {"Word": "koptu", "iconicity level": 3},
+  {"Word": "üstat", "iconicity level": 0},
+  {"Word": "bariz", "iconicity level": 0},
+  {"Word": "tartım", "iconicity level": 0},
+  {"Word": "domuz", "iconicity level": 0},
+  {"Word": "taburcu", "iconicity level": 0},
+  {"Word": "para", "iconicity level": 0},
+  {"Word": "yepyeni", "iconicity level": 1},
+  {"Word": "sarımsak", "iconicity level": 0},
+  {"Word": "aziz", "iconicity level": 0},
+  {"Word": "solo", "iconicity level": 0},
+  {"Word": "yuva", "iconicity level": 1},
+  {"Word": "tez", "iconicity level": 1},
+  {"Word": "eşek", "iconicity level": 0},
+  {"Word": "yastık", "iconicity level": 0},
+  {"Word": "şak", "iconicity level": 5},
+  {"Word": "akrep", "iconicity level": 0},
+  {"Word": "sert", "iconicity level": 2},
+  {"Word": "bomba", "iconicity level": 3}
+]
+```
+
+USER: incelik
+zırh
+gereksinim
+kapat
+folklor
+zayıf
+düdük
+alım
+sürtük
+alabora
+metal
+çaydanlık
+yumuşakça
+kırt
+güney
+çarptık
+sahi
+siyah
+hoşt
+bıçak
+sıkı
+güneş
+pat
+bebek
+değer
+çırp
+cesaretsizlik
+tam
+yumurta
+ihtiyar
+sakin
+çat
+pirinç
+uzay
+kirpi
+kıvrak
+oval
+inanılmaz
+zıp
+çatlak
+acıyor
+şaşırtıcı
+çattı
+birinci
+gürültü
+pırt
+yapışkan
+afet
+alt
+karanlık
+falaka
+emlakçı
+boşa
+pırlanta
+jön
+fırladı
+sus
+mini
+tombul
+kokarca
+zonkluyor
+vızıltı
+gel
+mas
+rahat
+gir
+kıvrım
+görüntü
+aşırı
+hızlı
+gezi
+patlayacak
+sivrisinek
+kavga
+yağmur
+arsa
+hop
+horluyor
+çörek
+gelecek
+gümbür
+çatal
+sonsuz
+melek
+bayağı
+aktarım
+patlayıcı
+sıcaklık
+ayıp
+fısır
+koy
+kıymık
+sihirli
+suçlu
+dik
+farz
+beden
+salak
+gümüş
+titriyor
+yüksek
+epey
+cılız
+korkunç
+sivri
+amirlik
+pürüz
+çabuk
+gaf
+şeker
+uçtu
+doğal
+pörçük
+şarkı
+zarar
+hâlâ
+uçurmak
+rüya
+bira
+cimri
+güç
+katil
+at
+fani
+doktora
+canavar
+ceza
+miyav
+eksik
+keskin
+meme
+merhamet
+sıradan
+tırtıklı
+kuzey
+tık
+bas
+ara
+tıkandı
+delilik
+arka
+büro
+kutsal
+pekala
+tuz
+sağlam
+geç
+zikzak
+sıkışık
+ağır
+
+ASSISTANT: ```json
+[
+  {"Word": "incelik", "iconicity level": 2},
+  {"Word": "zırh", "iconicity level": 1},
+  {"Word": "gereksinim", "iconicity level": 0},
+  {"Word": "kapat", "iconicity level": 1},
+  {"Word": "folklor", "iconicity level": 0},
+  {"Word": "zayıf", "iconicity level": 1},
+  {"Word": "düdük", "iconicity level": 4},
+  {"Word": "alım", "iconicity level": 0},
+  {"Word": "sürtük", "iconicity level": 2},
+  {"Word": "alabora", "iconicity level": 2},
+  {"Word": "metal", "iconicity level": 0},
+  {"Word": "çaydanlık", "iconicity level": 0},
+  {"Word": "yumuşakça", "iconicity level": 3},
+  {"Word": "kırt", "iconicity level": 5},
+  {"Word": "güney", "iconicity level": 0},
+  {"Word": "çarptık", "iconicity level": 3},
+  {"Word": "sahi", "iconicity level": 0},
+  {"Word": "siyah", "iconicity level": 0},
+  {"Word": "hoşt", "iconicity level": 4},
+  {"Word": "bıçak", "iconicity level": 1},
+  {"Word": "sıkı", "iconicity level": 2},
+  {"Word": "güneş", "iconicity level": 0},
+  {"Word": "pat", "iconicity level": 5},
+  {"Word": "bebek", "iconicity level": 3},
+  {"Word": "değer", "iconicity level": 0},
+  {"Word": "çırp", "iconicity level": 3},
+  {"Word": "cesaretsizlik", "iconicity level": -1},
+  {"Word": "tam", "iconicity level": 1},
+  {"Word": "yumurta", "iconicity level": 1},
+  {"Word": "ihtiyar", "iconicity level": 0},
+  {"Word": "sakin", "iconicity level": 1},
+  {"Word": "çat", "iconicity level": 5},
+  {"Word": "pirinç", "iconicity level": 0},
+  {"Word": "uzay", "iconicity level": 1},
+  {"Word": "kirpi", "iconicity level": 2},
+  {"Word": "kıvrak", "iconicity level": 3},
+  {"Word": "oval", "iconicity level": 1},
+  {"Word": "inanılmaz", "iconicity level": 0},
+  {"Word": "zıp", "iconicity level": 5},
+  {"Word": "çatlak", "iconicity level": 3},
+  {"Word": "acıyor", "iconicity level": 0},
+  {"Word": "şaşırtıcı", "iconicity level": 0},
+  {"Word": "çattı", "iconicity level": 3},
+  {"Word": "birinci", "iconicity level": 0},
+  {"Word": "gürültü", "iconicity level": 3},
+  {"Word": "pırt", "iconicity level": 5},
+  {"Word": "yapışkan", "iconicity level": 2},
+  {"Word": "afet", "iconicity level": 0},
+  {"Word": "alt", "iconicity level": 0},
+  {"Word": "karanlık", "iconicity level": 1},
+  {"Word": "falaka", "iconicity level": 0},
+  {"Word": "emlakçı", "iconicity level": 0},
+  {"Word": "boşa", "iconicity level": 0},
+  {"Word": "pırlanta", "iconicity level": 0},
+  {"Word": "jön", "iconicity level": 0},
+  {"Word": "fırladı", "iconicity level": 3},
+  {"Word": "sus", "iconicity level": 3},
+  {"Word": "mini", "iconicity level": 4},
+  {"Word": "tombul", "iconicity level": 3},
+  {"Word": "kokarca", "iconicity level": 2},
+  {"Word": "zonkluyor", "iconicity level": 4},
+  {"Word": "vızıltı", "iconicity level": 5},
+  {"Word": "gel", "iconicity level": 0},
+  {"Word": "mas", "iconicity level": 0},
+  {"Word": "rahat", "iconicity level": 1},
+  {"Word": "gir", "iconicity level": 0},
+  {"Word": "kıvrım", "iconicity level": 2},
+  {"Word": "görüntü", "iconicity level": 0},
+  {"Word": "aşırı", "iconicity level": 0},
+  {"Word": "hızlı", "iconicity level": 1},
+  {"Word": "gezi", "iconicity level": 0},
+  {"Word": "patlayacak", "iconicity level": 3},
+  {"Word": "sivrisinek", "iconicity level": 2},
+  {"Word": "kavga", "iconicity level": 2},
+  {"Word": "yağmur", "iconicity level": 1},
+  {"Word": "arsa", "iconicity level": 0},
+  {"Word": "hop", "iconicity level": 5},
+  {"Word": "horluyor", "iconicity level": 5},
+  {"Word": "çörek", "iconicity level": 0},
+  {"Word": "gelecek", "iconicity level": 0},
+  {"Word": "gümbür", "iconicity level": 5},
+  {"Word": "çatal", "iconicity level": 0},
+  {"Word": "sonsuz", "iconicity level": 0},
+  {"Word": "melek", "iconicity level": 1},
+  {"Word": "bayağı", "iconicity level": 0},
+  {"Word": "aktarım", "iconicity level": 0},
+  {"Word": "patlayıcı", "iconicity level": 3},
+  {"Word": "sıcaklık", "iconicity level": 0},
+  {"Word": "ayıp", "iconicity level": 0},
+  {"Word": "fısır", "iconicity level": 5},
+  {"Word": "koy", "iconicity level": 0},
+  {"Word": "kıymık", "iconicity level": 3},
+  {"Word": "sihirli", "iconicity level": 0},
+  {"Word": "suçlu", "iconicity level": 0},
+  {"Word": "dik", "iconicity level": 2},
+  {"Word": "farz", "iconicity level": 0},
+  {"Word": "beden", "iconicity level": 0},
+  {"Word": "salak", "iconicity level": 0},
+  {"Word": "gümüş", "iconicity level": 0},
+  {"Word": "titriyor", "iconicity level": 4},
+  {"Word": "yüksek", "iconicity level": 1},
+  {"Word": "epey", "iconicity level": 1},
+  {"Word": "cılız", "iconicity level": 2},
+  {"Word": "korkunç", "iconicity level": 0},
+  {"Word": "sivri", "iconicity level": 3},
+  {"Word": "amirlik", "iconicity level": 0},
+  {"Word": "pürüz", "iconicity level": 1},
+  {"Word": "çabuk", "iconicity level": 2},
+  {"Word": "gaf", "iconicity level": 0},
+  {"Word": "şeker", "iconicity level": 0},
+  {"Word": "uçtu", "iconicity level": 2},
+  {"Word": "doğal", "iconicity level": 0},
+  {"Word": "pörçük", "iconicity level": 2},
+  {"Word": "şarkı", "iconicity level": 0},
+  {"Word": "zarar", "iconicity level": 0},
+  {"Word": "hâlâ", "iconicity level": 0},
+  {"Word": "uçurmak", "iconicity level": 1},
+  {"Word": "rüya", "iconicity level": 0},
+  {"Word": "bira", "iconicity level": 0},
+  {"Word": "cimri", "iconicity level": 0},
+  {"Word": "güç", "iconicity level": 1},
+  {"Word": "katil", "iconicity level": 0},
+  {"Word": "at", "iconicity level": 0},
+  {"Word": "fani", "iconicity level": 0},
+  {"Word": "doktora", "iconicity level": 0},
+  {"Word": "canavar", "iconicity level": 1},
+  {"Word": "ceza", "iconicity level": 0},
+  {"Word": "miyav", "iconicity level": 5},
+  {"Word": "eksik", "iconicity level": 0},
+  {"Word": "keskin", "iconicity level": 2},
+  {"Word": "meme", "iconicity level": 2},
+  {"Word": "merhamet", "iconicity level": 0},
+  {"Word": "sıradan", "iconicity level": 0},
+  {"Word": "tırtıklı", "iconicity level": 3},
+  {"Word": "kuzey", "iconicity level": 0},
+  {"Word": "tık", "iconicity level": 5},
+  {"Word": "bas", "iconicity level": 2},
+  {"Word": "ara", "iconicity level": 0},
+  {"Word": "tıkandı", "iconicity level": 3},
+  {"Word": "delilik", "iconicity level": 0},
+  {"Word": "arka", "iconicity level": 0},
+  {"Word": "büro", "iconicity level": 0},
+  {"Word": "kutsal", "iconicity level": 0},
+  {"Word": "pekala", "iconicity level": 0},
+  {"Word": "tuz", "iconicity level": 0},
+  {"Word": "sağlam", "iconicity level": 1},
+  {"Word": "geç", "iconicity level": 0},
+  {"Word": "zikzak", "iconicity level": 4},
+  {"Word": "sıkışık", "iconicity level": 3},
+  {"Word": "ağır", "iconicity level": 2}
+]
+```
+
+USER: eşey
+iktiza
+çalışkan
+neşeli
+kiraz
+korsan
+ek
+şükran
+törpü
+kuraklık
+akaç
+fidye
+esrarengiz
+yansıtıcı
+müktesebat
+rom
+şamandıra
+yapay
+olumsuz
+işçi
+tekerleme
+dalga
+sessiz
+haya
+yönetici
+sera
+medyum
+dilek
+lider
+mis
+hektar
+sivil
+talk
+şahıs
+amiral
+doğum
+sığa
+felsefe
+sevinç
+lanet
+mil
+ipek
+yazar
+olağan
+karate
+yolculuklar
+savaş
+zengin
+parite
+muhafaza
+nişanlı
+ast
+beyefendi
+hatun
+kaplan
+toksikolog
+kaya
+karton
+mevzuat
+taka
+ev
+bataklık
+rehber
+eten
+pratik
+zamk
+nitelik
+yaralı
+yaban
+okul
+boyut
+takip
+tokat
+tünel
+naif
+fikir
+saki
+vekil
+yanlış
+yarış
+kuka
+tercüman
+çete
+motosiklet
+niş
+herkes
+marul
+kırıcı
+hit
+kokpit
+hap
+yön
+ait
+sürekli
+seri
+ihya
+ofis
+antrenman
+tahmin
+hoş
+meclis
+bakalit
+kil
+ormancılık
+kaşan
+yaşlı
+suma
+silsile
+doğaüstü
+koltuk
+telefon
+yüksük
+mink
+mezalim
+kahve
+tedirgin
+gurur
+süit
+ala
+nan
+tesadüfen
+arazi
+plaket
+zor
+sunu
+cevap
+dönen
+logo
+kuşku
+velet
+kriminoloji
+düğün
+şerefe
+zürafa
+narin
+üzüm
+rehin
+merdane
+uğraş
+limon
+boya
+mama
+yuna
+elbiseli
+havuz
+şeftali
+saygılı
+lime
+idam
+soluk
+
+ASSISTANT: ```json
+[
+  {"Word": "eşey", "iconicity level": 1},
+  {"Word": "iktiza", "iconicity level": 0},
+  {"Word": "çalışkan", "iconicity level": 0},
+  {"Word": "neşeli", "iconicity level": 1},
+  {"Word": "kiraz", "iconicity level": 0},
+  {"Word": "korsan", "iconicity level": 0},
+  {"Word": "ek", "iconicity level": 1},
+  {"Word": "şükran", "iconicity level": 0},
+  {"Word": "törpü", "iconicity level": 2},
+  {"Word": "kuraklık", "iconicity level": 1},
+  {"Word": "akaç", "iconicity level": 0},
+  {"Word": "fidye", "iconicity level": 0},
+  {"Word": "esrarengiz", "iconicity level": 1},
+  {"Word": "yansıtıcı", "iconicity level": 0},
+  {"Word": "müktesebat", "iconicity level": 0},
+  {"Word": "rom", "iconicity level": 0},
+  {"Word": "şamandıra", "iconicity level": 2},
+  {"Word": "yapay", "iconicity level": 0},
+  {"Word": "olumsuz", "iconicity level": 0},
+  {"Word": "işçi", "iconicity level": 0},
+  {"Word": "tekerleme", "iconicity level": 2},
+  {"Word": "dalga", "iconicity level": 2},
+  {"Word": "sessiz", "iconicity level": 1},
+  {"Word": "haya", "iconicity level": 0},
+  {"Word": "yönetici", "iconicity level": 0},
+  {"Word": "sera", "iconicity level": 0},
+  {"Word": "medyum", "iconicity level": 0},
+  {"Word": "dilek", "iconicity level": 0},
+  {"Word": "lider", "iconicity level": 0},
+  {"Word": "mis", "iconicity level": 3},
+  {"Word": "hektar", "iconicity level": 0},
+  {"Word": "sivil", "iconicity level": 0},
+  {"Word": "talk", "iconicity level": 0},
+  {"Word": "şahıs", "iconicity level": 0},
+  {"Word": "amiral", "iconicity level": 0},
+  {"Word": "doğum", "iconicity level": 0},
+  {"Word": "sığa", "iconicity level": 0},
+  {"Word": "felsefe", "iconicity level": 0},
+  {"Word": "sevinç", "iconicity level": 1},
+  {"Word": "lanet", "iconicity level": 0},
+  {"Word": "mil", "iconicity level": 0},
+  {"Word": "ipek", "iconicity level": 2},
+  {"Word": "yazar", "iconicity level": 0},
+  {"Word": "olağan", "iconicity level": 0},
+  {"Word": "karate", "iconicity level": 0},
+  {"Word": "yolculuklar", "iconicity level": 0},
+  {"Word": "savaş", "iconicity level": 1},
+  {"Word": "zengin", "iconicity level": 0},
+  {"Word": "parite", "iconicity level": 0},
+  {"Word": "muhafaza", "iconicity level": 0},
+  {"Word": "nişanlı", "iconicity level": 0},
+  {"Word": "ast", "iconicity level": 0},
+  {"Word": "beyefendi", "iconicity level": 0},
+  {"Word": "hatun", "iconicity level": 0},
+  {"Word": "kaplan", "iconicity level": 0},
+  {"Word": "toksikolog", "iconicity level": 0},
+  {"Word": "kaya", "iconicity level": 2},
+  {"Word": "karton", "iconicity level": 0},
+  {"Word": "mevzuat", "iconicity level": 0},
+  {"Word": "taka", "iconicity level": 0},
+  {"Word": "ev", "iconicity level": 0},
+  {"Word": "bataklık", "iconicity level": 2},
+  {"Word": "rehber", "iconicity level": 0},
+  {"Word": "eten", "iconicity level": 0},
+  {"Word": "pratik", "iconicity level": 0},
+  {"Word": "zamk", "iconicity level": 1},
+  {"Word": "nitelik", "iconicity level": 0},
+  {"Word": "yaralı", "iconicity level": 0},
+  {"Word": "yaban", "iconicity level": 0},
+  {"Word": "okul", "iconicity level": 0},
+  {"Word": "boyut", "iconicity level": 0},
+  {"Word": "takip", "iconicity level": 0},
+  {"Word": "tokat", "iconicity level": 3},
+  {"Word": "tünel", "iconicity level": 1},
+  {"Word": "naif", "iconicity level": 1},
+  {"Word": "fikir", "iconicity level": 0},
+  {"Word": "saki", "iconicity level": 0},
+  {"Word": "vekil", "iconicity level": 0},
+  {"Word": "yanlış", "iconicity level": 0},
+  {"Word": "yarış", "iconicity level": 0},
+  {"Word": "kuka", "iconicity level": 1},
+  {"Word": "tercüman", "iconicity level": 0},
+  {"Word": "çete", "iconicity level": 0},
+  {"Word": "motosiklet", "iconicity level": 0},
+  {"Word": "niş", "iconicity level": 0},
+  {"Word": "herkes", "iconicity level": 0},
+  {"Word": "marul", "iconicity level": 0},
+  {"Word": "kırıcı", "iconicity level": 1},
+  {"Word": "hit", "iconicity level": 0},
+  {"Word": "kokpit", "iconicity level": 0},
+  {"Word": "hap", "iconicity level": 1},
+  {"Word": "yön", "iconicity level": 0},
+  {"Word": "ait", "iconicity level": 0},
+  {"Word": "sürekli", "iconicity level": 0},
+  {"Word": "seri", "iconicity level": 1},
+  {"Word": "ihya", "iconicity level": 0},
+  {"Word": "ofis", "iconicity level": 0},
+  {"Word": "antrenman", "iconicity level": 0},
+  {"Word": "tahmin", "iconicity level": 0},
+  {"Word": "hoş", "iconicity level": 1},
+  {"Word": "meclis", "iconicity level": 0},
+  {"Word": "bakalit", "iconicity level": 0},
+  {"Word": "kil", "iconicity level": 0},
+  {"Word": "ormancılık", "iconicity level": 0},
+  {"Word": "kaşan", "iconicity level": 0},
+  {"Word": "yaşlı", "iconicity level": 0},
+  {"Word": "suma", "iconicity level": 0},
+  {"Word": "silsile", "iconicity level": 1},
+  {"Word": "doğaüstü", "iconicity level": 0},
+  {"Word": "koltuk", "iconicity level": 0},
+  {"Word": "telefon", "iconicity level": 0},
+  {"Word": "yüksük", "iconicity level": 1},
+  {"Word": "mink", "iconicity level": 0},
+  {"Word": "mezalim", "iconicity level": 0},
+  {"Word": "kahve", "iconicity level": 0},
+  {"Word": "tedirgin", "iconicity level": 0},
+  {"Word": "gurur", "iconicity level": 0},
+  {"Word": "süit", "iconicity level": 0},
+  {"Word": "ala", "iconicity level": 0},
+  {"Word": "nan", "iconicity level": 0},
+  {"Word": "tesadüfen", "iconicity level": 0},
+  {"Word": "arazi", "iconicity level": 0},
+  {"Word": "plaket", "iconicity level": 0},
+  {"Word": "zor", "iconicity level": 1},
+  {"Word": "sunu", "iconicity level": 0},
+  {"Word": "cevap", "iconicity level": 0},
+  {"Word": "dönen", "iconicity level": 1},
+  {"Word": "logo", "iconicity level": 0},
+  {"Word": "kuşku", "iconicity level": 0},
+  {"Word": "velet", "iconicity level": 1},
+  {"Word": "kriminoloji", "iconicity level": 0},
+  {"Word": "düğün", "iconicity level": 0},
+  {"Word": "şerefe", "iconicity level": 0},
+  {"Word": "zürafa", "iconicity level": 0},
+  {"Word": "narin", "iconicity level": 2},
+  {"Word": "üzüm", "iconicity level": 0},
+  {"Word": "rehin", "iconicity level": 0},
+  {"Word": "merdane", "iconicity level": 1},
+  {"Word": "uğraş", "iconicity level": 0},
+  {"Word": "limon", "iconicity level": 0},
+  {"Word": "boya", "iconicity level": 0},
+  {"Word": "mama", "iconicity level": 2},
+  {"Word": "yuna", "iconicity level": 0},
+  {"Word": "elbiseli", "iconicity level": 0},
+  {"Word": "havuz", "iconicity level": 0},
+  {"Word": "şeftali", "iconicity level": 0},
+  {"Word": "saygılı", "iconicity level": 0},
+  {"Word": "lime", "iconicity level": 0},
+  {"Word": "idam", "iconicity level": 0},
+  {"Word": "soluk", "iconicity level": 1}
+]
+```
+
+USER: renk
+eyvah
+hendek
+sıcak
+sessizlik
+vahşice
+parıltısı
+blok
+tükürük
+pofuduk
+yüce
+parça
+evrak
+kıvrılıp
+cıvıl
+güçlü
+cik
+çiçek
+biri
+çırpınan
+allah
+çın
+uçak
+zil
+ajan
+dua
+buçuk
+ayı
+basımcılık
+fiş
+tıkmak
+zıkkım
+burun
+bariyer
+tıklım
+zıpkın
+dolaşım
+boşaltım
+usul
+çağlar
+sıfır
+gıcır
+anahtar
+pembe
+baharat
+pır
+patladı
+dede
+çatışma
+kırık
+zirve
+görkem
+korku
+yumuşak
+müthiş
+nefes
+biricik
+ayna
+pırıl
+annemin
+dem
+hal
+geriye
+gözlük
+kabarcık
+patlak
+patlatmak
+balon
+ön
+ilginç
+komik
+gezmek
+güzelsin
+toz
+yanak
+dikkatsizlik
+parlak
+dalgınlık
+çağlayan
+karşıya
+gaddarlık
+çırpıda
+burç
+pis
+kurt
+tıkılıp
+tuzak
+temiz
+çınlıyor
+boyunca
+topu
+çarpışmaya
+uçurumdan
+amaç
+bağırma
+cici
+vahim
+uçuşu
+geçen
+pırıltı
+gevşeklik
+tırnak
+tıkır
+bacak
+bir
+enkaz
+aç
+dram
+yukarı
+yavaş
+gen
+eğitmenlik
+ses
+dışı
+dondurucu
+bangır
+geçmiş
+fener
+tehlikeli
+çığlık
+hain
+vahşet
+göl
+kelime
+çirkin
+sahte
+sık
+patlama
+kılıç
+hav
+vız
+gümbürtü
+çeşme
+boncuk
+uzam
+muhteşem
+şişman
+dadı
+makas
+cam
+çilek
+cüce
+hart
+adaptasyon
+ince
+zıpla
+tomurcuk
+arada
+kapalı
+darı
+
+ASSISTANT: ```json
+[
+  {"Word": "renk", "iconicity level": 0},
+  {"Word": "eyvah", "iconicity level": 2},
+  {"Word": "hendek", "iconicity level": 1},
+  {"Word": "sıcak", "iconicity level": 1},
+  {"Word": "sessizlik", "iconicity level": 1},
+  {"Word": "vahşice", "iconicity level": 0},
+  {"Word": "parıltısı", "iconicity level": 2},
+  {"Word": "blok", "iconicity level": 2},
+  {"Word": "tükürük", "iconicity level": 3},
+  {"Word": "pofuduk", "iconicity level": 5},
+  {"Word": "yüce", "iconicity level": 1},
+  {"Word": "parça", "iconicity level": 1},
+  {"Word": "evrak", "iconicity level": 0},
+  {"Word": "kıvrılıp", "iconicity level": 2},
+  {"Word": "cıvıl", "iconicity level": 5},
+  {"Word": "güçlü", "iconicity level": 1},
+  {"Word": "cik", "iconicity level": 5},
+  {"Word": "çiçek", "iconicity level": 1},
+  {"Word": "biri", "iconicity level": 0},
+  {"Word": "çırpınan", "iconicity level": 2},
+  {"Word": "allah", "iconicity level": 0},
+  {"Word": "çın", "iconicity level": 5},
+  {"Word": "uçak", "iconicity level": 1},
+  {"Word": "zil", "iconicity level": 2},
+  {"Word": "ajan", "iconicity level": 0},
+  {"Word": "dua", "iconicity level": 0},
+  {"Word": "buçuk", "iconicity level": 0},
+  {"Word": "ayı", "iconicity level": 0},
+  {"Word": "basımcılık", "iconicity level": 0},
+  {"Word": "fiş", "iconicity level": 0},
+  {"Word": "tıkmak", "iconicity level": 3},
+  {"Word": "zıkkım", "iconicity level": 2},
+  {"Word": "burun", "iconicity level": 0},
+  {"Word": "bariyer", "iconicity level": 0},
+  {"Word": "tıklım", "iconicity level": 4},
+  {"Word": "zıpkın", "iconicity level": 3},
+  {"Word": "dolaşım", "iconicity level": 1},
+  {"Word": "boşaltım", "iconicity level": 0},
+  {"Word": "usul", "iconicity level": 1},
+  {"Word": "çağlar", "iconicity level": 2},
+  {"Word": "sıfır", "iconicity level": 0},
+  {"Word": "gıcır", "iconicity level": 5},
+  {"Word": "anahtar", "iconicity level": 0},
+  {"Word": "pembe", "iconicity level": 1},
+  {"Word": "baharat", "iconicity level": 0},
+  {"Word": "pır", "iconicity level": 4},
+  {"Word": "patladı", "iconicity level": 4},
+  {"Word": "dede", "iconicity level": 1},
+  {"Word": "çatışma", "iconicity level": 2},
+  {"Word": "kırık", "iconicity level": 2},
+  {"Word": "zirve", "iconicity level": 1},
+  {"Word": "görkem", "iconicity level": 1},
+  {"Word": "korku", "iconicity level": 0},
+  {"Word": "yumuşak", "iconicity level": 2},
+  {"Word": "müthiş", "iconicity level": 0},
+  {"Word": "nefes", "iconicity level": 1},
+  {"Word": "biricik", "iconicity level": 1},
+  {"Word": "ayna", "iconicity level": 0},
+  {"Word": "pırıl", "iconicity level": 4},
+  {"Word": "annemin", "iconicity level": 0},
+  {"Word": "dem", "iconicity level": 0},
+  {"Word": "hal", "iconicity level": 0},
+  {"Word": "geriye", "iconicity level": 0},
+  {"Word": "gözlük", "iconicity level": 0},
+  {"Word": "kabarcık", "iconicity level": 3},
+  {"Word": "patlak", "iconicity level": 3},
+  {"Word": "patlatmak", "iconicity level": 3},
+  {"Word": "balon", "iconicity level": 1},
+  {"Word": "ön", "iconicity level": 0},
+  {"Word": "ilginç", "iconicity level": 0},
+  {"Word": "komik", "iconicity level": 0},
+  {"Word": "gezmek", "iconicity level": 0},
+  {"Word": "güzelsin", "iconicity level": 0},
+  {"Word": "toz", "iconicity level": 1},
+  {"Word": "yanak", "iconicity level": 0},
+  {"Word": "dikkatsizlik", "iconicity level": 0},
+  {"Word": "parlak", "iconicity level": 2},
+  {"Word": "dalgınlık", "iconicity level": 0},
+  {"Word": "çağlayan", "iconicity level": 3},
+  {"Word": "karşıya", "iconicity level": 0},
+  {"Word": "gaddarlık", "iconicity level": 0},
+  {"Word": "çırpıda", "iconicity level": 2},
+  {"Word": "burç", "iconicity level": 0},
+  {"Word": "pis", "iconicity level": 1},
+  {"Word": "kurt", "iconicity level": 0},
+  {"Word": "tıkılıp", "iconicity level": 3},
+  {"Word": "tuzak", "iconicity level": 0},
+  {"Word": "temiz", "iconicity level": 0},
+  {"Word": "çınlıyor", "iconicity level": 4},
+  {"Word": "boyunca", "iconicity level": 0},
+  {"Word": "topu", "iconicity level": 0},
+  {"Word": "çarpışmaya", "iconicity level": 2},
+  {"Word": "uçurumdan", "iconicity level": 0},
+  {"Word": "amaç", "iconicity level": 0},
+  {"Word": "bağırma", "iconicity level": 2},
+  {"Word": "cici", "iconicity level": 3},
+  {"Word": "vahim", "iconicity level": 0},
+  {"Word": "uçuşu", "iconicity level": 1},
+  {"Word": "geçen", "iconicity level": 0},
+  {"Word": "pırıltı", "iconicity level": 3},
+  {"Word": "gevşeklik", "iconicity level": 1},
+  {"Word": "tırnak", "iconicity level": 0},
+  {"Word": "tıkır", "iconicity level": 5},
+  {"Word": "bacak", "iconicity level": 0},
+  {"Word": "bir", "iconicity level": 0},
+  {"Word": "enkaz", "iconicity level": 1},
+  {"Word": "aç", "iconicity level": 0},
+  {"Word": "dram", "iconicity level": 0},
+  {"Word": "yukarı", "iconicity level": 0},
+  {"Word": "yavaş", "iconicity level": 1},
+  {"Word": "gen", "iconicity level": 0},
+  {"Word": "eğitmenlik", "iconicity level": 0},
+  {"Word": "ses", "iconicity level": 0},
+  {"Word": "dışı", "iconicity level": 0},
+  {"Word": "dondurucu", "iconicity level": 1},
+  {"Word": "bangır", "iconicity level": 5},
+  {"Word": "geçmiş", "iconicity level": 0},
+  {"Word": "fener", "iconicity level": 0},
+  {"Word": "tehlikeli", "iconicity level": 0},
+  {"Word": "çığlık", "iconicity level": 3},
+  {"Word": "hain", "iconicity level": 0},
+  {"Word": "vahşet", "iconicity level": 0},
+  {"Word": "göl", "iconicity level": 0},
+  {"Word": "kelime", "iconicity level": 0},
+  {"Word": "çirkin", "iconicity level": 0},
+  {"Word": "sahte", "iconicity level": 0},
+  {"Word": "sık", "iconicity level": 1},
+  {"Word": "patlama", "iconicity level": 3},
+  {"Word": "kılıç", "iconicity level": 1},
+  {"Word": "hav", "iconicity level": 4},
+  {"Word": "vız", "iconicity level": 5},
+  {"Word": "gümbürtü", "iconicity level": 5},
+  {"Word": "çeşme", "iconicity level": 0},
+  {"Word": "boncuk", "iconicity level": 2},
+  {"Word": "uzam", "iconicity level": 1},
+  {"Word": "muhteşem", "iconicity level": 0},
+  {"Word": "şişman", "iconicity level": 2},
+  {"Word": "dadı", "iconicity level": 0},
+  {"Word": "makas", "iconicity level": 1},
+  {"Word": "cam", "iconicity level": 0},
+  {"Word": "çilek", "iconicity level": 0},
+  {"Word": "cüce", "iconicity level": 2},
+  {"Word": "hart", "iconicity level": 5},
+  {"Word": "adaptasyon", "iconicity level": 0},
+  {"Word": "ince", "iconicity level": 2},
+  {"Word": "zıpla", "iconicity level": 4},
+  {"Word": "tomurcuk", "iconicity level": 3},
+  {"Word": "arada", "iconicity level": 0},
+  {"Word": "kapalı", "iconicity level": 0},
+  {"Word": "darı", "iconicity level": 0}
+]
+```
+
+USER: ısı
+takoz
+izin
+altı
+davul
+mandıra
+konuşan
+çiftlik
+ölümcül
+imparator
+çöl
+sel
+reklam
+siper
+aşık
+mikrofon
+adres
+tipik
+güvence
+şaheser
+açlık
+zebra
+bisküvi
+tur
+çapraz
+sözcük
+yolcu
+karşılık
+merdiven
+meşrubat
+masumiyet
+tuzluk
+post
+belki
+muhtaç
+sahtekar
+gazete
+kıyak
+insanım
+sözlü
+depo
+vücut
+vazo
+dizi
+rutin
+palyaço
+tabu
+dedikodu
+beslenme
+cumhuriyet
+olmak
+zevk
+kabile
+yaklaş
+topaç
+kuğu
+kazak
+hasır
+??laç
+tatlı
+nota
+tıkaç
+şike
+giysi
+sosyal
+mantar
+maden
+sohbet
+yakıt
+abaküs
+görevin
+denizci
+şive
+mum
+mantıksız
+kıskaç
+iris
+heykel
+motor
+madenci
+tiyatro
+tavuk
+zararsız
+ağız
+tilki
+yüzyıl
+koşum
+büyükelçi
+sığır
+alçak
+keşif
+bulgur
+sıpa
+mutsuz
+vaşak
+un
+kilit
+tane
+önerge
+iletişim
+otobüs
+hatalı
+sefa
+deli
+pencere
+tütün
+devlet
+parmak
+sarkaçlı
+sulamak
+sucu
+şair
+mayın
+yelek
+tüfek
+ruhsal
+dağ
+küresel
+ıstakoz
+uçuk
+silah
+eğil
+filo
+hamilelik
+köşk
+hassas
+tanı
+kapitalizm
+dinlen
+gençlik
+ülkü
+başa
+sirk
+sağlıklı
+uyuz
+şapka
+kütüphane
+yalı
+şaka
+sıhhat
+homojenlik
+yakın
+şehir
+hayran
+olanak
+takas
+armağan
+isim
+kıl
+tere
+
+ASSISTANT: ```json
+[
+  {"Word": "ısı", "iconicity level": 0},
+  {"Word": "takoz", "iconicity level": 1},
+  {"Word": "izin", "iconicity level": 0},
+  {"Word": "altı", "iconicity level": 0},
+  {"Word": "davul", "iconicity level": 2},
+  {"Word": "mandıra", "iconicity level": 0},
+  {"Word": "konuşan", "iconicity level": 0},
+  {"Word": "çiftlik", "iconicity level": 0},
+  {"Word": "ölümcül", "iconicity level": 0},
+  {"Word": "imparator", "iconicity level": 1},
+  {"Word": "çöl", "iconicity level": 0},
+  {"Word": "sel", "iconicity level": 1},
+  {"Word": "reklam", "iconicity level": 0},
+  {"Word": "siper", "iconicity level": 0},
+  {"Word": "aşık", "iconicity level": 0},
+  {"Word": "mikrofon", "iconicity level": 0},
+  {"Word": "adres", "iconicity level": 0},
+  {"Word": "tipik", "iconicity level": 0},
+  {"Word": "güvence", "iconicity level": 0},
+  {"Word": "şaheser", "iconicity level": 0},
+  {"Word": "açlık", "iconicity level": 0},
+  {"Word": "zebra", "iconicity level": 0},
+  {"Word": "bisküvi", "iconicity level": 1},
+  {"Word": "tur", "iconicity level": 0},
+  {"Word": "çapraz", "iconicity level": 1},
+  {"Word": "sözcük", "iconicity level": 0},
+  {"Word": "yolcu", "iconicity level": 0},
+  {"Word": "karşılık", "iconicity level": 0},
+  {"Word": "merdiven", "iconicity level": 0},
+  {"Word": "meşrubat", "iconicity level": 0},
+  {"Word": "masumiyet", "iconicity level": 0},
+  {"Word": "tuzluk", "iconicity level": 0},
+  {"Word": "post", "iconicity level": 0},
+  {"Word": "belki", "iconicity level": 0},
+  {"Word": "muhtaç", "iconicity level": 0},
+  {"Word": "sahtekar", "iconicity level": 0},
+  {"Word": "gazete", "iconicity level": 0},
+  {"Word": "kıyak", "iconicity level": 1},
+  {"Word": "insanım", "iconicity level": 0},
+  {"Word": "sözlü", "iconicity level": 0},
+  {"Word": "depo", "iconicity level": 0},
+  {"Word": "vücut", "iconicity level": 0},
+  {"Word": "vazo", "iconicity level": 0},
+  {"Word": "dizi", "iconicity level": 1},
+  {"Word": "rutin", "iconicity level": 0},
+  {"Word": "palyaço", "iconicity level": 1},
+  {"Word": "tabu", "iconicity level": 0},
+  {"Word": "dedikodu", "iconicity level": 2},
+  {"Word": "beslenme", "iconicity level": 0},
+  {"Word": "cumhuriyet", "iconicity level": 0},
+  {"Word": "olmak", "iconicity level": 0},
+  {"Word": "zevk", "iconicity level": 0},
+  {"Word": "kabile", "iconicity level": 0},
+  {"Word": "yaklaş", "iconicity level": 1},
+  {"Word": "topaç", "iconicity level": 2},
+  {"Word": "kuğu", "iconicity level": 1},
+  {"Word": "kazak", "iconicity level": 0},
+  {"Word": "hasır", "iconicity level": 0},
+  {"Word": "??laç", "iconicity level": 0},
+  {"Word": "tatlı", "iconicity level": 1},
+  {"Word": "nota", "iconicity level": 0},
+  {"Word": "tıkaç", "iconicity level": 2},
+  {"Word": "şike", "iconicity level": 0},
+  {"Word": "giysi", "iconicity level": 0},
+  {"Word": "sosyal", "iconicity level": 0},
+  {"Word": "mantar", "iconicity level": 0},
+  {"Word": "maden", "iconicity level": 0},
+  {"Word": "sohbet", "iconicity level": 0},
+  {"Word": "yakıt", "iconicity level": 0},
+  {"Word": "abaküs", "iconicity level": 0},
+  {"Word": "görevin", "iconicity level": 0},
+  {"Word": "denizci", "iconicity level": 0},
+  {"Word": "şive", "iconicity level": 0},
+  {"Word": "mum", "iconicity level": 1},
+  {"Word": "mantıksız", "iconicity level": 0},
+  {"Word": "kıskaç", "iconicity level": 2},
+  {"Word": "iris", "iconicity level": 0},
+  {"Word": "heykel", "iconicity level": 0},
+  {"Word": "motor", "iconicity level": 1},
+  {"Word": "madenci", "iconicity level": 0},
+  {"Word": "tiyatro", "iconicity level": 0},
+  {"Word": "tavuk", "iconicity level": 0},
+  {"Word": "zararsız", "iconicity level": 0},
+  {"Word": "ağız", "iconicity level": 0},
+  {"Word": "tilki", "iconicity level": 0},
+  {"Word": "yüzyıl", "iconicity level": 0},
+  {"Word": "koşum", "iconicity level": 0},
+  {"Word": "büyükelçi", "iconicity level": 0},
+  {"Word": "sığır", "iconicity level": 0},
+  {"Word": "alçak", "iconicity level": 1},
+  {"Word": "keşif", "iconicity level": 0},
+  {"Word": "bulgur", "iconicity level": 0},
+  {"Word": "sıpa", "iconicity level": 1},
+  {"Word": "mutsuz", "iconicity level": 0},
+  {"Word": "vaşak", "iconicity level": 0},
+  {"Word": "un", "iconicity level": 0},
+  {"Word": "kilit", "iconicity level": 1},
+  {"Word": "tane", "iconicity level": 1},
+  {"Word": "önerge", "iconicity level": 0},
+  {"Word": "iletişim", "iconicity level": 0},
+  {"Word": "otobüs", "iconicity level": 0},
+  {"Word": "hatalı", "iconicity level": 0},
+  {"Word": "sefa", "iconicity level": 0},
+  {"Word": "deli", "iconicity level": 0},
+  {"Word": "pencere", "iconicity level": 0},
+  {"Word": "tütün", "iconicity level": 0},
+  {"Word": "devlet", "iconicity level": 0},
+  {"Word": "parmak", "iconicity level": 0},
+  {"Word": "sarkaçlı", "iconicity level": 1},
+  {"Word": "sulamak", "iconicity level": 1},
+  {"Word": "sucu", "iconicity level": 0},
+  {"Word": "şair", "iconicity level": 0},
+  {"Word": "mayın", "iconicity level": 0},
+  {"Word": "yelek", "iconicity level": 0},
+  {"Word": "tüfek", "iconicity level": 0},
+  {"Word": "ruhsal", "iconicity level": 0},
+  {"Word": "dağ", "iconicity level": 1},
+  {"Word": "küresel", "iconicity level": 1},
+  {"Word": "ıstakoz", "iconicity level": 0},
+  {"Word": "uçuk", "iconicity level": 0},
+  {"Word": "silah", "iconicity level": 0},
+  {"Word": "eğil", "iconicity level": 1},
+  {"Word": "filo", "iconicity level": 0},
+  {"Word": "hamilelik", "iconicity level": 0},
+  {"Word": "köşk", "iconicity level": 0},
+  {"Word": "hassas", "iconicity level": 1},
+  {"Word": "tanı", "iconicity level": 0},
+  {"Word": "kapitalizm", "iconicity level": 0},
+  {"Word": "dinlen", "iconicity level": 0},
+  {"Word": "gençlik", "iconicity level": 0},
+  {"Word": "ülkü", "iconicity level": 0},
+  {"Word": "başa", "iconicity level": 0},
+  {"Word": "sirk", "iconicity level": 0},
+  {"Word": "sağlıklı", "iconicity level": 0},
+  {"Word": "uyuz", "iconicity level": 1},
+  {"Word": "şapka", "iconicity level": 0},
+  {"Word": "kütüphane", "iconicity level": 0},
+  {"Word": "yalı", "iconicity level": 0},
+  {"Word": "şaka", "iconicity level": 0},
+  {"Word": "sıhhat", "iconicity level": 0},
+  {"Word": "homojenlik", "iconicity level": 0},
+  {"Word": "yakın", "iconicity level": 0},
+  {"Word": "şehir", "iconicity level": 0},
+  {"Word": "hayran", "iconicity level": 0},
+  {"Word": "olanak", "iconicity level": 0},
+  {"Word": "takas", "iconicity level": 0},
+  {"Word": "armağan", "iconicity level": 0},
+  {"Word": "isim", "iconicity level": 0},
+  {"Word": "kıl", "iconicity level": 1},
+  {"Word": "tere", "iconicity level": 0}
+]
+```
+
+Conversation settings
+title: Turkish Iconicity Ratings
+model-name: Gemma 4 31B Instruct
+model: gemma-4-31b-it
+temperature: 0
+top_p: 1
